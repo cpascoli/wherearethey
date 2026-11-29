@@ -40,6 +40,21 @@ facts:
     status: documented
     stance: disputes
     source: doc-aaro-historical-record-report-v1
+  - text: "Sean Kirkpatrick, AARO's first director, wrote to PARADIGM in October 2026: “As for the Lockheed allegations, I investigated that with Lockheed’s Chief Tech Officer and found it [to] be connected with people who had both misled the company and were trying to make money on aerospace tech unconnected to aliens”."
+    status: claimed
+    by: sean-kirkpatrick
+    stance: disputes
+    basis: first-hand
+    claims: [ recovered-non-human-craft ]
+    source: 2026-10-29-kirkpatrick-lockheed-cto-profiteers
+  - text: "Of the claims about Ryder, Kirkpatrick wrote: “We confirmed he didn’t speak to those people, and any stories that came out of that period of time are just that—stories perpetrated by the same people who tried to claim Lockheed was involved”. He does not say who “those people” are; PARADIGM presents the remark as covering Ryder's alleged contacts with the CIA."
+    status: claimed
+    by: sean-kirkpatrick
+    stance: disputes
+    source: 2026-10-29-kirkpatrick-lockheed-cto-profiteers
+  - text: "PARADIGM reports that Ryder retired from Lockheed in 2011 and died in 2018."
+    status: claimed
+    source: 2026-10-29-kirkpatrick-lockheed-cto-profiteers
   - text: "Asked at the September 2025 hearing to name gatekeepers, Knapp named Dr. James Ryder at Lockheed, and said the CIA primarily gave contractors the material and told them to keep it quiet."
     status: claimed
     by: george-knapp
@@ -84,13 +99,13 @@ facts:
     status: claimed
     by: jay-stratton
     source: v-2026-11-24-osbourne-jay-stratton@1:07:38
-bio: "James T. Ryder was a vice president at Lockheed Martin. He is known in the UAP field almost entirely through what others say of him: George Knapp's account, given to Congress in September 2025, that he negotiated to hand recovered material to Robert Bigelow's BAASS during the AAWSAP years, and Jay Stratton's account of months of conversations with him in 2009. No statement by him on the subject has been verified."
+bio: "James T. Ryder was a vice president at Lockheed Martin. He is known in the UAP field almost entirely through what others say of him: George Knapp's account, given to Congress in September 2025, that he negotiated to hand recovered material to Robert Bigelow's BAASS during the AAWSAP years, and Jay Stratton's account of months of conversations with him in 2009. He is reported to have died in 2018, and no statement by him on the subject has been verified."
 ---
 
 George Knapp says Ryder, who was close to Skunk Works chief Ben Rich, negotiated during the AAWSAP years to hand Robert Bigelow's BAASS some recovered material, "leftovers, scraps" rather than a whole craft, in exchange for something Bigelow could offer. Knapp says the deal was all but done when Lockheed informed the CIA and Glenn Gaffney blocked it. In September 2025 Knapp named Ryder to Congress as one of the people who have kept the secret. He also said contractors were only doing what the government told them. Luis Elizondo has testified that a transfer to Bigelow was blocked, and Eric Davis tells a similar story without naming Ryder.
 
 Jay Stratton, who ran AAWSAP's government side, gave his own account in November 2026. He says Hal Puthoff introduced him to Ryder in 2009, and that over months of conversations Ryder told him about the Legacy Program and Lockheed's part in it, spoke of twelve craft held by Lockheed, and wanted to move one into Stratton's program so that new people could work on it. Stratton says the CIA's Directorate of Science and Technology, as owner, refused; he does not name the official. He adds that Ryder confirmed Roswell to him and described a craft with no sign of manufacture, no controls and no observable power source, but that he was shown no craft, pictures or videos. Knapp speaks of "leftovers, scraps", Stratton of a craft.
 
-None of this has been documented. AARO says the executives of the companies named by its interviewees denied on the record ever holding or reverse-engineering non-human technology. Its report also says the former CIA official its interviewees named as having stopped a transfer of material from industry, whom it does not identify, signed a memorandum stating he had no knowledge of the allegation. A telepathy remark attributed to Ryder online has not been traced to any recording.
+None of this has been documented. AARO says the executives of the companies named by its interviewees denied on the record ever holding or reverse-engineering non-human technology. Its report also says the former CIA official its interviewees named as having stopped a transfer of material from industry, whom it does not identify, signed a memorandum stating he had no knowledge of the allegation. Sean Kirkpatrick, AARO's first director, said in October 2026 that he investigated the Lockheed allegations with the company's chief technology officer and traced them to people who had misled the company and hoped to make money from aerospace technology unconnected to aliens, and that Ryder "didn't speak to those people". PARADIGM, which published his remarks, reports that Ryder retired in 2011 and died in 2018, so he can neither confirm nor deny what is said of him. A telepathy remark attributed to Ryder online has not been traced to any recording.
 
-*Sources: September 9, 2025 hearing (Knapp) · WEAPONIZED (October 2026) · Trying Not To Die with Jack Osbourne (Stratton, November 2026) · American Alchemy interview (Davis) · AARO historical report (2024)*
+*Sources: September 9, 2025 hearing (Knapp) · WEAPONIZED (October 2026) · Trying Not To Die with Jack Osbourne (Stratton, November 2026) · American Alchemy interview (Davis) · AARO historical report (2024) · PARADIGM (Kirkpatrick, October 2026)*
