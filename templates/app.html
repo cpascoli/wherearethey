@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Where Are They</title>
   <!--GEO-->
-  <!-- Google Analytics with consent: nothing loads until the visitor accepts (Consent Mode, "basic").
-       Skipped entirely on local dev. The banner lives at the end of <body>; page views come from app.js. -->
+  <!-- Google Analytics with consent: nothing loads until the visitor accepts (Consent Mode, "basic"), and not
+       before the visitor has shown a sign of life (whenHuman, below), so scripts that only fetch pages stay out of
+       the figures. Skipped entirely on local dev. The banner lives at the end of <body>; page views come from app.js. -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -17,14 +18,33 @@
     // (netlify/edge-functions/geo.js); if it's unknown we play safe and ask.
     var CONSENT_COUNTRIES = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' ');
     window.CONSENT_REQUIRED = !window.VISITOR_COUNTRY || CONSENT_COUNTRIES.indexOf(window.VISITOR_COUNTRY) >= 0;
-    window.startAnalytics = function () {
-      if (!window.GA_ID || window.GA_ON) return;
+    // A sign of life: the visitor scrolls, taps, clicks or types, or has had the page in view for 10 s. Never from an
+    // automated browser. It is what the cookieless counter's "seen" signal is sent on (app.js), and what analytics
+    // waits for: most page loads come from scripts that run our JavaScript and leave at once.
+    var human = false, humanFns = [];
+    window.whenHuman = function (fn) { if (human) fn(); else humanFns.push(fn); };
+    if (!navigator.webdriver) (function () {
+      var evs = ['pointerdown', 'keydown', 'scroll', 'touchstart', 'wheel'], shown = 0, timer;
+      function seen() {
+        if (human) return; human = true; clearInterval(timer);
+        evs.forEach(function (t) { removeEventListener(t, seen, true); });
+        humanFns.splice(0).forEach(function (fn) { try { fn(); } catch (e) {} });
+      }
+      evs.forEach(function (t) { addEventListener(t, seen, { capture: true, passive: true }); });
+      timer = setInterval(function () { if (document.visibilityState === 'visible' && ++shown >= 10) seen(); }, 1000);
+    })();
+    window.GA_WANTED = false; // consent given, or not needed: analytics may start once the visitor is seen
+    function gaGo() {
+      if (!window.GA_ID || window.GA_ON || !window.GA_WANTED || !human) return;
       window.GA_ON = true;
       gtag('consent', 'update', { analytics_storage: 'granted' });
       var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.GA_ID; document.head.appendChild(s);
       gtag('js', new Date());
       gtag('config', window.GA_ID, { send_page_view: false, ad_storage: 'denied' });
-    };
+      if (window.trackView) window.trackView(true); // the page the visitor is on; before the app boots, its first view does it
+    }
+    window.startAnalytics = function () { window.GA_WANTED = true; gaGo(); };
+    window.whenHuman(gaGo);
     var saved = null; try { saved = localStorage.getItem('wat:consent'); } catch (e) {}
     // accepted earlier, or no choice yet in a country where analytics doesn't need prior consent (opt-out via Cookie settings)
     if (saved === 'granted' || (saved === null && !window.CONSENT_REQUIRED)) window.startAnalytics();
@@ -318,9 +338,10 @@
         var v = b.getAttribute('data-consent');
         try { localStorage.setItem('wat:consent', v); } catch (err) {}
         box.hidden = true;
-        if (v === 'granted') { window.startAnalytics(); window.trackView && window.trackView(true); }
+        if (v === 'granted') window.startAnalytics(); // reports the current page as it starts
         else {
           // rejecting or withdrawing consent: stop storage and clear any GA cookies from an earlier "Accept"
+          window.GA_WANTED = false;
           if (window.GA_ON) { gtag('consent', 'update', { analytics_storage: 'denied' }); window.GA_ON = false; }
           document.cookie.split(';').forEach(function (c) { var n = c.split('=')[0].trim(); if (/^_ga/.test(n)) document.cookie = n + '=; Max-Age=0; path=/; domain=.' + location.hostname.replace(/^www\./, ''); });
         }

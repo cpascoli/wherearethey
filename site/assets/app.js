@@ -3620,7 +3620,7 @@
   // (the page's own path, e.g. /person/david-fravor). Replaced history entries don't count twice.
   let lastTracked = null;
   function trackView(force) {
-    if (!window.GA_ON || typeof gtag !== 'function') return; // only after consent
+    if (!window.GA_ON || typeof gtag !== 'function') return; // only after consent, and once the visitor is seen (whenHuman)
     const route = location.pathname + location.search;
     if (route === lastTracked && !force) return;
     lastTracked = route;
@@ -4012,19 +4012,12 @@
   }
 
   // the cookieless counter (netlify/edge-functions/lib/traffic.js): one anonymous "seen" signal per page load, once the
-  // visitor scrolls, taps, clicks or types, or has had the page in view for 10 s, so the count can tell people from
-  // scripts that only fetch the page. Not on the dev server or deploy previews, nor from automated browsers.
-  if (/(^|\.)wherearethey\.info$/.test(location.hostname) && !navigator.webdriver) {
-    let sent = false, shown = 0, timer;
-    const evs = ['pointerdown', 'keydown', 'scroll', 'touchstart', 'wheel'];
-    const seen = () => {
-      if (sent) return; sent = true; clearInterval(timer);
-      evs.forEach(t => removeEventListener(t, seen, true));
-      try { navigator.sendBeacon('/__seen'); } catch { /* the count simply misses this visit */ }
-    };
-    evs.forEach(t => addEventListener(t, seen, { capture: true, passive: true }));
-    timer = setInterval(() => { if (document.visibilityState === 'visible' && ++shown >= 10) seen(); }, 1000);
-  }
+  // visitor shows a sign of life (whenHuman in templates/app.html: a scroll, tap, click or key, or 10 s in view; never
+  // an automated browser), so the count can tell people from scripts that only fetch the page. Google Analytics waits
+  // for the same sign. Not on the dev server or deploy previews.
+  if (/(^|\.)wherearethey\.info$/.test(location.hostname)) window.whenHuman?.(() => {
+    try { navigator.sendBeacon('/__seen'); } catch { /* the count simply misses this visit */ }
+  });
 
   // live reload from the dev server
   if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
