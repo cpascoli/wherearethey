@@ -2,6 +2,7 @@
 name: "Jake Barber on the congressional records preservation requests and two “exotic materials” (Rep. Eric Burlison, 2 December 2026)"
 media: x-2128263101544038483
 url: https://x.com/RepEricBurlison/status/2128263101544038483
+stream: media/x-2128263101544038483/video.mp4
 thumb: media/x-2128263101544038483/thumb.jpg
 date: 2026-12-02
 latest: false   # shown on Latest through the news item it records
@@ -68,6 +69,6 @@ A 13-minute statement to camera by Jake Barber, senior adviser on UAP to Rep. Er
 
 Everything Barber says about the materials is second-hand and qualified with “reportedly”: he attributes it to scientists he has interviewed and does not name. No record, sample or study is shown, and the requests themselves are not published. He also says that an organization's failure to cooperate would not be evidence of wrongdoing.
 
-The transcript is machine-made (Whisper) and was checked against the video. The video is embedded from X; our copy is not hosted.
+The transcript is machine-made (Whisper) and was checked against the video. Our copy of the video is the one Burlison posted on X, unedited.
 
 *Source: Rep. Eric Burlison on X, 2 December 2026*
