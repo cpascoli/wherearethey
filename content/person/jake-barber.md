@@ -86,6 +86,26 @@ facts:
   - text: "NewsNation said it confirmed that in fall 2024 he met staffers of Senator Marco Rubio."
     status: claimed
     source: v-2025-01-19-newsnation-jake-barber-special@40:43
+  - text: "As Burlison's adviser, he said on 2 December 2026 that the office is “chasing down where egg-shaped UAP reportedly could be stored, the material they're made of, and the exotic injectable compounds that allow for non-local remote manipulation of that material system”, through records preservation requests to agencies, laboratories and contractors."
+    status: claimed
+    by: jake-barber
+    basis: relayed
+    claims: [ recovered-non-human-craft ]
+    source: v-2026-12-02-burlison-barber-preservation-requests@0:47
+  - text: "He described “Material 1” as reportedly “a completely novel biological material with a nucleic acid-like structure, inconsistent with our current understanding of evolutionary genetics and biology”, attributing the account to scientists he does not name."
+    status: claimed
+    by: jake-barber
+    basis: relayed
+    source: v-2026-12-02-burlison-barber-preservation-requests@2:40
+  - text: "He said a second material, an injectable liquid, was reportedly given to rodents and human subjects, after which “researchers reportedly observed levitation and erratic movement of the Material 1 objects.”"
+    status: claimed
+    by: jake-barber
+    basis: relayed
+    source: v-2026-12-02-burlison-barber-preservation-requests@5:41
+  - text: "He said the office will score how organizations respond to the requests and report it to the White House, while noting: “a lack of cooperation is not evidence of wrongdoing as there are legitimate reasons organizations may respond differently.”"
+    status: claimed
+    by: jake-barber
+    source: v-2026-12-02-burlison-barber-preservation-requests@12:05
 bio: "Jake Barber is a former U.S. Air Force airman and helicopter pilot who says he later worked as a contractor for the intelligence community, running helicopter companies that waited on calls from a crash-retrieval program. He went public in a NewsNation special presented by Ross Coulthart on 19 January 2025, describing two retrievals he says he flew at a California desert test range."
 ---
 
@@ -93,4 +113,6 @@ He gave a fuller account in an interview with Jesse Michels later in January 202
 
 He says he approached the Senate Intelligence Committee, went through the Pentagon's prepublication review alongside David Grusch, and co-founded Skywatcher, a venture he says has summoned UAP and briefed AARO; it went quiet in 2025. He attributes a radiation-like illness to one escort mission. His account is his own testimony; no released official record supports it.
 
-*Sources: NewsNation special (19 January 2025) · Interview with Jesse Michels (video, January 2025) · Ross Coulthart, Reality Check Q&A (August 2026)*
+Since November 2026 he has been senior adviser on UAP to Rep. Eric Burlison. On 2 December 2026, the day the office says it sent 13 records preservation requests, he described two "exotic materials" the requests are meant to trace, one biological and one an injectable liquid said to act on it at a distance. He attributes the account to unnamed scientists and qualifies it with "reportedly"; nothing supporting it has been published.
+
+*Sources: NewsNation special (19 January 2025) · Interview with Jesse Michels (video, January 2025) · Ross Coulthart, Reality Check Q&A (August 2026) · Statement posted by Rep. Eric Burlison (video, 2 December 2026)*

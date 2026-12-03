@@ -470,7 +470,7 @@
       const open = () => { noFrame = true; try { select(id, { from: 'graph' }); } finally { noFrame = false; } };
       lastTap = { id, at: now, timer: window.innerWidth <= 860 ? setTimeout(open, 400) : (open(), null) };
     });
-    if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) window.__cy = cy; // for local UI tests
+    if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) { window.__cy = cy; window.__anchor = graphAnchor; } // for local UI tests
     cy.on('tap', ev => { if (ev.target === cy) select(null); });
     cy.on('mouseover', 'node', ev => { $('#cy').style.cursor = 'pointer'; if (!state.sel && !state.pair) highlight(ev.target.id(), true); });
     cy.on('mouseout', 'node', () => { $('#cy').style.cursor = ''; if (!state.sel && !state.pair) highlight(null); });

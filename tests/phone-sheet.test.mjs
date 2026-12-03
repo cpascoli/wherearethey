@@ -89,7 +89,8 @@ test('from the home page: Back returns home, Done stays on Explore', { skip }, a
   await tap(p, '#panel-done');
   s = await look(p);
   assert.equal(s.path, '/explore'); assert.equal(s.sheet, false); assert.equal(s.tab, 'graph');
-  await assertCentred(p, id);
+  // the home page's first file can be a news item (the pinned entry), which is not on the graph: its anchor is centred
+  await assertCentred(p, await p.evaluate(i => (window.__cy.getElementById(i).length ? i : window.__anchor(i)), id));
   await goBack(p);
   assert.equal((await look(p)).path, '/', 'the back gesture after Done goes home, it does not reopen the file');
   await p.close();
