@@ -1845,9 +1845,13 @@
       if (vids.size) {
         const list = [...vids].map(([id, label]) => [byId.get(id), label])
           .sort((a, b) => { const rank = l => (l === 'Trailer' ? 0 : l === 'Recording' ? 1 : 2); return rank(a[1]) - rank(b[1]) || String(b[0].date).localeCompare(String(a[0].date)); });
-        put('watch', `<div class="p-sec"><h4>Watch <span>${list.length} video${list.length > 1 ? 's' : ''}</span></h4><div class="watch">${list.map(([v, label]) => `
+        // a news item's recording is the story itself: it leads the page, under the summary, with a large picture
+        // (also in the early page, pages.mjs: .ssr-watch, or it would count as a later largest paint)
+        const lead = e.type === 'news';
+        const big = v => (v.youtube ? `https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg` : vthumb(v));
+        put('watch', `<div class="p-sec"><h4>Watch <span>${list.length} video${list.length > 1 ? 's' : ''}</span></h4><div class="watch${lead ? ' watch-lead' : ''}">${list.map(([v, label], i) => `
           <div class="watch-item" data-play="${v.id}@0" title="Play with synced transcript">
-            <div class="wthumb"><img src="${vthumb(v)}" alt="" loading="lazy"><span class="wplay">▶</span>${v.duration ? `<span class="wdur">${fmtDur(v.duration)}</span>` : ''}</div>
+            <div class="wthumb"><img src="${lead && !i ? big(v) : vthumb(v)}" alt=""${lead && !i ? '' : ' loading="lazy"'}><span class="wplay">▶</span>${v.duration ? `<span class="wdur">${fmtDur(v.duration)}</span>` : ''}</div>
             <div><div class="wt">${esc(v.name)}</div><div class="ws">${esc([label, v.channel, fmtD(v.date)].filter(Boolean).join(' · '))}</div>
             <div class="wlinks"><button class="ts" data-play="${v.id}@0">▶ Play</button>${vsource(v).url ? `<a href="${esc(vsource(v).url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${vsource(v).label} ↗</a>` : ''}</div></div>
           </div>`).join('')}</div></div>`);
@@ -1964,6 +1968,7 @@
     // further; the tools (transcript mentions, possible connections, the trace) are folded away at the end.
     const order = e.type === 'person' ? ['key', 'body', 'facts', 'positions', 'watch', 'moments', 'conn', 'news', 'records', 'links']
       : e.type === 'claim' ? ['body', 'claim', 'facts', 'conn', 'claimPeople', 'news', 'records', 'links']
+      : e.type === 'news' ? ['body', 'watch', 'facts', 'moments', 'conn', 'news', 'records', 'links'] // the recording right under the summary
       : ['body', 'pursue', 'faq', 'key', 'facts', 'watch', 'moments', 'conn', 'news', 'records', 'links'];
     for (const k of order) if (S[k]) h.push(S[k]);
     if (S.more) h.push(`<details class="p-more"><summary>More about this file <span>transcript mentions, possible connections, themes</span></summary>${S.more}</details>`);

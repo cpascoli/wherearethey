@@ -208,6 +208,10 @@ export function writePages({ entities, edges, transcripts, stats, filesBase }) {
     }
     const body = bLead ? (bLead.only ? '' : bLead.rest) : e.body; // a book's opening paragraph is in the header already
     if (body) h.push(`<h2>${e.type === 'person' ? 'Profile' : 'Summary'}</h2><div class="ssr-body">${body}</div>`); // headed as in the app
+    if (e.type === 'news') { // its recording leads the page, as in the app (.watch-lead): the picture is the largest thing on the first screen
+      const v = (near.get(e.id) || []).filter(x => x.dir === 'in' && x.label === 'recording of' && byId.get(x.other)?.type === 'video').map(x => byId.get(x.other)).sort((a, b) => String(b.date).localeCompare(String(a.date)))[0];
+      if (v && thumbOf(v)) h.push(`<h2>Watch</h2><figure class="ssr-watch"><a href="${v.path}"><img src="${esc(thumbOf(v))}" alt="" width="640" height="360" fetchpriority="high"></a><figcaption><a href="${v.path}">${esc(v.name)}</a></figcaption></figure>`);
+    }
     if (e.pursueStats?.releases?.length) {
       for (const r of e.pursueStats.releases) r.eventPath = r.event && byId.get(r.event)?.path;
       h.push(pursueHtml(e.pursueStats));
