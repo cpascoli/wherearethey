@@ -1,64 +1,4 @@
 {
-  "https://www.newsnationnow.com/space/ufo/key-uap-advocates-reelected-2026-midterms/": {
-    "d": "2026-11-05",
-    "v": "runner-up",
-    "why": "NewsNation 11-04: all UAP Caucus members up for re-election won (Moskowitz, Burlison); election result, no UAP action; page 403 here; score 8"
-  },
-  "https://www.liberationtimes.com/home/trump-still-holds-the-cards-on-ufo-disclosure-after-midterm-defeat": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "Liberation Times 11-04 analysis: Democrats win both chambers, UAPDA awaits NDAA conference; commentary and anonymous insiders, nothing new on record"
-  },
-  "https://www.jezebel.com/chuck-schumer-is-getting-back-on-his-ufo-beat": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "Jezebel 11-04 opinion on the Rounds remarks at Disclosure Forum 2026 (June, on file); legislation: no vote yet"
-  },
-  "news.google.com: ABC 'Trump says he doesn't particularly believe in UFOs' (dated 11-03)": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "resurfaced 2019 GMA interview"
-  },
-  "news.google.com: ABC 'Pentagon releases declassified UFO files' / Buenos Aires Times Bariloche (dated 11-04)": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "May 2026 release 01 coverage, misdated; on file"
-  },
-  "news.google.com: WGN 'Out of the Shadows' (11-04)": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "Stratton book (2026-10-13) segment, page unreachable; Stratton Hannity interview already suggested 2026-11-04"
-  },
-  "news.google.com: Stratton & Farah Hannity (Fox/Yahoo 11-03/04), NewsNation Reality Check 'Inside the Pentagon Anomaly Office' (11-03)": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "already suggested 2026-11-04"
-  },
-  "news.google.com: KSMU/News-Leader Burlison re-elected, Nacionale Luna FL-13 uncalled (11-04)": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "election results; folded into the NewsNation runner-up"
-  },
-  "news.google.com: Kirksville lights, southern Idaho UFOs Halloween week (local radio 11-04)": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "self-reported local sightings, no credible witness"
-  },
-  "news.google.com: TRT World, geekspin, Female First, Herald.Wales, Cybernews/IBT/Mary Sue Democrats committee, Rodeghier, ISS object (11-02/03)": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "repeats of items skipped 2026-11-02..04"
-  },
-  "news.google.com: Debrief feed 11-02..04, SMBtech, UFO Moviez, Disclosure Day film, Bradley Walsh show, Spielberg, Baba Vanga, NASA telescope re-entry": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "not about UAP / entertainment / content farms"
-  },
-  "web search 2026-11-05: AARO, war.gov release 08, UAPDA/FY2027 NDAA conference, House UAP hearing, ODNI/Gabbard, YouTube interviews, pilot/FAA sightings": {
-    "d": "2026-11-05",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-02..05: no release 08, no NDAA conference text or vote, no hearing announced"
-  },
   "web search 2026-11-06: AARO, war.gov release 08, UAPDA/FY2027 NDAA conference, Burchett/Luna/Burlison, NewsNation, YouTube interviews": {
     "d": "2026-11-06",
     "v": "skip",
@@ -1335,9 +1275,9 @@
     "why": "nothing new in window 2026-11-29..12-02: no AARO statement, no release 09, no NDAA conference text, no hearing scheduled"
   },
   "https://thedebrief.org/feed/": {
-    "d": "2026-12-03",
+    "d": "2026-11-28",
     "v": "skip",
-    "why": "feed returned no items on 2026-12-03"
+    "why": "feed returned an HTML page (unreachable as RSS) on 2026-11-28"
   },
   "https://www.askapoluaps.com/p/news-comer-wants-public-ufo-hearing": {
     "d": "2026-12-03",
@@ -1478,5 +1418,50 @@
     "d": "2026-12-05",
     "v": "skip",
     "why": "nothing new in window 2026-12-02..12-05: no AARO statement, no release 09, no NDAA conference text or vote, no hearing scheduled, no DIA response reported"
+  },
+  "https://www.paradigm.news/p/john-podesta-to-address-major-alien": {
+    "d": "2026-12-06",
+    "v": "runner-up",
+    "why": "PARADIGM 12-03: Podesta (not on file) to speak at Sol Symposium in March 2027; event outside 60-day window, conference appearance, no anchored entry; Curiosmos 12-05 rewrite"
+  },
+  "news.google.com 2026-12-06: NY Post 12-05 egg-shaped UFO / Gazeta Express 12-04 / Daily Mail / Wisevoter / KZRG 12-03 Burlison materials": {
+    "d": "2026-12-06",
+    "v": "skip",
+    "why": "rewrites of Burlison/Barber preservation requests (filed 12-02) and KZRG orb (filed 12-04)"
+  },
+  "news.google.com 2026-12-06: ABC News 'Pentagon releases declassified UFO files from various federal agencies'; menafn release 08": {
+    "d": "2026-12-06",
+    "v": "skip",
+    "why": "ABC item is the May 2026 release-01 story resurfaced; menafn rewrite of release 08, on file"
+  },
+  "https://www.newsnationnow.com/latest-video/ross-coulthart-qa-ufo-secrets-jfk-records-and-canadas-uap-investigation-reality-check-fjjqqrpa_la/": {
+    "d": "2026-12-06",
+    "v": "skip",
+    "why": "Coulthart Q&A judged 12-05; Scaramucci segment: speaker not on file, nothing anchored"
+  },
+  "news.google.com 2026-12-06: Curiosmos 12-04..05 Grusch profile, Barber profile, Soviet files DIA, origin theories; Starlust Columbia astrophysicist; The Sun black triangles; SCMP/inkl China hollow aircraft": {
+    "d": "2026-12-06",
+    "v": "skip",
+    "why": "profiles, recaps and commentary on items on file or judged 11-18..12-05"
+  },
+  "news.google.com 2026-12-06: BigGo Knuth nuclear sites (Into the Impossible), iHeart Blumenthal Best of C2C, Secret London filmmaker, Western Mail, Magzter, Walrus Ottawa": {
+    "d": "2026-12-06",
+    "v": "skip",
+    "why": "re-hosted older podcasts / commentary / historical pieces; nothing new on record"
+  },
+  "news.google.com 2026-12-06: pastors 2027 (IBT/Wisevoter/inkl), Roswell detective, Disclosure Day film, Pirates and Princesses, SMBtech, DeFi Rate, Lawtext UAP Act, Oregon fireball, Popocatepetl webcam": {
+    "d": "2026-12-06",
+    "v": "skip",
+    "why": "not credible / off-topic / trivia"
+  },
+  "https://www.newsnationnow.com/space/ufo/luis-elizondo-congressional-staffer-warning-plan-elimination/": {
+    "d": "2026-12-06",
+    "v": "skip",
+    "why": "published 2026-06-30, outside window"
+  },
+  "web search 2026-12-06: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, DIA response to six-report letters (Dec 4 deadline), upcoming hearing, ODNI/Gabbard, NewsNation, pilot sightings": {
+    "d": "2026-12-06",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-03..12-06: no release 09, no AARO statement, no NDAA conference text, no public DIA response, no hearing scheduled"
   }
 }
