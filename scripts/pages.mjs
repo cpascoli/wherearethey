@@ -481,8 +481,8 @@ export function writePages({ entities, edges, transcripts, stats, filesBase }) {
       // search behind the hero's own), so neither shows and then vanishes while the app loads
       .replace(/^<body>$/m, p.view === 'home' && heroHtml ? '<body class="is-home hero-q">' : '<body>') // the tag's own line (a comment above also says <body>)
       .replace('<section class="view home" id="view-home"></section>', p.view === 'home' && heroHtml ? `<section class="view home" id="view-home">${heroHtml}${homePre}</section>` : '<section class="view home" id="view-home"></section>')
-      .replace('font-weight: 600; font-style: normal; font-display: swap;', p.boldFirst ? 'font-weight: 600; font-style: normal; font-display: block;' : 'font-weight: 600; font-style: normal; font-display: swap;')
-      .replace('<link rel="preload" href="/assets/fonts/plex-sans-400.woff" as="font" type="font/woff" crossorigin>', m => m + (p.boldFirst ? '\n  <link rel="preload" href="/assets/fonts/plex-sans-600.woff" as="font" type="font/woff" crossorigin>' : ''))
+      .replace('font-weight: 500; font-style: normal; font-display: swap;', p.boldFirst ? 'font-weight: 500; font-style: normal; font-display: block;' : 'font-weight: 500; font-style: normal; font-display: swap;') // titles are in Plex Serif 500
+      .replace('<link rel="preload" href="/assets/fonts/plex-sans-400.woff" as="font" type="font/woff" crossorigin>', m => m + (p.boldFirst ? '\n  <link rel="preload" href="/assets/fonts/plex-serif-500.woff" as="font" type="font/woff" crossorigin>' : ''))
       .replace('<!--SSR-->', `<main id="ssr" class="ssr"${p.pre ? ' data-pre="1"' : ''}${p.view === 'home' && heroHtml ? ' data-hero="1"' : ''}>${nav}<article>${p.body}</article></main>`); // data-pre: shown at once while the app loads (templates/app.html)
   };
   for (const p of pages) {

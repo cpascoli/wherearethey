@@ -51,7 +51,7 @@
   </script>
   <link rel="alternate" type="application/rss+xml" title="Where Are They — Latest" href="/feed.xml">
   <!--HEAD-->
-  <script>document.documentElement.classList.add('js')</script>
+  <script>document.documentElement.classList.add('js'); try { var th = JSON.parse(localStorage.getItem('wat:theme')); if (th) document.documentElement.dataset.theme = th; } catch (e) {} // the visitor's theme, before the first paint (light unless they chose dark)</script>
   <meta name="description" content="A navigable knowledge map of UAP / NHI testimony, programs, hearings and incidents.">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -69,9 +69,11 @@
   <style>
     @font-face { font-family: "IBM Plex Sans"; font-weight: 400; font-style: normal; font-display: block; src: url("/assets/fonts/plex-sans-400.woff") format("woff"); }
     @font-face { font-family: "IBM Plex Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("/assets/fonts/plex-sans-600.woff") format("woff"); }
+    @font-face { font-family: "IBM Plex Serif"; font-weight: 500; font-style: normal; font-display: swap; src: url("/assets/fonts/plex-serif-500.woff") format("woff"); }
+    @font-face { font-family: "IBM Plex Serif"; font-weight: 400; font-style: italic; font-display: swap; src: url("/assets/fonts/plex-serif-400i.woff") format("woff"); }
   </style>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@1,400;1,500&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@1,400;1,500&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
   <link rel="stylesheet" href="/assets/app.css?v=/*V:app.css*/">
 </head>
 <body>
@@ -92,7 +94,7 @@
     <button class="icon-btn only-mobile" id="btn-side" aria-label="Filters">☰</button>
     <a class="brand" href="/" data-view="home" title="Home">
       <svg viewBox="0 0 64 64" width="24" height="24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round"><g stroke-width="4.2"><path d="M52.77,26.44 A21.5 21.5 0 0 1 42.09,50.98"/><path d="M37.93,52.67 A21.5 21.5 0 0 1 13.02,42.09"/><path d="M11.33,37.93 A21.5 21.5 0 0 1 21.25,13.38"/><path d="M25.36,11.55 A21.5 21.5 0 0 1 37.56,11.23"/></g></g><g fill="currentColor"><circle cx="32" cy="32" r="7"/><path d="M53.21 6.1899999999999995Q53.735 10.264999999999999 57.81 10.79Q53.735 11.315 53.21 15.389999999999999Q52.685 11.315 48.61 10.79Q52.685 10.264999999999999 53.21 6.1899999999999995Z"/></g></svg>
-      <span class="brand-text"><b>WHERE ARE THEY</b><small>UAP · NHI CASE ARCHIVE</small></span>
+      <span class="brand-text"><b>Where Are They</b><small>UAP · NHI case archive</small></span>
     </a>
     <div class="search">
       <input id="q" type="search" placeholder="Search people, cases, documents…  ( / )" autocomplete="off" spellcheck="false">

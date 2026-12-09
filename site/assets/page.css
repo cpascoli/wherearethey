@@ -1,7 +1,6 @@
 /* Shared styles for the standalone pages (about.html, privacy.html) */
-:root { --bg: #0b1014; --panel: #121a20; --text: #e6edf1; --muted: #9aa8b2; --border: #22303a; --accent: #6fcfbf; color-scheme: dark; }
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #f6f7f5; --panel: #fff; --text: #142027; --muted: #5b6a73; --border: #dfe4e2; --accent: #0f766e; color-scheme: light; } }
-:root[data-theme="light"] { --bg: #f6f7f5; --panel: #fff; --text: #142027; --muted: #5b6a73; --border: #dfe4e2; --accent: #0f766e; color-scheme: light; }
+:root { --bg: #fff; --panel: #f8f7f4; --text: #15171a; --muted: #5a606a; --border: #e0ded7; --accent: #1f3a93; color-scheme: light; }
+:root[data-theme="dark"] { --bg: #101113; --panel: #17181b; --text: #ebe9e4; --muted: #9c9fa7; --border: #2a2c31; --accent: #a9bcff; color-scheme: dark; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 'IBM Plex Sans', system-ui, sans-serif; }
 main { max-width: 780px; margin: 0 auto; padding: 36px 20px 40px; }
 a { color: var(--accent); }

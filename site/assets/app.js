@@ -1194,7 +1194,7 @@
   // ───────────── world map ─────────────
   let map = null, mapLayer = null, tileLayer = null, mapFitted = false;
   const mapMarkers = new Map(); // file id → its dot, so search and selection can find it
-  const isDark = () => document.documentElement.dataset.theme !== 'light';
+  const isDark = () => document.documentElement.dataset.theme === 'dark';
   function setTiles() {
     if (!map) return;
     if (tileLayer) tileLayer.remove();
@@ -1738,7 +1738,7 @@
       : `<a class="pu-media pu-none" href="${hrefOf(f.id)}" data-goto="${esc(f.id)}" style="--c:${t.color}"><span>${esc(t.label)}</span></a>`;
     const shown = recs.slice(0, 3).map(r => `<a href="${hrefOf(r.id)}" data-goto="${esc(r.id)}">${esc(r.pursue.code || r.name)}</a>`).join(' · ');
     return `<section class="hc-slide pu-slide" data-kicker="${esc(kicker)}">${media}<div class="pu-text">
-      <div class="pu-badges"><span class="badge type" style="background:${t.color}">${esc(t.label)}</span>${f.outcome && f.outcome !== 'open' ? `<span class="badge outcome-${f.outcome}" title="${esc(OUTCOME[f.outcome].hint)}">${OUTCOME[f.outcome].label}</span>` : ''}</div>
+      <div class="pu-badges"><span class="badge type" style="--c:${t.color}">${esc(t.label)}</span>${f.outcome && f.outcome !== 'open' ? `<span class="badge outcome-${f.outcome}" title="${esc(OUTCOME[f.outcome].hint)}">${OUTCOME[f.outcome].label}</span>` : ''}</div>
       <h3><a href="${hrefOf(f.id)}" data-goto="${esc(f.id)}">${esc(f.name)}</a></h3>
       <p>${esc(h.why)}</p>
       <div class="pu-recs">Record${recs.length > 1 ? 's' : ''}: ${shown}${recs.length > 3 ? ` · +${recs.length - 3} more on the file` : ''}</div>
@@ -1774,7 +1774,7 @@
     const nFacts = e.facts.length, nDoc = e.facts.filter(f => f.status === 'documented').length;
     // where this file sits (the file code that stood here is now at the foot); the same line as the early page's breadcrumb
     h.push(`<nav class="p-crumbs" aria-label="Breadcrumb"><a href="/" data-view="home">Home</a> › <a href="${e.type === 'claim' ? '/claims' : e.type === 'video' ? '/videos' : e.type === 'film' ? '/documentaries' : e.type === 'book' ? '/books' : e.type === 'news' ? '/latest' : '/a-z'}" data-view="${e.type === 'claim' ? 'claims' : e.type === 'video' ? 'videos' : e.type === 'film' || e.type === 'book' ? 'shelf' : e.type === 'news' ? 'latest' : 'index'}"${e.type === 'film' || e.type === 'book' ? ` data-shelf="${e.type}"` : ''}>${esc(t.plural)}</a></nav>`);
-    h.push(`<div class="p-kicker"><span class="badge type" style="background:${t.color}">${t.label}</span>${e.cred ? `<span class="badge ${e.cred}" title="${esc(CRED[e.cred].hint)}">${CRED[e.cred].label}</span>` : ''}${e.outcome && e.outcome !== 'open' ? `<span class="badge outcome-${e.outcome}" title="${esc(OUTCOME[e.outcome].hint)}">${OUTCOME[e.outcome].label}</span>` : ''}${e.type === 'claim' ? `<span class="badge claim-${e.status}" title="${esc(CLAIM_STATUS[e.status].hint)}">${CLAIM_STATUS[e.status].label}</span>` : ''}</div>`);
+    h.push(`<div class="p-kicker"><span class="badge type" style="--c:${t.color}">${t.label}</span>${e.cred ? `<span class="badge ${e.cred}" title="${esc(CRED[e.cred].hint)}">${CRED[e.cred].label}</span>` : ''}${e.outcome && e.outcome !== 'open' ? `<span class="badge outcome-${e.outcome}" title="${esc(OUTCOME[e.outcome].hint)}">${OUTCOME[e.outcome].label}</span>` : ''}${e.type === 'claim' ? `<span class="badge claim-${e.status}" title="${esc(CLAIM_STATUS[e.status].hint)}">${CLAIM_STATUS[e.status].label}</span>` : ''}</div>`);
     if (e.outcome && e.outcome !== 'open' && e.outcomeNote) h.push(`<div class="p-outcome outcome-${e.outcome}"><b>${OUTCOME[e.outcome].label}.</b> ${esc(e.outcomeNote)}${e.outcomeSource ? ` <span class="src">${e.outcomeSource.id ? chip(e.outcomeSource.id) : e.outcomeSource.url ? `<a href="${esc(e.outcomeSource.url)}" target="_blank" rel="noopener">source ↗</a>` : ''}</span>` : ''}</div>`);
     // books and films with a cover: the title block on the left, the cover beside it (stacked on phones)
     // people with a portrait: name and credentials on the left, the photo on the right (on phones the photo below)
@@ -2156,7 +2156,7 @@
     const t = id => TYPES[byId.get(id).type] || TYPES.concept;
     const count = (n, w) => n && `${n} ${w}${n === 1 ? '' : 's'}`;
     h.push(`<div class="dossier-strip"><span>Connection</span><span>${[count(linksOn.length, 'link'), count(facts.length, 'statement'), count(ms.length, 'moment'), count(heard.length, oneVideo ? 'transcript' : 'shared video')].filter(Boolean).join(' · ')}</span></div>`);
-    h.push(`<div class="pair-head">${[a, b].map(id => `<a class="pair-end" data-goto="${esc(id)}" href="${hrefOf(id)}"><span class="badge type" style="background:${t(id).color}">${t(id).label}</span><span class="pe-name">${esc(byId.get(id).name)}</span></a>`).join('<span class="pair-and" aria-hidden="true">↔</span>')}</div>`);
+    h.push(`<div class="pair-head">${[a, b].map(id => `<a class="pair-end" data-goto="${esc(id)}" href="${hrefOf(id)}"><span class="badge type" style="--c:${t(id).color}">${t(id).label}</span><span class="pe-name">${esc(byId.get(id).name)}</span></a>`).join('<span class="pair-and" aria-hidden="true">↔</span>')}</div>`);
     if (linksOn.length) h.push(`<div class="p-sec"><h4>Links on file <span>${linksOn.length}</span></h4><ul class="pair-links">${linksOn.map(x => `<li><div>${nm(a)} <span class="pl-lbl">${esc(readFrom(x, a))}</span> ${nm(b)}</div>${x.note ? `<div class="pl-note">${esc(x.note)}</div>` : x.kind === 'text' ? `<div class="pl-note">Named in the description of ${esc(byId.get(x.s).name)}.</div>` : ''}</li>`).join('')}</ul></div>`);
     if (facts.length) h.push(`<div class="p-sec"><h4>What the files say <span>${facts.length}</span></h4><ul class="facts" data-collapse="5" data-fixed>${facts.map(([f, holder]) => factHtml(f, holder, `<span>in ${chip(holder.id)}</span>`)).join('')}</ul></div>`);
     if (ms.length) h.push(`<div class="p-sec"><h4>Video moments <span>${ms.length}</span></h4><div data-collapse="8" data-fixed>${ms.sort((x, y) => x.video.localeCompare(y.video) || x.t - y.t).map(m => `
@@ -2590,7 +2590,7 @@
           loadXWidgets().then(tw => {
             const box = $(`#player-empty .x-post[data-x="${xId}"]`);
             if (!tw || !box) return;
-            tw.widgets.createTweet(xId, box, { theme: document.documentElement.dataset.theme === 'light' ? 'light' : 'dark', dnt: true, conversation: 'none', align: 'center', width: 550 })
+            tw.widgets.createTweet(xId, box, { theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light', dnt: true, conversation: 'none', align: 'center', width: 550 })
               .then(el => { if (el) box.querySelector('a')?.remove(); });
           });
         }
@@ -3023,7 +3023,7 @@
     const t = TYPES[e.type];
     const card = $('#hero-card');
     card.innerHTML = `<button class="icon-btn hc-close" aria-label="Close">✕</button>
-      <div class="hc-kicker"><span class="badge type" style="background:${t.color}">${t.label}</span>${e.cred ? `<span class="badge ${e.cred}">${CRED[e.cred].label}</span>` : ''}<span class="hc-file">File ${fileNo(e)}</span></div>
+      <div class="hc-kicker"><span class="badge type" style="--c:${t.color}">${t.label}</span>${e.cred ? `<span class="badge ${e.cred}">${CRED[e.cred].label}</span>` : ''}<span class="hc-file">File ${fileNo(e)}</span></div>
       <div class="hc-name">${esc(e.name)}</div>
       ${subtitle(e) ? `<div class="hc-sub">${esc(subtitle(e))}</div>` : ''}
       <blockquote class="hc-quote">${esc(q.text.length > 260 ? q.text.slice(0, 257) + '…' : q.text)}</blockquote>
@@ -3121,7 +3121,7 @@
       heroData.pos = pos;
       const dark = isDark();
       ctx.lineWidth = 0.6;
-      ctx.strokeStyle = dark ? 'rgba(111,207,191,0.13)' : 'rgba(15,118,110,0.14)';
+      ctx.strokeStyle = dark ? 'rgba(169,188,255,0.13)' : 'rgba(21,23,26,0.09)';
       ctx.beginPath();
       for (const [a, b] of links) { ctx.moveTo(pos[a][0], pos[a][1]); ctx.lineTo(pos[b][0], pos[b][1]); }
       ctx.stroke();
