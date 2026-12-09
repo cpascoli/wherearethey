@@ -1194,7 +1194,7 @@
   // ───────────── world map ─────────────
   let map = null, mapLayer = null, tileLayer = null, mapFitted = false;
   const mapMarkers = new Map(); // file id → its dot, so search and selection can find it
-  const isDark = () => document.documentElement.dataset.theme === 'dark';
+  const isDark = () => document.documentElement.dataset.theme !== 'light';
   function setTiles() {
     if (!map) return;
     if (tileLayer) tileLayer.remove();
@@ -1982,6 +1982,26 @@
   // before interviews, one per video. A case or program: one per speaker, official sources first. Files with only a
   // handful of moments show them all in the list instead.
   const recordedDate = v => { const of = recordingOf(v); return (of && byId.get(of)?.date) || v.date; };
+  // The home page's yellow band: one moment of sworn testimony by a witness who is an official source, short enough to set large;
+  // a different one each day (by the visitor's date), the same all day.
+  function homeBand() {
+    const pool = [];
+    for (const v of ents) {
+      if (v.type !== 'video' || !v.moments) continue;
+      const h = byId.get(recordingOf(v));
+      if (h?.type !== 'hearing' || h.id === 'h-2013-citizen-hearing') continue; // under oath only
+      for (const m of v.moments) { const sp = m.speaker && byId.get(m.speaker); if (sp?.cred === 'credible' && sp.credentials?.[0]?.category !== 'congress' && m.text.length >= 60 && m.text.length <= 150) pool.push({ m, v, h, sp }); } // a witness's words, not a member's question
+    }
+    if (!pool.length) return '';
+    const quoted = pool.filter(x => x.m.text.includes('“')), from = quoted.length >= 7 ? quoted : pool; // moments that carry the witness's own words, when there are enough for a week
+    const d = new Date(), { m, v, h, sp } = from[(d.getFullYear() * 372 + d.getMonth() * 31 + d.getDate()) % from.length];
+    const text = m.text.replace(new RegExp('^' + sp.name.split(' ').pop() + ':\\s*', 'i'), '').replace(/^./, c => c.toUpperCase());
+    return `<section class="home-band" aria-label="Key testimony"><div class="hb-in">
+        <p class="hb-text">${esc(text)}</p>
+        <p class="hb-by"><button class="hb-play" data-play="${esc(v.id)}@${m.t}" title="Play this moment">▶ Watch at ${fmtT(m.t)}</button>
+          <span><a href="${hrefOf(sp.id)}" data-goto="${esc(sp.id)}"><b>${esc(sp.name)}</b></a>${sp.credentials?.[0]?.role ? ', ' + esc(sp.credentials[0].role.split(';')[0]) : ''} · under oath, <a href="${hrefOf(h.id)}" data-goto="${esc(h.id)}">${esc(h.name)}</a></span></p>
+      </div></section>`;
+  }
   function keyMoments(e, ms) {
     if (['video', 'claim', 'hearing', 'event', 'news', 'document'].includes(e.type) || ms.length < 5) return [];
     const sworn = m => { const h = byId.get(recordingOf(byId.get(m.video))); return h?.type === 'hearing' && h.id !== 'h-2013-citizen-hearing' ? 1 : 0; }; // the 2013 Citizen Hearing was a public forum, not testimony under oath
@@ -2590,7 +2610,7 @@
           loadXWidgets().then(tw => {
             const box = $(`#player-empty .x-post[data-x="${xId}"]`);
             if (!tw || !box) return;
-            tw.widgets.createTweet(xId, box, { theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light', dnt: true, conversation: 'none', align: 'center', width: 550 })
+            tw.widgets.createTweet(xId, box, { theme: document.documentElement.dataset.theme === 'light' ? 'light' : 'dark', dnt: true, conversation: 'none', align: 'center', width: 550 })
               .then(el => { if (el) box.querySelector('a')?.remove(); });
           });
         }
@@ -2900,6 +2920,7 @@
             <p class="home-more"><a href="/latest" data-home-view="latest">See everything on Latest →</a> · <a href="/feed.xml" target="_blank" rel="noopener">RSS feed</a></p>
           </section>
         </div>
+        ${homeBand()}
 
         ${(EXPLORE.stories || []).length ? `<section class="home-sec">
           <div class="home-kicker">Start with a story</div>
@@ -3121,7 +3142,7 @@
       heroData.pos = pos;
       const dark = isDark();
       ctx.lineWidth = 0.6;
-      ctx.strokeStyle = dark ? 'rgba(169,188,255,0.13)' : 'rgba(21,23,26,0.09)';
+      ctx.strokeStyle = dark ? 'rgba(243,241,234,0.10)' : 'rgba(10,10,10,0.09)';
       ctx.beginPath();
       for (const [a, b] of links) { ctx.moveTo(pos[a][0], pos[a][1]); ctx.lineTo(pos[b][0], pos[b][1]); }
       ctx.stroke();
