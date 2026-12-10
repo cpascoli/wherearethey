@@ -4,8 +4,8 @@
   "description": "UAP · NHI case archive",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#090c0f",
-  "theme_color": "#090c0f",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
   "icons": [
     {
       "src": "/icon-192.png",
