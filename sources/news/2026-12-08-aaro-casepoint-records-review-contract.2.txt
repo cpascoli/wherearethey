@@ -1,0 +1,17 @@
+Source: https://defensescoop.com/2026/12/08/dod-buys-casepoint-software-products-uap-disclosure/
+Fetched: 2026-12-09
+Published: 2026-12-08 (DefenseScoop, Brandi Vincent)
+Title: DOD buys Casepoint software products to enhance UAP disclosure
+
+The Pentagon is tapping into Casepoint’s software products to process and declassify concealed government and military records on unidentified anomalous phenomena (UAP) under a new contract that’s worth up to $4.9 million over five years.
+“Casepoint is an AI-powered platform with automation, analytics, purpose-built workflows, and the power of eDiscovery for review and redactions,” Kelly Swank, the company’s vice president of sales, told DefenseScoop in an email ahead of the official award announcement on Tuesday.
+The Defense Department’s All-domain Anomaly Resolution Office was established in 2023 to investigate and resolve an ever-growing backlog of thousands of records associated with UAP observations and encounters that could potentially threaten U.S. national security.
+Driven by congressional oversight reporting mandates and major executive declassification initiatives, AARO has increasingly contracted commercial firms since then for services and capabilities that enable its efforts to organize, examine, and prepare historically secretive UAP records for public dissemination.
+In response to questions about what sparked Casepoint’s new deal with DOD, Swank said “some of AARO’s staff had previous experience with” the solutions.
+She noted that the office originally indicated needs associated with processing and responding to Freedom of Information Act requests, security reviews, and declassifying documents for release in DOD Impact Levels 5 and 6 — or IL5 and IL6 — security environments.
+Federal agencies abide by a range of different security protocols.
+For DOD, IL5 encompasses the highest authorization level granted to environments built for controlled unclassified information (CUI). IL6 marks a rigid compliance standard that is required to process classified data for cloud-based defense workloads.
+“They are currently using the solution in both environments,” Swank said.
+Under the new deal, the Office of the Under Secretary of Defense for Intelligence and Security will also apply Casepoint’s FOIA products to streamline request intake and workflow management.
+In June, the company announced that the Pentagon moved to buy its AI-enabled software products to support classified legal operations via a blanket purchase agreement worth up to $98.8 million.
+A DOD spokesperson acknowledged but did not answer DefenseScoop’s inquiry on Monday about expanding Casepoint’s UAP-related work for the department.
