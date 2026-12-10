@@ -1,0 +1,60 @@
+Source: https://www.armed-services.senate.gov/imo/media/doc/fy27_ndaa_text.pdf
+Fetched: 2026-12-10
+
+Negotiated text of the National Defense Authorization Act for Fiscal Year 2027, released 8 December 2026 by the Senate Armed Services Committee (PDF, 3,701 pages, created 9 Dec 2026 03:57 UTC). Same text published by the House Rules Committee: https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf (4,110 pages).
+
+Opening lines (pdftotext):
+DAV26K89 4TN                                            S.L.C.
+ 1 DIVISION A—MICHAEL D. ROG-
+ 2   ERS NATIONAL DEFENSE AU-
+ 3   THORIZATION ACT FOR FIS-
+ 4   CAL YEAR 2027
+ 5   SEC. 11. SHORT TITLE.
+ 6       (a) IN GENERAL.—This division may be cited as the
+ 7 ‘‘Michael D. Rogers National Defense Authorization Act
+ 8 for Fiscal Year 2027’’.
+ 9       (b) REFERENCE.—Any reference in this or any other
+10 Act to the ‘‘National Defense Authorization Act for Fiscal
+11 Year 2027’’ shall be deemed to be a reference to the ‘‘Mi-
+12 chael D. Rogers National Defense Authorization Act for
+13 Fiscal Year 2027’’.
+14   SEC. 12. ORGANIZATION OF DIVISION INTO DIVISIONS;
+15               TABLE OF CONTENTS.
+16       (a) DIVISIONS.—This division is organized into eight
+17 divisions as follows:
+18             (1) Division A-1—Department of Defense Au-
+19       thorizations.
+20             (2) Division A-2—Military Construction Au-
+21       thorizations.
+DAV26K89 4TN                                                                S.L.C.
+                                          2
+ 1                (3) Division A-3—Department of Energy Na-
+ 2         tional Security Authorizations and Other Authoriza-
+ 3         tions.
+ 4                (4) Division A-4—Funding Tables.
+ 5                (5) Division A-5—Jeanne Shaheen Department
+ 6         of State Authorization Act for Fiscal Year 2027’’.
+ 7                (6) Division A-6—Intelligence Authorization
+ 8         Act for Fiscal Year 2027.
+
+Search of the full extracted text (pdftotext; line-break hyphenation joined), occurrences, Senate PDF / House Rules PDF:
+  "unidentified anomalous": 0 / 0
+  "aerial phenomen": 0 / 0
+  "AARO": 0 / 0
+  "Anomaly Resolution": 0 / 0
+  "UAP": 1 / 1 — the one match is inside the place name "Musquapsink Brook" (flood risk management, Bergen County, New Jersey), not a reference to UAP
+  "Records Review Board": 0 / 0
+  "Controlled Disclosure": 0 / 0
+  "unidentified anomalous phenomena disclosure": 0 / 0
+  "anomalous": 13 / 13 — every occurrence concerns anomalous health incidents, anomalous behavior (counter-measures) or anomalous artificial intelligence incidents:
+    1043:                    fense receiving compensation for anomalous health incidents.
+    1372:                   threat relating to anomalous health incidents.
+    37074:                      fense receiving compensation for anomalous health incidents.
+    45616:                   threat relating to anomalous health incidents.
+    47875: 2                CROSS-FUNCTIONAL TEAM FOR ANOMALOUS
+    47922:18             ‘‘(C) the number of anomalous health incidents
+    48106: 6                RELATING TO ANOMALOUS HEALTH INCI-
+    48111: 9 States shall conduct a review of the Anomalous Health
+    48131: 2      regarding the causes and sources of anomalous
+    70575:16             response to counter the anomalous behavior;
+    77179:12                 of anomalous artificial intelligence inci-
