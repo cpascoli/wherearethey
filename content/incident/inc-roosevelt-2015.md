@@ -47,6 +47,19 @@ facts:
     status: claimed
     by: ryan-graves
     source: v-jm-ryan-graves@18:03
+  - text: "Navy aviation hazard reports released in December 2026 show that Strike Fighter Squadron 11 (VFA-11) reported four encounters in Warning Area 72 between June 2013 and April 2014. The last, on a near mid-air with a “balloon like object” on 27 April 2014, carries the commander's comment: “This is the third occurrence in five days, and the fourth in the last ten months observed by the squadron.”"
+    status: documented
+    source: dow-uap-d275
+  - text: "VFA-11's hazard report of 23 April 2014 records two radar tracks in W-72 at 0.0 Mach, at 15,000 and 12,000 feet, which the crew verified with several sensors as small infrared-significant objects and not false tracks, and two more objects crossing the infrared field of view at high speed."
+    status: documented
+    source: dow-uap-d270
+  - text: "VFA-11's hazard report of 24 April 2014 records two F/A-18F crews holding a stable radar track and a steady CATM-9X missile-seeker track on a contact at 0.0 Mach and 11,000 feet; the first flew 200 feet below it, and “Neither HAC1 or HAC2 were able to visually acquire HUAD.”"
+    status: documented
+    source: dow-uap-d272
+  - text: "The hazard reports treat the objects as unidentified aerial devices operating in the warning area without coordination: the 27 April 2014 report's cause factor is “UADs operating in W-72”, its first recommendation a brief to all UAV operators, and the commander writes that “The operation of UAVs and other aerial devices must be properly coordinated and communicated to keep aircrew informed and safe.” None of the released reports describes a cube inside a sphere."
+    status: documented
+    stance: disputes
+    source: dow-uap-d275
   - text: "Graves testified that in the Gimbal video the pilots refer to a fleet of objects not visible on the FLIR, which he saw on the radar display in the debrief; the crew's audio puts the objects as “all going against the wind”, which they give as about 120 knots."
     claims: [ gimbal-gofast-not-conventional ]
     basis: first-hand
@@ -126,4 +139,6 @@ Two infrared videos from these operations, "Gimbal" and "GoFast", were published
 
 The counter-evidence concerns GoFast and Gimbal separately. NASA's 2023 study and AARO's 2025 case resolution put the GoFast object at about 13,000 feet, moving at wind speed, with no anomalous speed, which Gallaudet concedes while holding that the object itself is unexplained; neither identifies it. AARO has issued no resolution for Gimbal: Marik von Rennenkampff says Sean Kirkpatrick told him privately it was a balloon reflecting sunlight, which he disputes because the video was taken at night and the aircrew described the object moving against 120-knot winds, while the analyst Mick West attributes the rotation to infrared glare and the camera's gimbal mechanism. Graves testified about the encounters to the House Oversight Committee in July 2023.
 
-*Sources: [Graves's written statement (26 July 2023)](https://oversight.house.gov/wp-content/uploads/2023/07/Ryan-HOC-Testimony.pdf) · [House Oversight hearing transcript (13 November 2024)](https://www.congress.gov/118/chrg/CHRG-118hhrg57440/CHRG-118hhrg57440.pdf) · [AARO case resolution: GoFast (2025)](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf) · [AARO case slides for the Senate Armed Services subcommittee (19 November 2024)](https://www.aaro.mil/Portals/136/PDFs/SASC_AARO_Open_Hearing_Case_Slides_19Nov2024.pdf) · [NASA UAP Independent Study Team report (2023)](https://science.nasa.gov/uap/) · [DoD statement on the release of the Navy videos (27 April 2020)](https://www.war.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/)*
+Graves's squadron's own paperwork was published in PURSUE release 09 in December 2026: four aviation hazard reports filed by Strike Fighter Squadron 11 from Warning Area 72 between June 2013 and April 2014, three of them within five days. They record stationary radar tracks confirmed on infrared and on a missile seeker, a white object with a smoke plume passing 200 feet from a jet, and a near mid-air with a balloon-like object. They treat the objects as unidentified aerial devices flying in the area without coordination, recommend briefing UAV operators, and do not describe the cube inside a sphere of Graves's testimony.
+
+*Sources: U.S. Navy aviation hazard reports (DOW-UAP-D270, D271, D272, D275), PURSUE release 09 · [Graves's written statement (26 July 2023)](https://oversight.house.gov/wp-content/uploads/2023/07/Ryan-HOC-Testimony.pdf) · [House Oversight hearing transcript (13 November 2024)](https://www.congress.gov/118/chrg/CHRG-118hhrg57440/CHRG-118hhrg57440.pdf) · [AARO case resolution: GoFast (2025)](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf) · [AARO case slides for the Senate Armed Services subcommittee (19 November 2024)](https://www.aaro.mil/Portals/136/PDFs/SASC_AARO_Open_Hearing_Case_Slides_19Nov2024.pdf) · [NASA UAP Independent Study Team report (2023)](https://science.nasa.gov/uap/) · [DoD statement on the release of the Navy videos (27 April 2020)](https://www.war.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/)*

@@ -22,6 +22,9 @@ rel:
   - [ holds records of, project-blue-book, "Blue Book's case files, administrative files, films and sound recordings are in its catalog and bulk downloads" ]
   - [ holds records of, inc-roswell-1947, "The Air Force's “Roswell Reports” source files, moving images and sound recordings, 1987–1996" ]
 facts:
+  - text: "Two records in PURSUE release 09 (11 December 2026) are labelled as the National Archives': informal emails of 2004 and 2006 held by the George W. Bush Presidential Library, which the release says are attributable to their authors and whose place in a presidential library “does not, by itself, establish the factual accuracy of every statement it contains”."
+    status: documented
+    source: nara-uap-d001
   - text: "NARA established an “Unidentified Anomalous Phenomena Records Collection” per sections 1841–1843 of the 2024 National Defense Authorization Act (Public Law 118-31); UAP records received from federal agencies under the Act are accessioned into Record Group 615."
     status: documented
     source: https://www.archives.gov/research/topics/uaps

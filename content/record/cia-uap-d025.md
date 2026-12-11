@@ -5,7 +5,7 @@ rel:
   - [ released in, ev-pursue-release-08 ]
   - [ released by, cia ]
   - [ part of, doc-cia-osi-flying-saucers-1952, "TAB C of the October 1952 OSI package: the DCI's memo to the Director, Psychological Strategy Board" ]
-  - [ mentions, edward-ruppelt, "Its background paper describes the small ATIC section headed by Captain E. J. Ruppelt" ]
+  - [ mentions, edward-ruppelt, Its background paper describes the small ATIC section headed by Captain E. J. Ruppelt ]
 tags:
   - pursue
 name: CIA-UAP-D025 — Proposal to Consider Psychological Warfare Implications of UFO-Related Issues, 1952

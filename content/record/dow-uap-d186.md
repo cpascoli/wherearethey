@@ -5,10 +5,10 @@ rel:
   - [ released in, ev-pursue-release-08 ]
   - [ released by, department-of-war ]
   - [ about, aawsap ]
-  - [ about, aatip, "The DIA Director's memo is titled “Advanced Aerospace Threat and Identification Program”" ]
+  - [ about, aatip, The DIA Director's memo is titled “Advanced Aerospace Threat and Identification Program” ]
   - [ produced by, dia ]
   - [ mentions, harry-reid ]
-  - [ mentions, doc-dirds, "26 technical reports by June 2009 and twelve more" ]
+  - [ mentions, doc-dirds, 26 technical reports by June 2009 and twelve more ]
 tags:
   - pursue
   - aawsap

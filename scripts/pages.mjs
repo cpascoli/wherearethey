@@ -114,7 +114,7 @@ const STANCE_LABEL = { supports: 'says so', disputes: 'disputes it', context: 'c
 const TITLE_SUFFIX = { person: 'testimony & sources', program: 'claims & evidence', incident: 'witnesses & evidence', hearing: 'testimony & transcript', document: 'text & key findings', video: 'transcript & key moments', claim: 'who said it, and the evidence' };
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 // the PURSUE explainer, as the app draws it (pursueSections in app.js); the next release's window as of the build
-const PU_AGENCY = { 'Department of War': 'DoW', 'Department of State': 'State Dept.', 'Department of Energy': 'Energy', 'Office of the Director of National Intelligence': 'ODNI', 'Executive Office of the President': 'White House', 'Local Law Enforcement': 'Local police', 'Intelligence Community Agency': 'IC agency', 'U.S. Government': 'U.S. Gov.' };
+const PU_AGENCY = { 'Department of War': 'DoW', 'Department of State': 'State Dept.', 'Department of Energy': 'Energy', 'Office of the Director of National Intelligence': 'ODNI', 'Executive Office of the President': 'White House', 'Local Law Enforcement': 'Local police', 'Intelligence Community Agency': 'IC agency', 'U.S. Government': 'U.S. Gov.', 'Federal Aviation Administration': 'FAA', 'National Archives and Records Administration': 'NARA' };
 function pursueHtml(s, today = new Date().toISOString().slice(0, 10)) {
   const last = s.releases.at(-1), x = s.next;
   const next = !x ? '' : today < x.earliest ? `next, not announced; on past form ${fmtDate(x.earliest).replace(/ \d{4}$/, '')} – ${fmtDate(x.latest)}`

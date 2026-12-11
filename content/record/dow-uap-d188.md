@@ -5,7 +5,7 @@ rel:
   - [ released in, ev-pursue-release-08 ]
   - [ released by, department-of-war ]
   - [ about, aawsap ]
-  - [ about, doc-dirds, "Lists the first year's 26 papers and their peer reviews" ]
+  - [ about, doc-dirds, Lists the first year's 26 papers and their peer reviews ]
   - [ produced by, dia ]
   - [ mentions, harry-reid ]
 tags:
