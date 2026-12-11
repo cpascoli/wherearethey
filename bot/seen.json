@@ -1109,46 +1109,6 @@
     "v": "skip",
     "why": "nothing new in window 2026-11-08..11: no release 08, no NDAA conference text or vote, no hearing announced"
   },
-  "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/": {
-    "d": "2026-11-10",
-    "v": "news",
-    "why": "Trump on 60 Minutes 2026-11-08: pilots' round object 3x F-22; hasn't heard of a secret program hidden from presidents; score 12"
-  },
-  "https://www.youtube.com/watch?v=m2aC8lAOQbg": {
-    "d": "2026-11-10",
-    "v": "news",
-    "why": "60 Minutes extended interview, filed as recording of the Trump item (UFO section 37:36)"
-  },
-  "news.google.com: Trump 60 Minutes pilots F-22 rewrites (Fox, NY Post, NewsNation, IBT, HT, Economic Times, UNILAD, BroBible, Benzinga, Soap Central, Mathrubhumi, inkl, AOL, 11-09)": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "duplicates of the 60 Minutes item; cited CBS transcript instead"
-  },
-  "news.google.com: Reason 11-09 What's Really in the Government's UAP Files?": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "opinion/recap of PURSUE releases on file"
-  },
-  "news.google.com: Daily Express 11-09 Commercial pilot of 20 years claims UFOs in photos": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "tabloid write-up, no named credible witness or anchor found"
-  },
-  "news.google.com: NewsNation 11-09 Astrophysicist: large object collision would destroy ISS; Daily Express Alien hunter Trump distract (11-09)": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "commentary on viral ISS-feed claim / civilian speculation; repeats of items skipped 11-06..09"
-  },
-  "news.google.com: Cybernews 11-09 Catastrophic disclosure; Scified Disclosure Day galleries; Bradley Walsh Sky History; SMBtech; Debrief feed 11-07..09": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "speculation, entertainment, off-topic"
-  },
-  "web search 2026-11-10: AARO, war.gov release 08, UAPDA/FY2027 NDAA conference, House UAP hearing, Grusch/Elizondo/Burchett": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-07..10 beyond the Trump interview: no release 08, no NDAA conference text or vote, no hearing announced"
-  },
   "https://www.newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison/": {
     "d": "2026-12-04",
     "v": "runner-up",
@@ -1488,5 +1448,45 @@
     "d": "2026-12-10",
     "v": "skip",
     "why": "nothing new in window 2026-12-07..12-10: no release 09, no AARO statement, no hearing scheduled, no public DIA response"
+  },
+  "https://www.ibtimes.co.uk/stratton-cia-blocked-ufo-craft-transfer-1837827": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "IBTimes 12-10 Stratton: Lockheed held 12 craft, CIA blocked transfer to AAWSAP; rewrite of Stratton account already on james-ryder/jay-stratton"
+  },
+  "https://www.independent.ie/entertainment/nobody-knew-about-this.-it-was-a-complete-secret-the-irish-scientist-hired-by-the-us-to-look-for-ufos/a/165821299.html": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "Irish Independent 12-10 Colm Kelleher profile; original blocked (Cloudflare), standfirst retrospective on AAWSAP, nothing new found"
+  },
+  "news.google.com 2026-12-11: YouTube 12-09 Jay Stratton: How successful is the legacy program reverse engineering?": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "short clip, channel unidentified; Stratton legacy-program claims on file, Bialik podcast judged 12-10"
+  },
+  "news.google.com 2026-12-11: Wisevoter/IBTimes/Yahoo/Christian Post 12-09..10 pastors spiritual deception, viral pastoral meeting": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "commentary; not credible on-record voices"
+  },
+  "news.google.com 2026-12-11: Debrief/Law360/Securities.io/Briefs Finance/Business Insider 12-08..10 Casepoint AARO contract": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "duplicates of Casepoint item filed on latest/2026-12-09"
+  },
+  "news.google.com 2026-12-11: Herald.Wales Broad Haven; Creepy Catalog Kecksburg; C2C UFO Disclosure best-of; American Thinker quiz; LADbible Baba Vanga": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "anniversary pieces, recaps, opinion or trivia"
+  },
+  "news.google.com 2026-12-11: DeFi Rate, SMBtech, Pirates and Princesses, Roman telescope, Voyager, Mars Odyssey, Lebow novel, autosphere UAP Inc.": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "off-topic"
+  },
+  "web search 2026-12-11: AARO, war.gov release 09, FY2027 NDAA conference vote, Oversight hearing, ODNI/Gabbard, NewsNation": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-08..12-11: no release 09, no AARO statement, no NDAA conference vote found, no hearing scheduled"
   }
 }
