@@ -18,7 +18,6 @@ pursue:
   format: pdf
   incident_date: 10/13/1957
   incident_location: Michigan
-  featured: true
   file: https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D197-Air_Intelligence_Information_Report_Michigan-1957.pdf
   thumbnail: https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D197-Air_Intelligence_Information_Report_Michigan-1957.jpg
 links:

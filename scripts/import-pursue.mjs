@@ -46,6 +46,9 @@ const csvPath = path.join(SRC, 'uap-data.csv');
 if (!offline) {
   const p = await openBrowser();
   const csvUrl = await p.evaluate(() => {
+    // from Release 09 the page names the catalog in a data attribute (<div id="aaro" data-records-csv="…">), no longer in a script
+    const attr = document.querySelector('[data-records-csv]')?.dataset.recordsCsv;
+    if (attr) return attr;
     const m = [...document.scripts].map(s => s.textContent).join('\n').match(/csvUrl\s*=\s*"([^"]+)"/);
     return m ? m[1] : null;
   });
@@ -57,6 +60,11 @@ if (!offline) {
 }
 const rows = parse(fs.readFileSync(csvPath), { columns: true, relax_column_count: true, skip_empty_lines: true, trim: true })
   .filter(r => r.Title);
+// a catalog title written as a file name, without the comma after its code (Release 09): read it as the others are
+const TITLE_FIX = {
+  'DOW-UAP-D277- Flying_Saucers_March_1948_to_July_1952': 'DOW-UAP-D277, Flying Saucers, March 1948 to July 1952',
+};
+for (const r of rows) if (TITLE_FIX[r.Title]) r.Title = TITLE_FIX[r.Title];
 console.log(`${rows.length} records in catalog`);
 
 // ── helpers ──
@@ -101,8 +109,10 @@ const AGENCY = {
   'Department of Energy': 'department-of-energy', 'Office of the Director of National Intelligence': 'odni',
   'Executive Office of the President': 'white-house', 'Local Law Enforcement': 'local-law-enforcement',
   'Intelligence Community Agency': 'odni', 'U.S. Government': 'department-of-war',
+  'Federal Aviation Administration': 'faa', 'National Archives and Records Administration': 'nara',
 };
 // Geocoding a bare catalog location can land in the wrong place; pin these records by code (checked against the document).
+const W72 = { name: 'Warning Area 72, Atlantic Ocean, off Virginia', lat: 36.6, lng: -74.6 };
 const PLACE_FIX = {
   'State Department UAP Cable 003': { name: 'Kodori Gorge, Abkhazia, Georgia', lat: 43.07, lng: 41.53 },
   // Release 08: the catalog's location is a state or wrong; the documents give the place
@@ -113,6 +123,19 @@ const PLACE_FIX = {
   'DOW-UAP-D203': { name: 'Upland, California', lat: 34.1, lng: -117.65 },
   'DOW-UAP-D205': { name: 'Near Ube, Yamaguchi, Japan', lat: 33.95, lng: 131.25 },
   'DOW-UAP-D206': { name: 'Agoura and Point Mugu, California', lat: 34.12, lng: -118.95 },
+  // Release 09: "Atlantic Ocean" geocodes to mid-ocean; the descriptions place these in Warning Area 72, which the FAA
+  // reports put off the Virginia coast (the Virginia Capes operating area)
+  'DOW-UAP-D268': W72,
+  'DOW-UAP-D269': W72,
+  'DOW-UAP-D270': W72,
+  'DOW-UAP-D271': W72,
+  'DOW-UAP-D272': W72,
+  'DOW-UAP-D273': W72,
+  'DOW-UAP-D275': W72,
+  'FAA-UAP-D001': W72,
+  'FAA-UAP-D002': W72,
+  'FAA-UAP-D003': W72,
+  'FAA-UAP-D004': W72,
 };
 // the catalog's incident date is wrong, by the document itself
 const DATE_FIX = {
@@ -164,7 +187,7 @@ ensure('program/pursue.md', {
 for (const [name, id] of Object.entries(AGENCY)) {
   if (['cia', 'nasa'].includes(id)) continue;
   ensure(`organization/${id}.md`, { name: { 'department-of-war': 'Department of War (Department of Defense)', odni: 'Office of the Director of National Intelligence', 'white-house': 'Executive Office of the President', fbi: 'Federal Bureau of Investigation', 'local-law-enforcement': 'Local law enforcement' }[id] || name,
-    aka: { 'department-of-war': ['Department of Defense', 'DoD', 'DoW', 'Pentagon'], odni: ['ODNI'], fbi: ['FBI'] }[id] || [], tags: ['government'] });
+    aka: { 'department-of-war': ['Department of Defense', 'DoD', 'DoW', 'Pentagon'], odni: ['ODNI'], fbi: ['FBI'], faa: ['FAA'] }[id] || [], tags: ['government'] });
 }
 RELEASE_DATES.forEach((d, i) => {
   const n = String(i + 1).padStart(2, '0');

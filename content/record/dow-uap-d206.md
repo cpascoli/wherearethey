@@ -4,7 +4,7 @@ files:
 rel:
   - [ released in, ev-pursue-release-08 ]
   - [ released by, department-of-war ]
-  - [ mentions, lockheed-martin, "The witnesses were Lockheed's chief engineer and flight-test staff" ]
+  - [ mentions, lockheed-martin, The witnesses were Lockheed's chief engineer and flight-test staff ]
 tags:
   - pursue
 name: DOW-UAP-D206 — Unresolved UAP Report, California, 1953

@@ -5,7 +5,7 @@ rel:
   - [ released in, ev-pursue-release-08 ]
   - [ released by, department-of-war ]
   - [ about, aawsap ]
-  - [ response to, dow-uap-d183-correspondence-from-senator-harry-reid, "DIA finds no justification for the restricted SAP Reid asked for" ]
+  - [ response to, dow-uap-d183-correspondence-from-senator-harry-reid, DIA finds no justification for the restricted SAP Reid asked for ]
   - [ mentions, harry-reid ]
   - [ produced by, dia ]
 tags:

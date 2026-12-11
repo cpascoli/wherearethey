@@ -4,7 +4,7 @@ files:
 rel:
   - [ released in, ev-pursue-release-08 ]
   - [ released by, department-of-war ]
-  - [ mentions, kelly-johnson, "Includes his 1949 memo urging the Air Force to interview a Lockheed employee" ]
+  - [ mentions, kelly-johnson, Includes his 1949 memo urging the Air Force to interview a Lockheed employee ]
   - [ mentions, lockheed-martin ]
 tags:
   - pursue

@@ -5,7 +5,7 @@ rel:
   - [ released in, ev-pursue-release-08 ]
   - [ released by, cia ]
   - [ led to, doc-robertson-panel-1953, "Chadwell asks approval for an Ad Hoc Panel of top-level scientists, through MIT's CENIS, at about $5,000" ]
-  - [ cited in, doc-cia-haines-1997, "Haines cites Chadwell's undated memo in his notes 24 and 25" ]
+  - [ cited in, doc-cia-haines-1997, Haines cites Chadwell's undated memo in his notes 24 and 25 ]
 tags:
   - pursue
 name: CIA-UAP-D024 — Approval in Principle, Research Concerned with UFOs, 1952

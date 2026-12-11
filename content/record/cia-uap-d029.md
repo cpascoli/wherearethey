@@ -18,7 +18,6 @@ pursue:
   format: pdf
   incident_date: 10/28/1952
   incident_location: Washington, D.C.
-  featured: true
   file: https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D029-Official_Diary_Entry_on_Flying_Saucers-1952.pdf
   thumbnail: https://www.war.gov/medialink/ufo/thumbs-112026-release-08/CIA-UAP-D029-Official_Diary_Entry_on_Flying_Saucers-1952.jpg
 links:

@@ -8,6 +8,10 @@ aka:
 # the carousel under the releases table: a file on this archive and the release whose records concern it; `top` puts it
 # under "All"; `why` replaces the file's own opening lines (keep it to what the records or the release's file say)
 highlights:
+  - { release: 9, file: inc-dc-1952, top: true, why: "The Air Force's 1952 files on the Washington radar nights: the intelligence report taken from the airport's control tower operators, Blue Book's July folders, and the transcript and audio of General Samford's press conference, where he calls the temperature-inversion explanation “about a 50-50 proposition”." }
+  - { release: 9, file: inc-roosevelt-2015, top: true, why: "Four Navy hazard reports filed by Strike Fighter Squadron 11 from Warning Area 72 in 2013 and 2014: stationary radar tracks confirmed on infrared, and a near mid-air that was “the third occurrence in five days”. They treat the objects as unidentified aerial devices." }
+  - { release: 9, file: inc-smoke-object-2026, top: true }
+  - { release: 9, file: project-blue-book, why: "Project Blue Book's two folders for July 1952 and eighteen of its case files from Washington, Maryland and Virginia that summer, with the message traffic, observer questionnaires, weather data and press clippings the project collected." }
   - { release: 8, file: inc-agoura-point-mugu-1953, top: true }
   - { release: 8, file: aawsap, top: true, why: "Senator Reid's 2009 letter asking for a restricted special access program for “the AATIP”, DIA's finding that nothing justified one, and the DIA Director's verdict that the reports were “of limited value to DIA”; with BAASS's 539-page ten-month report." }
   - { release: 8, file: inc-levelland-1957, top: true }
@@ -83,7 +87,7 @@ facts:
   - text: The Department of War, supported by ODNI, releases declassified unresolved-case records in tranches every few weeks. The first tranche was released on May 8, 2026.
     status: documented
     source: https://www.war.gov/UFO/
-  - text: "Eight releases through release 08 (November 2026) have published 521 records: 158 on 8 May, 64 on 22 May, 72 on 12 June, 40 on 10 July, 41 on 7 August, 75 on 18 September, 28 on 23 October and 43 on 20 November 2026. By the catalog's agency labels, the Department of War contributed 319, the FBI 105, NASA 40 and the CIA 29; the State Department nine, local law enforcement eight, the Department of Energy five, the Executive Office of the President and the “U.S. Government” two each, and the ODNI and an “Intelligence Community Agency” one each."
+  - text: "Nine releases through release 09 (December 2026) have published 602 records: 158 on 8 May, 64 on 22 May, 72 on 12 June, 40 on 10 July, 41 on 7 August, 75 on 18 September, 28 on 23 October, 43 on 20 November and 81 on 11 December 2026. By the catalog's agency labels, the Department of War contributed 386, the FBI 105, NASA 40 and the CIA 29; the Federal Aviation Administration twelve, the State Department nine, local law enforcement eight, the Department of Energy five, the Executive Office of the President, the National Archives and the “U.S. Government” two each, and the ODNI and an “Intelligence Community Agency” one each."
     status: documented
     source: https://www.war.gov/UFO/
   - text: "Records in the archive are unresolved cases: the government could not make a definitive determination about the nature of the observed phenomena."

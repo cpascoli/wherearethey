@@ -18,7 +18,6 @@ pursue:
   format: pdf
   incident_date: 10/12/1957
   incident_location: Massachusetts
-  featured: true
   file: https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D190-Air_Intelligence_Information_Report_Massachusetts-1957.pdf
   thumbnail: https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D190-Air_Intelligence_Information_Report_Massachusetts-1957.jpg
 links:

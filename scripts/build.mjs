@@ -674,7 +674,7 @@ function pursueStats(entities, edgeList, warnings = []) {
   const vars = {
     releases: releases.length, records: s.total, latest: last.n, latestDate: fmt(last.date), latestRecords: last.records,
     firstDate: fmt(releases[0].date), videos: (f.video || 0), audio: f.audio || 0, images: f.image || 0, documents: f.doc || 0,
-    agencies: list(s.agencies.map(([a, n]) => `${a === 'Local Law Enforcement' ? 'local law enforcement' : a === 'U.S. Government' ? 'the wider U.S. Government' : a === 'Intelligence Community Agency' ? 'an intelligence community agency' : /^(Department|Executive|Office)/.test(a) ? 'the ' + a : a} (${n})`)),
+    agencies: list(s.agencies.map(([a, n]) => `${a === 'Local Law Enforcement' ? 'local law enforcement' : a === 'U.S. Government' ? 'the wider U.S. Government' : a === 'Intelligence Community Agency' ? 'an intelligence community agency' : /^(Department|Executive|Office|Federal|National)/.test(a) ? 'the ' + a : a} (${n})`)),
     next: s.next ? s.next.n : '', nextEarliest: s.next ? fmt(s.next.earliest).replace(s.next.earliest.slice(0, 4) === s.next.latest.slice(0, 4) ? / \d{4}$/ : /$^/, '') : '', nextLikely: s.next ? fmt(s.next.likely) : '', nextLatest: s.next ? fmt(s.next.latest) : '',
     gapMin: s.gaps?.min ?? '', gapMax: s.gaps?.max ?? '', gapMedian: s.gaps?.median ?? '', aboutCount: s.about.length,
   };

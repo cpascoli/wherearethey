@@ -4,9 +4,9 @@ files:
 rel:
   - [ released in, ev-pursue-release-08 ]
   - [ released by, cia ]
-  - [ prompted by, inc-dc-1952, "Clark's memo of 29 July 1952 sets up a special study group after the recent sightings" ]
-  - [ names, fc-durant, "On the distribution list of Tauss's memo of 1 August 1952" ]
-  - [ cited in, doc-cia-haines-1997, "Haines cites Tauss's and Clark's memos (notes 10–15)" ]
+  - [ prompted by, inc-dc-1952, Clark's memo of 29 July 1952 sets up a special study group after the recent sightings ]
+  - [ names, fc-durant, On the distribution list of Tauss's memo of 1 August 1952 ]
+  - [ cited in, doc-cia-haines-1997, Haines cites Tauss's and Clark's memos (notes 10–15) ]
 tags:
   - pursue
 name: CIA-UAP-D026 — Summary Assessment of “Flying Saucers,” 1952

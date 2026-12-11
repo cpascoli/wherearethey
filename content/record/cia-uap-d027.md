@@ -4,11 +4,11 @@ files:
 rel:
   - [ released in, ev-pursue-release-08 ]
   - [ released by, cia ]
-  - [ prompted by, inc-dc-1952, "Opens with General Samford's press conference on the recent Washington sightings" ]
+  - [ prompted by, inc-dc-1952, Opens with General Samford's press conference on the recent Washington sightings ]
   - [ mentions, inc-arnold-1947 ]
   - [ mentions, inc-ua105-1947 ]
-  - [ mentions, inc-ghost-rockets-1946, "The Swedish sightings of 1946" ]
-  - [ cited in, doc-cia-haines-1997, "Haines cites the unsigned briefing of 14 August 1952 (note 20)" ]
+  - [ mentions, inc-ghost-rockets-1946, The Swedish sightings of 1946 ]
+  - [ cited in, doc-cia-haines-1997, Haines cites the unsigned briefing of 14 August 1952 (note 20) ]
 tags:
   - pursue
 name: CIA-UAP-D027 — Office of Scientific Intelligence Briefing on “Flying Saucers,” 1952
@@ -23,7 +23,6 @@ pursue:
   format: pdf
   incident_date: 8/14/1952
   incident_location: Washington, D.C.
-  featured: true
   file: https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D027-Office_of_Scientific_Intelligence_Briefing_on_Flying_Saucers-1952.pdf
   thumbnail: https://www.war.gov/medialink/ufo/thumbs-112026-release-08/CIA-UAP-D027-Office_of_Scientific_Intelligence_Briefing_on_Flying_Saucers-1952.jpg
 links:

@@ -1706,7 +1706,7 @@
   }
   // The PURSUE explainer (program/pursue, `pursueStats` from the build): the figures, every release, the window for the
   // next one, and the files here the records concern. The early page draws the same (pursueHtml in pages.mjs).
-  const PU_AGENCY = { 'Department of War': 'DoW', 'Department of State': 'State Dept.', 'Department of Energy': 'Energy', 'Office of the Director of National Intelligence': 'ODNI', 'Executive Office of the President': 'White House', 'Local Law Enforcement': 'Local police', 'Intelligence Community Agency': 'IC agency', 'U.S. Government': 'U.S. Gov.' };
+  const PU_AGENCY = { 'Department of War': 'DoW', 'Department of State': 'State Dept.', 'Department of Energy': 'Energy', 'Office of the Director of National Intelligence': 'ODNI', 'Executive Office of the President': 'White House', 'Local Law Enforcement': 'Local police', 'Intelligence Community Agency': 'IC agency', 'U.S. Government': 'U.S. Gov.', 'Federal Aviation Administration': 'FAA', 'National Archives and Records Administration': 'NARA' };
   function pursueNext(s, today) { // the next release, from the gaps so far: before its window, inside it, or past it
     const x = s.next; if (!x) return '';
     return today < x.earliest ? `next, not announced; on past form ${fmtD(x.earliest).replace(/ \d{4}$/, '')} – ${fmtD(x.latest)}`

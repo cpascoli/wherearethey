@@ -6,12 +6,12 @@ rel:
   - [ released by, department-of-war ]
   - [ about, aawsap ]
   - [ produced by, bigelow-aerospace, "BAASS, Bigelow Aerospace Advanced Space Studies, the AAWSAP contractor" ]
-  - [ about, skinwalker-ranch, "The Utah ranch is the main site of its Project Engagement" ]
-  - [ about, inc-nimitz-2004, "BAASS's case report calls the Tic Tac “a sentinel case”" ]
+  - [ about, skinwalker-ranch, The Utah ranch is the main site of its Project Engagement ]
+  - [ about, inc-nimitz-2004, BAASS's case report calls the Tic Tac “a sentinel case” ]
   - [ mentions, inc-northern-tier-1975 ]
   - [ mentions, inc-malmstrom-1967 ]
-  - [ mentions, inc-operacao-prato-1977, "Two BAASS teams went to Brazil in May–June 2009; 179 Colares cases entered" ]
-  - [ mentions, project-blue-book, "BAASS bought Blue Book's microfilm in March 2009 for its database" ]
+  - [ mentions, inc-operacao-prato-1977, Two BAASS teams went to Brazil in May–June 2009; 179 Colares cases entered ]
+  - [ mentions, project-blue-book, BAASS bought Blue Book's microfilm in March 2009 for its database ]
 tags:
   - pursue
 name: DOW-UAP-D172 — BAASS Ten-Month Report, July 2009
@@ -26,7 +26,6 @@ pursue:
   format: pdf
   incident_date: 7/30/2009
   incident_location: Las Vegas, Nevada
-  featured: true
   file: https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf
   thumbnail: https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.jpg
   paired:

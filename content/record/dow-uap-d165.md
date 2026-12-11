@@ -19,7 +19,6 @@ pursue:
   format: pdf
   incident_date: 7/15/05
   incident_location: Western United States
-  featured: true
   file: https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D165-Unresolved_Radar_Detection_North_America-2023.pdf
   thumbnail: https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D165-Unresolved_Radar_Detection_North_America-2023.jpg
 links:
