@@ -512,6 +512,14 @@ ${feedItems.map(e => `<item><title>${esc(`${kindOf(e)}: ${e.name}${e.date ? ` ($
     upcoming: [...featured, ...recent].filter(e => e.date > today).sort((x, y) => String(x.date).localeCompare(String(y.date))).map(digestItem),
     recent: [...featured, ...recent].filter(e => e.date <= today && dateEnd(e.end || e.date) >= since3w).sort((x, y) => String(y.date).localeCompare(String(x.date))).map(digestItem),
     added: added.filter(e => e.added >= since3w).map(digestItem) }));
+  // alert.json: the email the admin page proposes for the latest PURSUE release that has its file here, in the
+  // files' own words: the release's first statement, then its highlights on the PURSUE file, top picks first
+  // (api/alert.mjs has the format; `npm run alert` makes the same email). Public already, on those pages.
+  const pu = byId.get('pursue')?.pursueStats, rel = pu && [...pu.releases].reverse().find(r => r.event && byId.get(r.event)?.facts?.[0]?.text);
+  const alertPicks = rel ? (pu.highlights || []).filter(x => x.release === rel.n && byId.has(x.file) && x.why).sort((x, y) => (y.top ? 1 : 0) - (x.top ? 1 : 0)).slice(0, 5)
+    .map(x => ({ title: byId.get(x.file).name, url: `${SITE_URL}${byId.get(x.file).path}`, line: x.why })) : [];
+  fs.writeFileSync(path.join(site, 'alert.json'), JSON.stringify(alertPicks.length ? { release: rel.n, subject: `PURSUE Release ${rel.n} is out: ${alertPicks[0].title}`,
+    content: { release: rel.n, intro: byId.get(rel.event).facts[0].text, picks: alertPicks, page: `${SITE_URL}${byId.get(rel.event).path}` } } : {}));
   // <lastmod>: when each page's visible content last changed (frozen in content/lastmod.json), not the build date
   const statics = ['about', 'privacy'].map(n => ({ path: `/${n}`, file: `site/${n}.html`, title: n, description: '', body: fs.readFileSync(path.join(site, `${n}.html`), 'utf8') }));
   const lastmod = pageDates([...indexed, ...statics]);

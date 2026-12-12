@@ -75,6 +75,67 @@ test('the admin page: nothing for others; figures, compose, save, preview, sched
   assert.deepEqual(blocked, [], 'nothing on the page was refused by its policy');
 });
 
+// The PURSUE release alert (section 19): proposed from the latest release's file and highlights, edited, tested, sent
+// with a code to the members who asked for it, and refused a second time for the same release.
+test('the admin page: a release alert is drafted from the release, sent with a code, and only once', { skip }, async () => {
+  const first = await open('/timeline'), p = await first.browser().newPage();
+  await p.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true });
+  const blocked = []; p.on('console', m => { if (/Content Security Policy/i.test(m.text())) blocked.push(m.text()); });
+  await p.goto(origin() + '/admin', { waitUntil: 'networkidle2' });
+  await call(p, 'DELETE', '/api/session', {});
+  await signIn(p, 'member@example.com');
+  assert.equal(await call(p, 'PUT', '/api/subscriptions/pursue', { on: true, placement: 'account', wording: '2026-12-b' }), 200);
+  await call(p, 'DELETE', '/api/session', {});
+  await signIn(p, DEV_ADMIN);
+  await p.goto(origin() + '/admin', { waitUntil: 'networkidle2' });
+  await says(p, /1 person would get an alert sent now/);
+  const { mail, app } = await accounts();
+  const draft = async () => { await click(p, 'Draft the alert for the latest release'); await p.waitForSelector('#ow iframe.ow-frame'); };
+  await draft();
+  await says(p, /For PURSUE Release \d+\./);
+  assert.match(await p.$eval('#ow input[type=text]', el => el.value), /^PURSUE Release \d+ is out: \S/);
+  assert.match(await p.$eval('#ow iframe.ow-frame', f => `${f.getAttribute('sandbox')}|${f.srcdoc}`), /^\|[^]*PURSUE Release \d+[^]*utm_source=alert[^]*The whole release[^]*RESEND_UNSUBSCRIBE_URL/);
+  const picks = await p.$$eval('#ow .ow-item', xs => xs.length);
+  assert.ok(picks >= 3 && picks <= 5, `three to five files, got ${picks}`);
+  await p.$eval('#ow input[type=text]', el => { el.value = 'The release is out'; el.dispatchEvent(new Event('input', { bubbles: true })); });
+  await click(p, 'Save draft');
+  await says(p, /Saved\./);
+  const tests = mail.tests.length;
+  await click(p, 'Send me a test');
+  await says(p, /Test sent to your own address/);
+  assert.deepEqual([mail.tests.length - tests, mail.tests.at(-1).to, mail.tests.at(-1).subject], [1, DEV_ADMIN, '[Test] The release is out']);
+  // send it now, confirmed with a code
+  const send = async () => {
+    await app.q`delete from limit_counter`;
+    const n = mail.codes.length;
+    await click(p, 'Send now…');
+    await p.waitForSelector('#ow input[name=code]');
+    for (let i = 0; i < 50 && mail.codes.length === n; i++) await wait(100);
+    await p.type('#ow input[name=code]', mail.codes.at(-1).code);
+    await p.$eval('#ow form', f => f.requestSubmit());
+  };
+  const before = mail.broadcasts.size;
+  await send();
+  await says(p, /Sent to 1 person/);
+  const sent = [...mail.broadcasts.values()].at(-1);
+  assert.deepEqual([mail.broadcasts.size - before, sent.status, sent.topic, sent.subject], [1, 'sent', 'pursue', 'The release is out']);
+  assert.match(sent.name, /^pursue-release-\d\d$/);
+  assert.equal(await p.$$eval('#ow button', bs => bs.some(b => b.textContent === 'Copy into a new draft')), false, 'a sent alert is not copied into a second one');
+  // a second alert for the same release: refused, and nothing more goes out
+  await click(p, '← All alerts');
+  await says(p, /Weekly digest/);
+  await draft();
+  await send();
+  await says(p, /A release gets one alert\./);
+  assert.equal(mail.broadcasts.size - before, 1);
+  await click(p, 'Not yet');
+  await click(p, 'Delete draft'); await click(p, 'Really delete it?');
+  await says(p, /Draft deleted/);
+  assert.deepEqual((await app.q`select status from broadcast_draft where topic = 'pursue'`).map(r => r.status), ['sent']);
+  assert.equal(await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false, 'no sideways scroll on a phone');
+  assert.deepEqual(blocked, [], 'nothing on the page was refused by its policy');
+});
+
 // Ad blockers hide anything whose class or id looks like an advert's ("ad-main", "ad-row", id "ad"): with those names
 // the owner saw the page flash and go blank. The page's own names start with "ow-".
 test('the admin page uses no name an ad blocker hides', async () => {

@@ -228,7 +228,7 @@ export function createApp({ db, mail, env, now = Date.now }) {
     let key = `${request.method} ${url.pathname.replace(/\/$/, '')}`, arg;
     let m;
     if ((m = key.match(/^PUT \/api\/subscriptions\/([a-z]+)$/))) { key = 'PUT /api/subscriptions/:topic'; arg = m[1]; }
-    else if ((m = key.match(/^(GET|PUT|DELETE|POST) \/api\/admin\/digests\/(\d{1,12})(\/[a-z]+)?$/))) { key = `${m[1]} /api/admin/digests/:id${m[3] || ''}`; arg = Number(m[2]); }
+    else if ((m = key.match(/^(GET|PUT|DELETE|POST) \/api\/admin\/(digests|alerts)\/(\d{1,12})(\/[a-z]+)?$/))) { key = `${m[1]} /api/admin/${m[2]}/:id${m[4] || ''}`; arg = Number(m[3]); }
     const route = routes[key];
     if (!route) return fail(404, 'not-found');
     // every write but the signed webhook must come from our own pages

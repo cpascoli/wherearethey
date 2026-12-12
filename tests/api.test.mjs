@@ -354,7 +354,7 @@ test('the admin routes exist for the owner alone', async () => {
   const { client } = await setup(withDigest);
   const out = client(), member = client('198.51.100.2'), owner = client('198.51.100.3');
   await member.signIn('m@example.com');
-  for (const c of [out, member]) for (const [m, p] of [['GET', '/api/admin/stats'], ['GET', '/api/admin/digests'], ['POST', '/api/admin/digests'], ['GET', '/api/admin/digests/1'], ['POST', '/api/admin/digests/1/send'], ['POST', '/api/admin/code']])
+  for (const c of [out, member]) for (const [m, p] of [['GET', '/api/admin/stats'], ['GET', '/api/admin/digests'], ['POST', '/api/admin/digests'], ['GET', '/api/admin/digests/1'], ['POST', '/api/admin/digests/1/send'], ['GET', '/api/admin/alerts'], ['POST', '/api/admin/alerts'], ['GET', '/api/admin/alerts/1'], ['POST', '/api/admin/alerts/1/send'], ['POST', '/api/admin/code']])
     assert.deepEqual([(await c(m, p, m === 'GET' ? undefined : DIGEST)).status, m, p], [404, m, p]);
   assert.equal((await owner.signIn(OWNER)).body.admin, true);
   assert.equal((await owner('GET', '/api/admin/stats')).status, 200);
@@ -434,4 +434,60 @@ test('sending a digest needs a fresh code and the version reviewed; scheduling c
   assert.deepEqual([now.status, now.body.status], [200, 'sent']);
   assert.equal((await owner('DELETE', `/api/admin/digests/${d.id}`)).status, 409);
   assert.equal((await q`select 1 from verification where identifier like '%forget-password%'`).length, 0);
+});
+
+// ── the PURSUE release alert from the admin page (docs/accounts.md, section 19) ──
+const ALERT = { subject: 'PURSUE Release 9 is out: a case', content: { release: 9, intro: 'Release 09 added 81 records <b>.', page: 'https://wherearethey.info/event/pursue-release-09-2026', picks: [
+  { title: 'A case & its files', url: 'https://wherearethey.info/incident/x', line: 'What the records say.' }, { title: '', url: '', line: 'dropped: no title' }] } };
+
+test('an alert draft: its own routes, the release number kept, the email written as `npm run alert` writes it', async () => {
+  const { client } = await setup(withDigest);
+  const owner = client('198.51.100.9'); await owner.signIn(OWNER);
+  const post = change => { const a = structuredClone(ALERT); change(a); return owner('POST', '/api/admin/alerts', a); };
+  assert.equal((await post(a => { a.content.release = 'nine'; })).body.error, 'release');
+  assert.equal((await post(a => { a.content.page = 'https://evil.example/x'; })).body.error, 'link');
+  assert.equal((await post(a => { a.content.picks[0].url = ''; })).body.error, 'link', 'every file is linked');
+  assert.equal((await post(a => { a.content.picks = []; })).body.error, 'content');
+  assert.equal((await post(a => { a.content.intro = ' '; })).body.error, 'content');
+  const d = (await owner('POST', '/api/admin/alerts', ALERT)).body;
+  assert.deepEqual([d.status, d.version, d.content.release, d.content.picks.length], ['draft', 1, 9, 1]);
+  assert.match(d.html, /PURSUE Release 9[^]*Release 09 added 81 records &lt;b&gt;\.[^]*href="https:\/\/wherearethey\.info\/incident\/x\?utm_source=alert&amp;utm_medium=email"[^]*A case &amp; its files/);
+  assert.match(d.text, /The whole release: https:\/\/wherearethey\.info\/event\/pursue-release-09-2026\?utm_source=alert&utm_medium=email[^]*asked for an email when a PURSUE release is out[^]*RESEND_UNSUBSCRIBE_URL/);
+  // the two kinds don't see each other's drafts
+  assert.equal((await owner('GET', `/api/admin/digests/${d.id}`)).status, 404);
+  assert.equal((await owner('PUT', `/api/admin/digests/${d.id}`, { ...DIGEST, version: 1 })).status, 404);
+  assert.deepEqual([(await owner('GET', '/api/admin/digests')).body.digests.length, (await owner('GET', '/api/admin/alerts')).body.alerts.length], [0, 1]);
+  // the script's email is the same one, from the same text
+  const { render } = await import('../api/alert.mjs'), { draft } = await import('../scripts/alert.mjs');
+  const s = draft(9);
+  assert.deepEqual(render({ subject: s.subject, content: s.content }), { html: s.html, text: s.text });
+  assert.match(s.name, /^pursue-release-09$/);
+});
+
+test('an alert goes to the members who asked for it, with a code, and once per release', async () => {
+  const { client, mail, clock } = await setup(withDigest);
+  const owner = client('198.51.100.9'); await owner.signIn(OWNER);
+  const code = async () => { clock.t += 3600000; assert.equal((await owner('POST', '/api/admin/code', {})).status, 202); return mail.last(OWNER); };
+  const d = (await owner('POST', '/api/admin/alerts', ALERT)).body;
+  const send = (id, extra) => owner('POST', `/api/admin/alerts/${id}/send`, { version: 1, ...extra });
+  assert.equal((await send(d.id, { code: await code() })).body.error, 'nobody');
+  // one member with the alert, one with the digest only: the alert reaches the first
+  const a = client('198.51.100.1'); await a.signIn('a@example.com', sub);
+  const b = client('198.51.100.2'); await b.signIn('b@example.com'); await b('PUT', '/api/subscriptions/digest', { on: true, placement: 'account', wording: W2 });
+  assert.equal((await owner('GET', '/api/admin/alerts')).body.recipients, 1);
+  assert.equal((await owner('POST', `/api/admin/alerts/${d.id}/test`, {})).status, 202);
+  assert.deepEqual([mail.tests.at(-1).to, mail.tests.at(-1).subject, mail.broadcasts.size], [OWNER, `[Test] ${ALERT.subject}`, 0]);
+  // a draft for this release already waits at Resend (made by `npm run alert`): refused
+  const theirs = await mail.createBroadcast({ name: 'pursue-release-09', topic: 'pursue', subject: 'x' });
+  assert.equal((await send(d.id, { code: await code() })).body.error, 'already');
+  await mail.deleteBroadcast(theirs);
+  const ok = await send(d.id, { code: await code() });
+  assert.deepEqual([ok.status, ok.body.status, ok.body.recipients], [200, 'sent', 1]);
+  assert.deepEqual([...mail.broadcasts.values()].map(x => [x.status, x.topic, x.name, x.subject]), [['sent', 'pursue', 'pursue-release-09', ALERT.subject]]);
+  // a second alert for the same release is refused before a code is spent; another release's is not
+  const again = (await owner('POST', '/api/admin/alerts', ALERT)).body, c = await code();
+  assert.equal((await send(again.id, { code: c })).body.error, 'already');
+  const next = structuredClone(ALERT); next.content.release = 10;
+  const ten = (await owner('POST', '/api/admin/alerts', next)).body;
+  assert.deepEqual([(await send(ten.id, { code: c })).body.status, mail.broadcasts.size], ['sent', 2]);
 });

@@ -16,7 +16,7 @@ export async function production(env) {
   // address: the one account that gets the admin routes; unset, there are none)
   const db = await pgDb(env.DATABASE_URL), topics = { pursue: env.RESEND_TOPIC_PURSUE, digest: env.RESEND_TOPIC_DIGEST || undefined };
   const mail = resendMail({ sendKey: env.RESEND_SEND_KEY, contactsKey: env.RESEND_CONTACTS_KEY, topics, segment: env.RESEND_SEGMENT });
-  const app = createApp({ db, mail, env: { origin: 'https://wherearethey.info', secret: env.BETTER_AUTH_SECRET, limitKey: env.LIMIT_HMAC_KEY, webhookSecret: env.RESEND_WEBHOOK_SECRET, topics, admin: env.ADMIN_EMAIL } });
+  const app = createApp({ db, mail, env: { origin: 'https://wherearethey.info', secret: env.BETTER_AUTH_SECRET, limitKey: env.LIMIT_HMAC_KEY, webhookSecret: env.RESEND_WEBHOOK_SECRET, topics, admin: env.ADMIN_EMAIL, address: env.ALERT_ADDRESS } });
   return { app, db, mail };
 }
 
