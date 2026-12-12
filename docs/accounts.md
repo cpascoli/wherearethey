@@ -237,6 +237,8 @@ The IP is `context.ip`, never a header the client can set. Our counters replace 
 
 The owner sends a test to themself, reads it, then sends from Resend.
 
+Since 11 December 2026 the alert can also be drafted, tested and sent from `/admin` (section 19); the command stays, and the two refuse each other's second alert for a release.
+
 ## 9. What is kept
 
 | Data | Where | Until |
@@ -412,13 +414,41 @@ Built on 25 November 2026 at the owner's request: the digest, and a page to run 
 
 All answer `404` unless the session is the owner's.
 
-**Not in it:** the PURSUE release alert (still `npm run alert`, which reads the content files), delivery figures (Resend's API gives none; they are on its dashboard), a support request in the digest (it would need a postal address first: section 13), and reader statistics.
+**Not in it:** delivery figures (Resend's API gives none; they are on its dashboard), a support request in the digest (it would need a postal address first: section 13), and reader statistics.
 
 **Owner's setup, in this order**
 - [ ] Resend: a topic "Weekly digest", **default opt-out**, public.
 - [ ] `npm run accounts:migrate` (backs up, applies `002_digest.sql`, grants the function's role the new table). Before the deploy: the new code reads the table only on the admin routes, so the order is safe either way, but the digest switch fails until it has run.
 - [ ] Netlify, Production context: `ADMIN_EMAIL` (your sign-in address, marked secret) and `RESEND_TOPIC_DIGEST` (the topic's id). Set `RESEND_TOPIC_DIGEST` last: it is what shows the digest to members.
 - [ ] Deploy, sign in, open `/admin`, compose a draft, send yourself a test, then schedule one to yourself and take it back.
+
+## 19. The PURSUE release alert on the admin page
+
+Built on 11 December 2026 at the owner's request, after release 09: the alert run from `/admin` like the digest, instead of the command line and Resend's own pages.
+
+**The proposal.** The API has no content files, so the build writes it: `site/alert.json` (`scripts/pages.mjs`), for the latest release that has its file here (`ev-pursue-release-NN`), with the subject, the release file's first statement as the opening, the release's highlights on the PURSUE file (top picks first, at most five, each with its `why`) and the release's page. It is made of text already public on those pages. Because it is deployed with the pages, a release whose alert can be drafted is live. "Draft the alert for the latest release" on `/admin` saves it as a draft.
+
+**The draft.** A row in `broadcast_draft` with topic `pursue` (migration `003_alert_drafts.sql`), as structured text (`api/alert.mjs`): the release's number, an opening, one to five files (title, link, line) and the release's page. Links are pages of the archive only, tagged `utm_source=alert`. The owner edits all of it but the number; keep each line to what the records or the release's file say. `api/alert.mjs` writes the email for both the admin page and `npm run alert`, so they send the same one.
+
+**Review and send:** as the digest (section 18): the email as the server wrote it, "Send me a test" to the owner alone, then now or at a time, with a fresh emailed code and the version reviewed, after members' pending choices are pushed to Resend. It goes to the members with the release alert on.
+
+**Once per release.** A send is refused (`already`) when another alert for the same release was sent or scheduled from here, or when Resend holds a broadcast named `pursue-release-NN` (what `npm run alert` creates, and what a send from here is named). A scheduled alert taken back is deleted at Resend and can be sent again. A sent alert is not offered "Copy into a new draft".
+
+**What it does not do.** `npm run alert` reconciles first: it pulls unsubscribes made at Resend and removes contacts with no member. The admin page relies on the webhook for those, as the digest does. Resend never sends to someone who unsubscribed there, so nobody is emailed against their choice, but the count shown can be one or two high. Run `npm run alert -- pursue <n> --dry` to read the proposal from the working copy before a release is pushed.
+
+| Endpoint | Does |
+|---|---|
+| `GET /api/admin/alerts`, `POST` | List; create a draft |
+| `GET`, `PUT`, `DELETE /api/admin/alerts/:id` | Read with the rendered email; save (`version`); delete a draft |
+| `POST /api/admin/alerts/:id/test` | The email to the owner alone |
+| `POST /api/admin/alerts/:id/send` | `code, version, at?`: send or schedule; `already` for a release that has had its alert |
+| `POST /api/admin/alerts/:id/cancel` | Take a scheduled one back |
+
+Sends from the admin page share one limit: three a day, digests and alerts together.
+
+**Owner's setup**
+- [ ] `npm run accounts:migrate` (backs up, applies `003_alert_drafts.sql`). Until it has run, saving an alert draft fails; nothing else changes.
+- [ ] Deploy, open `/admin`, draft the alert, send yourself a test.
 
 ## References
 

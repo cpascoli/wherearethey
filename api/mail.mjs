@@ -73,6 +73,8 @@ export function resendMail({ sendKey, contactsKey, topics = {}, segment, fetch =
     async deleteBroadcast(id) { try { await call(contactsKey, 'DELETE', `/broadcasts/${id}`); } catch (e) { if (e.status !== 404) throw e; } },
     // { status, … } as Resend has it, or null when it has none by that id
     async getBroadcast(id) { try { return await call(contactsKey, 'GET', `/broadcasts/${id}`); } catch (e) { if (e.status === 404) return null; throw e; } },
+    // the id of a broadcast with that name (a draft, scheduled or sent), or null: a release's alert goes out once
+    async findBroadcast(name) { return (await call(contactsKey, 'GET', '/broadcasts')).data?.find(b => b.name === name)?.id || null; },
     call: (method, path, body) => call(contactsKey, method, path, body), // for scripts/alert.mjs
   };
 }
@@ -98,6 +100,7 @@ export function fakeMail({ print = false, fail = {} } = {}) {
     async sendBroadcast(id, at) { if (m.fail.sendBroadcast) throw new MailError(500); const b = m.broadcasts.get(id); b.status = at ? 'scheduled' : 'sent'; b.at = at; if (print) console.log(`  ✉  broadcast "${b.subject}" ${at ? `scheduled for ${at}` : 'sent'}`); },
     async deleteBroadcast(id) { m.broadcasts.delete(id); },
     async getBroadcast(id) { return m.broadcasts.get(id) || null; },
+    async findBroadcast(name) { return [...m.broadcasts].find(([, b]) => b.name === name)?.[0] || null; },
     async deleteContact(id) { if (m.fail.delete) throw new MailError(500); m.contacts.delete(id); m.deleted.push(id); },
     last: email => m.codes.findLast(c => c.email === email)?.code,
   };

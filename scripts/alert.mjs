@@ -11,36 +11,25 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, readEntries } from './lib.mjs';
 
-const SITE = 'https://wherearethey.info';
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+import { render, broadcastName, SITE } from '../api/alert.mjs';
+
 // a file's opening: whole sentences up to about `max` characters, and always the first one (never cut mid-sentence)
 const firstSentences = (t, max = 260) => { const s = String(t || '').replace(/^\*Sources:.*$/gm, '').replace(/[*_`]|\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ').trim().match(/[^.!?]+[.!?]+(?=\s|$)/g) || []; let out = ''; for (const x of s) { if (out && (out + x).length > max) break; out += x; } return out.trim(); };
-const tagged = u => `${u}${u.includes('?') ? '&' : '?'}utm_source=alert&utm_medium=email`; // the same for every reader
 
-// The email for PURSUE release n, from the files: { subject, text, html, picks }
+// The email for PURSUE release n, from the files: { subject, content, text, html, picks, page, name }. The email itself
+// is written by api/alert.mjs, as for a draft made on the admin page.
 export function draft(n, { entries = readEntries(), slugs = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/slugs.json'), 'utf8')), address } = {}) {
   const byId = new Map(entries.map(e => [e.id, e]));
-  const ev = byId.get(`ev-pursue-release-${String(n).padStart(2, '0')}`);
-  if (!ev) throw new Error(`no event for release ${n} (content/event/ev-pursue-release-${String(n).padStart(2, '0')}.md): file the release first`);
+  const ev = byId.get(`ev-${broadcastName(n)}`);
+  if (!ev) throw new Error(`no event for release ${n} (content/event/ev-${broadcastName(n)}.md): file the release first`);
   const url = id => `${SITE}/${slugs[id]}`;
   const lead = ev.data.facts?.[0]?.text;
   if (!lead) throw new Error("the release's event has no first statement to open the email with");
   const picks = (byId.get('pursue')?.data.highlights || []).filter(h => h.release === n && byId.has(h.file)).sort((a, b) => (b.top ? 1 : 0) - (a.top ? 1 : 0)).slice(0, 5)
-    .map(h => { const f = byId.get(h.file); return { name: f.data.name, url: tagged(url(h.file)), line: h.why || f.data.bio || firstSentences(f.body) }; }).filter(p => p.line);
+    .map(h => { const f = byId.get(h.file); return { title: f.data.name, url: url(h.file), line: h.why || f.data.bio || firstSentences(f.body) }; }).filter(p => p.line);
   if (picks.length < 3) throw new Error(`release ${n} has ${picks.length} highlights with a line on the PURSUE file: it needs three to five`);
-  const page = tagged(url(ev.id)), subject = `PURSUE Release ${n} is out: ${picks[0].name}`;
-  const why = 'You get this because you asked for an email when a PURSUE release is out, at wherearethey.info.';
-  const text = [lead, '', 'The files that matter:', '', ...picks.flatMap(p => [`${p.name}`, p.line, p.url, '']), `The whole release: ${page}`, '', '—', why,
-    'Unsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}', `Where Are They · Carlo Pascoli${address ? ` · ${address}` : ''}`].join('\n');
-  const html = `<div style="font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#142027;max-width:600px;margin:0 auto;padding:8px 4px">
-<p style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5b6a73;margin:0 0 6px">Where Are They · PURSUE Release ${n}</p>
-<p>${esc(lead)}</p>
-<p style="font-weight:600;margin:22px 0 6px">The files that matter</p>
-${picks.map(p => `<p style="margin:0 0 14px"><a href="${esc(p.url)}" style="color:#0f766e;font-weight:600">${esc(p.name)}</a><br>${esc(p.line)}</p>`).join('\n')}
-<p style="margin:22px 0"><a href="${esc(page)}" style="color:#0f766e">The whole release, record by record →</a></p>
-<p style="font-size:13px;color:#5b6a73;border-top:1px solid #dfe4e2;padding-top:12px;margin-top:26px">${esc(why)} <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color:#5b6a73">Unsubscribe</a> in one click.<br>Where Are They · Carlo Pascoli${address ? ` · ${esc(address)}` : ''}</p>
-</div>`;
-  return { subject, text, html, picks, page: url(ev.id), name: `pursue-release-${String(n).padStart(2, '0')}` };
+  const subject = `PURSUE Release ${n} is out: ${picks[0].title}`, content = { release: n, intro: lead, picks, page: url(ev.id) };
+  return { subject, content, ...render({ subject, content }, { address }), picks, page: content.page, name: broadcastName(n) };
 }
 
 // Make Resend's contacts say what the database says, never the other way round except for "off": someone who
