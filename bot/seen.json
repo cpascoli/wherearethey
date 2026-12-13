@@ -1,8 +1,8 @@
 {
   "https://thedebrief.org/feed/": {
-    "d": "2026-12-03",
+    "d": "2026-11-28",
     "v": "skip",
-    "why": "feed returned no items on 2026-12-03"
+    "why": "feed returned an HTML page (unreachable as RSS) on 2026-11-28"
   },
   "https://www.askapoluaps.com/p/news-comer-wants-public-ufo-hearing": {
     "d": "2026-12-03",
@@ -979,176 +979,6 @@
     "v": "skip",
     "why": "nothing new in window 2026-11-10..13: no release 08, no NDAA conference text or vote, no hearing announced, no AARO/ODNI statement"
   },
-  "https://avi-loeb.medium.com/a-new-galileo-project-observatory-for-high-resolution-imaging-and-spectroscopy-of-uap-d16daccd0cdb": {
-    "d": "2026-11-12",
-    "v": "runner-up",
-    "why": "Loeb/Weitsman Galileo Project radar+0.7 m telescope observatory in Ithaca; press release dated 2026-11-05 (outside window), plan already in the 11-10 Loeb item; score ~10 but out of window"
-  },
-  "https://avi-loeb.medium.com/can-a-spherical-object-speed-up-as-a-result-of-its-friction-on-air-2b45ce34ce80": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "Loeb blog 11-11: negative-mass speculation on Trump F-22 account; commentary, nothing new"
-  },
-  "https://www.aol.com/articles/didnt-wings-ex-navy-pilot-090359000.html": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "Soap Central/AOL write-up of Alex Dietrich on Sky History UK series; retells Nimitz 2004 account on file, nothing new"
-  },
-  "https://www.newsnationnow.com/latest-video/author-details-break-in-threat-against-uap-source-5zinlby_dna/": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "clip from the Reality Check Malmstrom/whistleblower episode t84b8Vyjek8, suggested 11-11; page captcha-blocked"
-  },
-  "https://www.einpresswire.com/article/955804169/society-for-uap-studies-sponsors-yale-symposium-on-extraordinary-claims-and-the-boundaries-of-knowledge": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "press release: SUAPS panel at Yale symposium Dec 4-5; organisation not on file, not anchored"
-  },
-  "https://www.leonarddavid.com/book-review-the-last-humans-ufos-global-security-and-the-threat-to-state-sovereignty/": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "book review; book not on file, commentary"
-  },
-  "news.google.com: Jellyfish UFO Alaska military base (Coast to Coast AM, Mashable India 11-11)": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "viral civilian video, no credible witness or official statement"
-  },
-  "news.google.com: Unisba 11-09 26-year air traffic controller Jason Judy / Graves": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "content farm re-post of a podcast clip; skipped 11-11"
-  },
-  "news.google.com: Trump 60 Minutes rewrites 11-09/10 (Fox affiliates, NY Post, SCMP, Hannity, Economic Times, UNILAD, IBT, Mathrubhumi, inkl, EurAsian Times)": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "duplicates of the 60 Minutes item (filed 11-10)"
-  },
-  "news.google.com: war.gov PURSUE page / DVIDS AARO unit page (11-09..11)": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "index pages re-crawled; no release 08 found"
-  },
-  "news.google.com: Daily Mail object accelerating (3I/ATLAS), Starlust Shostak, Debrief feed, SMBtech, NASA astronaut hiring, Disclosure Day, Bradley Walsh, Coast to Coast AM, Charisma Marzulli, Cybernews, Reason, ABC (misdated), Bol News": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "off-topic, entertainment, speculation, or repeats of items skipped 11-08..11"
-  },
-  "https://www.youtube.com/watch?v=dYPXINFcvmI": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "Joe Rogan #2560 David Grusch, uploaded 2026-09-30: outside window"
-  },
-  "https://www.youtube.com/watch?v=UHxJstZMVtg": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "MUFON Elizondo podcast uploaded 2026-10-07: outside window"
-  },
-  "web search 2026-11-12: AARO, war.gov release 08, UAPDA/FY2027 NDAA conference, House UAP hearing, ODNI/Gabbard, Grusch/Elizondo/Stratton/Graves/Fravor interviews, military pilot sightings": {
-    "d": "2026-11-12",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-09..12: no release 08, no NDAA conference text or vote, no hearing announced, no AARO/ODNI statement"
-  },
-  "https://www.newsnationnow.com/space/ufo/ufo-trump-airforce-pilots-avi-loeb/": {
-    "d": "2026-11-11",
-    "v": "news",
-    "why": "Loeb (UAP Science Advisory Council) on NewsNation 11-10: pilots reliable, no shock wave puzzle, passive radar; filed"
-  },
-  "https://www.youtube.com/watch?v=b9XXtlL1XfE": {
-    "d": "2026-11-11",
-    "v": "news",
-    "why": "Jesse Weber Live Loeb clip (5 min), video of the Loeb item; transcript fetch refused (429), listed to file"
-  },
-  "https://www.soapcentral.com/entertainment/i-speak-pilots-avi-loeb-addresses-trump-s-ufo-claims-air-force-s-reported-unusual-sightings": {
-    "d": "2026-11-11",
-    "v": "news",
-    "why": "write-up of the Loeb interview, second source (quotes not in the NewsNation article)"
-  },
-  "https://www.femalefirst.co.uk/bizarre/ufo-expert-admits-president-donald-trumps-pilot-claims-puzzle-1453473.html": {
-    "d": "2026-11-11",
-    "v": "skip",
-    "why": "rewrite of the NewsNation Loeb article; duplicate"
-  },
-  "https://www.youtube.com/watch?v=t84b8Vyjek8": {
-    "d": "2026-11-11",
-    "v": "suggest",
-    "why": "NewsNation Reality Check 57 min on Malmstrom 1967 EMP-test explanation; premiered 2026-11-11 ~01:00 UTC, not viewable at run time; check content next run"
-  },
-  "news.google.com: Trump F-22 rewrites 11-09/10 (EurAsian Times vows probe, Hannity, Fox, NY Post, BroBible, UNILAD, IBT, Mathrubhumi, HT, Economic Times, inkl, Medium)": {
-    "d": "2026-11-11",
-    "v": "skip",
-    "why": "duplicates of the 60 Minutes item (latest/2026-11-10)"
-  },
-  "news.google.com: AOL Mythland ex-government press officer Calvine RAF jet (11-10)": {
-    "d": "2026-11-11",
-    "v": "skip",
-    "why": "TV docuseries segment on Craig Lindsay/Calvine; account on file since 2022, nothing new found"
-  },
-  "news.google.com: Starlust Seth Shostak SETI interview (11-10)": {
-    "d": "2026-11-11",
-    "v": "skip",
-    "why": "commentary by SETI scientist not on file; nothing new about entries"
-  },
-  "news.google.com: Charisma LA Marzulli Roswell, Unisba Jason Judy/Graves, Daily Mail giant UFO near base, Daily Express alien hunter, Coast to Coast, NOW Toronto, Britannica, X Japan hotspot": {
-    "d": "2026-11-11",
-    "v": "skip",
-    "why": "civilian speculation, content farms, viral clips, repeats of items skipped 11-08..10"
-  },
-  "news.google.com: Debrief feed 11-09..10, SMBtech, NASA astronaut hiring, Luna/Mace/Markle, Burchett Blackburn seat, Eye Radio UAP saga (South Sudan)": {
-    "d": "2026-11-11",
-    "v": "skip",
-    "why": "not about UAP / off-topic"
-  },
-  "news.google.com: Reason UAP files, ABC Pentagon releases (misdated), DOW-UAP-PR052, Burlison owe-it (resurfaced), NewsNation ISS collision, Coulthart Q&A": {
-    "d": "2026-11-11",
-    "v": "skip",
-    "why": "repeats of items skipped 11-08..10"
-  },
-  "web search 2026-11-11: AARO, war.gov release 08, UAPDA/FY2027 NDAA conference, House UAP hearing, Grusch/Elizondo/Gallaudet/Graves/Mellon interviews, military pilot sightings": {
-    "d": "2026-11-11",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-08..11: no release 08, no NDAA conference text or vote, no hearing announced"
-  },
-  "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/": {
-    "d": "2026-11-10",
-    "v": "news",
-    "why": "Trump on 60 Minutes 2026-11-08: pilots' round object 3x F-22; hasn't heard of a secret program hidden from presidents; score 12"
-  },
-  "https://www.youtube.com/watch?v=m2aC8lAOQbg": {
-    "d": "2026-11-10",
-    "v": "news",
-    "why": "60 Minutes extended interview, filed as recording of the Trump item (UFO section 37:36)"
-  },
-  "news.google.com: Trump 60 Minutes pilots F-22 rewrites (Fox, NY Post, NewsNation, IBT, HT, Economic Times, UNILAD, BroBible, Benzinga, Soap Central, Mathrubhumi, inkl, AOL, 11-09)": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "duplicates of the 60 Minutes item; cited CBS transcript instead"
-  },
-  "news.google.com: Reason 11-09 What's Really in the Government's UAP Files?": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "opinion/recap of PURSUE releases on file"
-  },
-  "news.google.com: Daily Express 11-09 Commercial pilot of 20 years claims UFOs in photos": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "tabloid write-up, no named credible witness or anchor found"
-  },
-  "news.google.com: NewsNation 11-09 Astrophysicist: large object collision would destroy ISS; Daily Express Alien hunter Trump distract (11-09)": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "commentary on viral ISS-feed claim / civilian speculation; repeats of items skipped 11-06..09"
-  },
-  "news.google.com: Cybernews 11-09 Catastrophic disclosure; Scified Disclosure Day galleries; Bradley Walsh Sky History; SMBtech; Debrief feed 11-07..09": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "speculation, entertainment, off-topic"
-  },
-  "web search 2026-11-10: AARO, war.gov release 08, UAPDA/FY2027 NDAA conference, House UAP hearing, Grusch/Elizondo/Burchett": {
-    "d": "2026-11-10",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-07..10 beyond the Trump interview: no release 08, no NDAA conference text or vote, no hearing announced"
-  },
   "https://www.newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison/": {
     "d": "2026-12-04",
     "v": "runner-up",
@@ -1325,9 +1155,9 @@
     "why": "nothing new in window 2026-12-04..12-07: no release 09, no AARO statement, no NDAA conference text, no DIA response found, no hearing announced"
   },
   "https://www.theblackvault.com/documentarchive/feed/": {
-    "d": "2026-12-08",
+    "d": "2026-12-07",
     "v": "skip",
-    "why": "no items after 11-30 on 2026-12-08"
+    "why": "no items after 11-30 on 2026-12-07"
   },
   "https://www.newsnationnow.com/latest-video/jfk-the-cia-and-ufos-ross-coulthart-reacts-to-newly-reviewed-records": {
     "d": "2026-12-08",
@@ -1488,5 +1318,125 @@
     "d": "2026-12-10",
     "v": "skip",
     "why": "nothing new in window 2026-12-07..12-10: no release 09, no AARO statement, no hearing scheduled, no public DIA response"
+  },
+  "https://www.ibtimes.co.uk/stratton-cia-blocked-ufo-craft-transfer-1837827": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "IBTimes 12-10 Stratton: Lockheed held 12 craft, CIA blocked transfer to AAWSAP; rewrite of Stratton account already on james-ryder/jay-stratton"
+  },
+  "https://www.independent.ie/entertainment/nobody-knew-about-this.-it-was-a-complete-secret-the-irish-scientist-hired-by-the-us-to-look-for-ufos/a/165821299.html": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "Irish Independent 12-10 Colm Kelleher profile; original blocked (Cloudflare), standfirst retrospective on AAWSAP, nothing new found"
+  },
+  "news.google.com 2026-12-11: DeFi Rate, SMBtech, Pirates and Princesses, Roman telescope, Voyager, Mars Odyssey, Lebow novel, autosphere UAP Inc.": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "off-topic"
+  },
+  "news.google.com 2026-12-11: Debrief/Law360/Securities.io/Briefs Finance/Business Insider 12-08..10 Casepoint AARO contract": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "duplicates of Casepoint item filed on latest/2026-12-09"
+  },
+  "news.google.com 2026-12-11: Herald.Wales Broad Haven; Creepy Catalog Kecksburg; C2C UFO Disclosure best-of; American Thinker quiz; LADbible Baba Vanga": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "anniversary pieces, recaps, opinion or trivia"
+  },
+  "news.google.com 2026-12-11: Wisevoter/IBTimes/Yahoo/Christian Post 12-09..10 pastors spiritual deception, viral pastoral meeting": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "commentary; not credible on-record voices"
+  },
+  "news.google.com 2026-12-11: YouTube 12-09 Jay Stratton: How successful is the legacy program reverse engineering?": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "short clip, channel unidentified; Stratton legacy-program claims on file, Bialik podcast judged 12-10"
+  },
+  "web search 2026-12-11: AARO, war.gov release 09, FY2027 NDAA conference vote, Oversight hearing, ODNI/Gabbard, NewsNation": {
+    "d": "2026-12-11",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-08..12-11: no release 09, no AARO statement, no NDAA conference vote found, no hearing scheduled"
+  },
+  "https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/": {
+    "d": "2026-12-12",
+    "v": "skip",
+    "why": "PURSUE release 09 (12-11) already on file as ev-pursue-release-09 with its records"
+  },
+  "news.google.com 2026-12-12: Fox/Christian Post/IBTimes/Wisevoter pastors spiritual deception; C2C best-of; Coulthart Reality Check 12-08": {
+    "d": "2026-12-12",
+    "v": "skip",
+    "why": "commentary, not credible on-record voices, or judged earlier"
+  },
+  "news.google.com 2026-12-12: IBTimes/AOL 12-09..10 Stratton black triangle / Lockheed 12 craft; YouTube Stratton clip": {
+    "d": "2026-12-12",
+    "v": "skip",
+    "why": "judged 12-10/12-11"
+  },
+  "news.google.com 2026-12-12: NewsNation Reality Check 12-11 'Have UFOs been monitoring America's nuclear weapons for 80 years?'": {
+    "d": "2026-12-12",
+    "v": "skip",
+    "why": "journalist commentary; nothing new on record"
+  },
+  "news.google.com 2026-12-12: NewsNation/CBS/KEYE/WaPo/Valley News Live/Daily Mail/Express/BroBible/Wisevoter/Anadolu/NTD/C2C/MLQ 12-11 release 09": {
+    "d": "2026-12-12",
+    "v": "skip",
+    "why": "write-ups of PURSUE release 09 (basketball objects, smoke-like object, Minot email, 1952 Washington), already on file"
+  },
+  "news.google.com 2026-12-12: SMBtech, UAP auto parts, Artsy, Voyager, Roman telescope, LADbible, Wonkette, Kecksburg anniversary, Yokohama/Colombia viral clips": {
+    "d": "2026-12-12",
+    "v": "skip",
+    "why": "off-topic / trivia / civilian sightings"
+  },
+  "news.google.com 2026-12-12: Starlust 12-11 Bob Salas 1967 missile site": {
+    "d": "2026-12-12",
+    "v": "skip",
+    "why": "recap of testimony on file"
+  },
+  "web search 2026-12-12: AARO, NDAA FY2027 floor vote, Oversight hearing, Loeb on release 09, Graves on VFA-11 reports, whistleblower interviews": {
+    "d": "2026-12-12",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-09..12-12 besides release 09 (on file): no AARO statement, no NDAA vote found, no hearing scheduled, no on-record reactions found"
+  },
+  "https://avi-loeb.medium.com/alien-bodies-from-a-flying-saucer-reported-by-a-2006-e-mail-from-the-george-w-2988a10f38b4": {
+    "d": "2026-12-13",
+    "v": "news",
+    "why": "Loeb (council chair) 12-11 reading of PURSUE release 09: no footage, D272 2014 F/A-18F radar/IR case strongest, Minot email highly uncertain"
+  },
+  "https://www.newsnationnow.com/jesse-weber-live/future-ufo-file-drops-avi-loeb/": {
+    "d": "2026-12-13",
+    "v": "runner-up",
+    "why": "Loeb on Jesse Weber Live 12-11 re release 09; page 403, linked from the Medium item; video not found on YouTube"
+  },
+  "https://www.newsnationnow.com/latest-video/ross-coulthart-reacts-to-explosive-new-claims-about-secret-uap-experiments-reality-check-hnnbqomdxeo/": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "Coulthart (journalist) commentary on Barber biological-material claims filed 12-02"
+  },
+  "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "Samford 1952 press-conference audio is part of release 09, on file"
+  },
+  "news.google.com 2026-12-13: WaPo/CBS/NewsNation/KX/KFYR/AZ Family/Daily Mail/Sun/Express/IBTimes/Interesting Engineering/VICE/Nacionale 12-11..12 release 09 write-ups": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "write-ups of PURSUE release 09 (on file): Minot email, 1952 DC, smoke-like object, basketball object, Arizona"
+  },
+  "news.google.com 2026-12-13: NewsNation Vargas 12-12 glowing orbs UAP researcher; Soap Central UFO expert 1952 balls of fire": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "commentary on release 09 by researchers not on file / unnamed"
+  },
+  "news.google.com 2026-12-13: JFK Facts RFK hearing; Burchett daylight saving; Beliefnet pastors; SMBtech; Voyager; Disclosure Day; LADbible": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "off-topic / trivia / commentary"
+  },
+  "web search 2026-12-13: AARO, FY2027 NDAA vote, Oversight hearing, ODNI/Gabbard, UAP whistleblower": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-10..12-13 besides release 09 (on file) and Loeb commentary"
   }
 }
