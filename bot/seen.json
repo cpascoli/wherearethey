@@ -1488,5 +1488,40 @@
     "d": "2026-12-10",
     "v": "skip",
     "why": "nothing new in window 2026-12-07..12-10: no release 09, no AARO statement, no hearing scheduled, no public DIA response"
+  },
+  "https://avi-loeb.medium.com/alien-bodies-from-a-flying-saucer-reported-by-a-2006-e-mail-from-the-george-w-2988a10f38b4": {
+    "d": "2026-12-13",
+    "v": "news",
+    "why": "Loeb (UAP Science Advisory Council chair) on release 09; score 12/15"
+  },
+  "https://www.newsnationnow.com/jesse-weber-live/future-ufo-file-drops-avi-loeb/": {
+    "d": "2026-12-13",
+    "v": "runner-up",
+    "why": "Loeb interview on future releases, 12-12; NewsNation refused the fetch (403), text not read; same story as the Medium item"
+  },
+  "https://www.newsnationnow.com/politics/alien-body-seized-near-canada-robert-biby/": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "coverage of NARA-UAP-D001, already on file with release 09; page refused the fetch (403)"
+  },
+  "https://www.theblackvault.com/documentarchive/ 2026-12-12: Newly Released Audio Revisits the Air Force's Historic 1952 UFO Press Conference": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "recap of the Samford audio in release 09, already on file"
+  },
+  "news.google.com 2026-12-13: release 09 coverage (War Dept press release, CBS, KX/KFYR Minot, AZ Family, VICE, Newsmax, IBT, Daily Mail, Sun and rewrites)": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "release 09 filed as ev-pursue-release-09 on 12-11; nothing on record beyond the files"
+  },
+  "news.google.com 2026-12-13: IBT 12-10 Stratton, Lockheed 12 craft, $22 million plan": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "rewrite of the Osbourne interview on file (v-2026-11-24-osbourne-jay-stratton)"
+  },
+  "news.google.com 2026-12-13: NewsNation Reality Check 12-11/12 (nuclear weapons, 'secret UAP experiments'), Vargas 'glowing orbs' researcher, IBT Christian leaders, off-topic items": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "commentary or recap, no new on-record testimony identified; off-topic"
   }
 }
