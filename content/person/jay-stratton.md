@@ -158,6 +158,26 @@ facts:
     status: claimed
     by: jay-stratton
     source: v-2026-11-24-osbourne-jay-stratton@1:34:25
+  - text: "Of the 2005 video of a black triangle over a nuclear missile silo he says “I knew already it wasn't ours. And I confirmed that”: had it been an American company's project, he thinks they “probably would have pulled me into a room, made me sign some non-disclosure agreements”, “but they didn't do that.”"
+    status: claimed
+    by: jay-stratton
+    source: v-2026-12-08-bialik-jay-stratton@10:19
+  - text: "He says that while he led the UAP Task Force a Navy submarine surfaced and ran its reactor “up to 100%” with a research P-3 stationed nearby, that “UAP did come in”, and that this “proved the concept, the fact that you can absolutely lure these in”; an earlier two-week attempt in 2015 had drawn nothing."
+    status: claimed
+    by: jay-stratton
+    claims: [ uap-nuclear-sites ]
+    basis: first-hand
+    source: v-2026-12-08-bialik-jay-stratton@59:41
+  - text: "He does not believe Philip Corso's account that fiber optics came from a crashed craft, and says that tracing technologies he cannot find any development “where I go, this seems to leap frog normal process.”"
+    status: claimed
+    by: jay-stratton
+    source: v-2026-12-08-bialik-jay-stratton@1:05:18
+  - text: "Of the government's PURSUE releases he says “what's being released barely scratches the surface of what I've seen and that remains classified”, and that the most compelling information is being kept “not only from the public, but also from Congress and the President”."
+    status: claimed
+    by: jay-stratton
+    claims: [ programs-hidden-from-congress ]
+    basis: first-hand
+    source: v-2026-12-08-bialik-jay-stratton@1:54:39
 bio: "Jay Stratton is a retired U.S. intelligence official who spent more than 16 years investigating unidentified anomalous phenomena for the government, and was chief of air and space warfare at the Defense Intelligence Agency."
 ---
 

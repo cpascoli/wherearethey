@@ -33,6 +33,9 @@ facts:
   - text: "A preview of the findings was published in January 2025 and the final report in June 2025; it offers fourteen recommendations, starting with naming a federal lead for public UAP data and a dedicated service that would “collect testimonies, investigate cases and post its analyses publicly”."
     status: documented
     source: library/docs/doc-sky-canada-report-2025.pdf
+  - text: "On 26 November 2026 the House of Commons Standing Committee on Science and Research voted 11 to 0 to study the report over four meetings, one of them with the Chief Science Advisor, and to “request that the government table a comprehensive response to the report”."
+    status: documented
+    source: https://www.ourcommons.ca/DocumentViewer/en/45-1/SRSR/meeting-51/minutes
 ---
 
 The Sky Canada Project was a review by the Office of the Chief Science Advisor of Canada, Mona Nemer, of how reports of unidentified aerial phenomena (UAP) from the public are received and handled in Canada. Launched in the fall of 2022 and announced in early 2023, it was spurred by public interest and by developments in the United States. The office consulted federal departments and agencies (among them National Defence, NORAD, the RCAF, the RCMP, Transport Canada, NAV CANADA and the National Research Council), citizen groups and experts, compared the practice of G7 and Commonwealth countries, and commissioned an online survey of Canadians from Earnscliffe Strategies in 2024.

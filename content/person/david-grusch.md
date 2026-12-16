@@ -134,6 +134,10 @@ facts:
     claims: [ magenta-1933-crash ]
     basis: relayed
     source: v-jre-david-grusch@16:42
+  - text: "On 11 December 2026 The Debrief removed from its June 2023 story the material attributed to a pseudonymous source, “Jonathan Grey”, saying it “can no longer sufficiently substantiate the professional credentials originally attributed to this individual”; its note says this “reduces one component of the corroborative testimony” while the central reporting on Grusch and his whistleblower complaint “remains unaffected”, and that the authors stand by their sources."
+    status: documented
+    stance: disputes
+    source: https://thedebrief.org/intelligence-officials-say-u-s-has-retrieved-non-human-craft/
 bio: "David Grusch is a former U.S. Air Force intelligence officer and Afghanistan combat veteran who represented the National Reconnaissance Office on the UAP Task Force and co-led the National Geospatial-Intelligence Agency's UAP analysis. His sworn testimony of July 2023 made the crash-retrieval allegation a matter of congressional record."
 ---
 
