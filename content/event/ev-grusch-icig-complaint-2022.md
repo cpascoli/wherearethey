@@ -25,6 +25,10 @@ facts:
     status: claimed
     by: david-grusch
     source: v-2023-07-26-hearing-a@49:27
+  - text: "On 11 December 2026 The Debrief removed from its June 2023 story the material attributed to a pseudonymous source, “Jonathan Grey”, saying it “can no longer sufficiently substantiate the professional credentials originally attributed to this individual”; its note says this “reduces one component of the corroborative testimony” while the central reporting on Grusch and his whistleblower complaint “remains unaffected”, and that the authors stand by their sources."
+    status: documented
+    stance: disputes
+    source: https://thedebrief.org/intelligence-officials-say-u-s-has-retrieved-non-human-craft/
 ---
 
 In May 2022, David Grusch, a former Air Force and National Reconnaissance Office intelligence officer, filed a "Disclosure of Urgent Concern" and a reprisal complaint with the Intelligence Community Inspector General, alleging that information about UAP crash-retrieval programmes was being withheld from Congress.
