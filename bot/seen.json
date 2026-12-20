@@ -1,8 +1,8 @@
 {
   "https://thedebrief.org/feed/": {
-    "d": "2026-12-03",
+    "d": "2026-12-12",
     "v": "skip",
-    "why": "feed returned no items on 2026-12-03"
+    "why": "feed returns an HTML page, not RSS, on 2026-12-12; web search found no Debrief UAP item in window"
   },
   "https://www.askapoluaps.com/p/news-comer-wants-public-ufo-hearing": {
     "d": "2026-12-03",
@@ -50,9 +50,9 @@
     "why": "nothing new in window 2026-11-30..12-03: no AARO statement, no release 09, no NDAA conference text or vote, no hearing scheduled, no DIA response yet"
   },
   "https://www.liberationtimes.com/home?format=rss": {
-    "d": "2026-12-03",
+    "d": "2026-12-08",
     "v": "skip",
-    "why": "no items after 11-29 on 2026-12-03"
+    "why": "no items after 11-29 on 2026-12-08"
   },
   "news.google.com: Soap Central/Wisevoter/Yahoo 12-01 UFO whistleblower white egg; NewsNation Backscroll 12-01 Air Force retrieval program": {
     "d": "2026-12-02",
@@ -664,41 +664,6 @@
     "v": "skip",
     "why": "nothing new in window 2026-11-17..20: no release 08, no NDAA conference text or vote, no hearing announced, no new on-record testimony"
   },
-  "https://burlison.house.gov/media/press-releases/burlison-names-uap-whistleblower-jake-barber-senior-adviser": {
-    "d": "2026-11-19",
-    "v": "news",
-    "why": "Burlison office press release 11-18: Jake Barber named senior adviser on UAP; filed (score 13)"
-  },
-  "news.google.com: Quiver Quantitative / Newstalk KZRG 11-18 Burlison names Barber senior adviser": {
-    "d": "2026-11-19",
-    "v": "skip",
-    "why": "duplicates of the Burlison press release (filed)"
-  },
-  "https://askapoluaps.com/p/stephen-miller-promotion-unfortunate-for-uap": {
-    "d": "2026-11-19",
-    "v": "runner-up",
-    "why": "Ask a Pol (Laslo) 11-13, Burlison interview 11-10 on hiring Barber and Stephen Miller as chief of staff; outside window, superseded by the 11-18 official announcement. Score 9"
-  },
-  "news.google.com: NewsNation/IBTimes/AOL/inkl/Coast to Coast 11-18 Australian desert / Bass Strait orb summoning": {
-    "d": "2026-11-19",
-    "v": "skip",
-    "why": "TV/entertainment summoning attempt near Valentich area; no credible witness or official action"
-  },
-  "news.google.com: Coulthart Alaska jellyfish, SCU $100k campaign, ABC re-crawl, Backscroll 11-17, BroBible Oregon, Duke/Gazeta, Ideas Letter, Shostak/Starlust": {
-    "d": "2026-11-19",
-    "v": "skip",
-    "why": "already judged 11-14..18"
-  },
-  "news.google.com: Loeb KY26/JAXA Medium & Mashable India 11-16..18, HackerNoon jellyfish list, Foro3D 1952 Washington, Voyager 1, DeFi Rate/SMBtech noise": {
-    "d": "2026-11-19",
-    "v": "skip",
-    "why": "off-topic, commentary, history recaps, content farms"
-  },
-  "web search 2026-11-19: AARO, war.gov release 08, UAPDA/FY2027 NDAA conference, upcoming UAP hearing": {
-    "d": "2026-11-19",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-16..19: no release 08, no NDAA conference text or vote, no hearing scheduled"
-  },
   "https://www.newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison/": {
     "d": "2026-12-04",
     "v": "runner-up",
@@ -875,9 +840,9 @@
     "why": "nothing new in window 2026-12-04..12-07: no release 09, no AARO statement, no NDAA conference text, no DIA response found, no hearing announced"
   },
   "https://www.theblackvault.com/documentarchive/feed/": {
-    "d": "2026-12-08",
+    "d": "2026-12-12",
     "v": "skip",
-    "why": "no items after 11-30 on 2026-12-08"
+    "why": "no new items after 12-08 on 2026-12-12"
   },
   "https://www.newsnationnow.com/latest-video/jfk-the-cia-and-ufos-ross-coulthart-reacts-to-newly-reviewed-records": {
     "d": "2026-12-08",
@@ -1473,5 +1438,50 @@
     "d": "2026-12-19",
     "v": "skip",
     "why": "nothing new in window 2026-12-16..12-19: NDAA vote failed 12-16 (judged), no AARO statement, no hearing announced"
+  },
+  "https://www.aol.com/articles/cryopreserved-specimens-ufo-whistleblower-describes-183121000.html": {
+    "d": "2026-12-20",
+    "v": "news",
+    "why": "Barber (on file) on Burlison's Fresh Freedom ep. 82 (12-17): believes objects he recovered were made of 'material one'; via Soap Central write-up, YouTube jtFhezUuqdU refused fetch; score 10"
+  },
+  "https://www.soapcentral.com/entertainment/cryopreserved-specimens-adviser-ufo-whistleblower-describes-evidence-recovered-biological-metal-investigated": {
+    "d": "2026-12-20",
+    "v": "news",
+    "why": "original of the AOL-syndicated write-up filed as 2026-12-17-barber-fresh-freedom-recoveries-material-one"
+  },
+  "https://www.youtube.com/watch?v=jtFhezUuqdU": {
+    "d": "2026-12-20",
+    "v": "news",
+    "why": "Fresh Freedom ep. 82 'Inside the UAP Investigation' (Barber), 2326 s; recording of the 12-17 Barber item, YouTube refused fetch: video to file"
+  },
+  "https://www.foxnews.com/video/6409900973112": {
+    "d": "2026-12-20",
+    "v": "skip",
+    "why": "Fox News video 12-18 Luna on RFK files and her task force: same interview as the 12-18 Luna item filed in latest/2026-12-19"
+  },
+  "news.google.com 2026-12-20: 'The Battle for UFO Disclosure: Military Insiders vs. Corporate Power' (YouTube via Howl.link, 12-19)": {
+    "d": "2026-12-20",
+    "v": "skip",
+    "why": "aggregator link to an unidentified YouTube upload (t.co); no credible on-record speaker identified"
+  },
+  "news.google.com 2026-12-20: release 09 coverage 12-17..18 (Fox 'new batch of UAP footage', Hannity/Ben Hansen, KKTV Colorado, New Scientist, USNews 1952, Starlust exotic tissue vault, IBTimes Minot)": {
+    "d": "2026-12-20",
+    "v": "skip",
+    "why": "write-ups of PURSUE release 09, on file as ev-pursue-release-09; Hansen is a researcher outside the credible categories"
+  },
+  "news.google.com 2026-12-20: Curiosmos explainers 12-17..19 (Elizondo, AARO 757 reports, Robertson Panel, 2023 shootdowns, Kosloski, Kirkpatrick, Nimitz second flight, Rendlesham, GoFast/Gimbal, UAPDA archive, Bush Library pages)": {
+    "d": "2026-12-20",
+    "v": "skip",
+    "why": "explainers/profiles of material on file"
+  },
+  "news.google.com 2026-12-20: Daily Mail/UkrMedia SOHO object near the sun, Missouri lights, Southwest Midway, Delta DL500, Hancock NJ drones, Rogan/Gabbard hints, Malay Mail ufologist, Coulthart Reality Check/Backscroll, Vice UFOs Undisclosed, Roscommon documentary, ProtoThema billionaire": {
+    "d": "2026-12-20",
+    "v": "skip",
+    "why": "judged 12-17..12-19, trivia, civilian sightings, unnamed crews, journalist commentary, compilations or entertainment"
+  },
+  "web search 2026-12-20: AARO, Gabbard/ODNI, FY2027 NDAA, Oversight hearing, Grusch FOIA suit, whistleblower interviews, upcoming hearings": {
+    "d": "2026-12-20",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-17..12-20: no AARO statement, no NDAA vote, no hearing announced, no Grusch v. DoD ruling found"
   }
 }
