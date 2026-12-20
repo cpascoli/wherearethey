@@ -699,91 +699,6 @@
     "v": "skip",
     "why": "nothing new in window 2026-11-16..19: no release 08, no NDAA conference text or vote, no hearing scheduled"
   },
-  "https://www.liberationtimes.com/home/behind-the-white-houses-ufo-silence-alleged-briefings-investigations-and-an-uncertain-path-to-disclosure": {
-    "d": "2026-11-18",
-    "v": "runner-up",
-    "why": "Liberation Times (Sharp) 11-17 recap: WH spokesperson only refers to Trump 60 Minutes comments; Flowers (Disclosure Foundation) backs Carson select committee; mostly anonymous sources and known material. Score 9"
-  },
-  "news.google.com: EIN Presswire 11-16 Scientific Coalition for UAP Studies $100,000 camera-station campaign": {
-    "d": "2026-11-18",
-    "v": "runner-up",
-    "why": "SCU fundraising press release (peripheral entry); release text unreachable (EIN 404), no official action. Score 8"
-  },
-  "news.google.com: Gazeta Express 11-16 Charles Duke UFOs demonic; Ideas Letter 11-16 Unifying Flying Objects": {
-    "d": "2026-11-18",
-    "v": "skip",
-    "why": "rewrite of older Duke remarks; essay/commentary"
-  },
-  "news.google.com: NewsNation Backscroll 11-17 Airport sightings": {
-    "d": "2026-11-18",
-    "v": "skip",
-    "why": "compilation (Backscroll)"
-  },
-  "news.google.com: BroBible 11-17 Oregon family UFO; Pajiba/Coast to Coast pterodactyls; Coast to Coast AM 11-16..17": {
-    "d": "2026-11-18",
-    "v": "skip",
-    "why": "civilian anecdote, entertainment, radio talk shows"
-  },
-  "news.google.com: Loeb KY26/JAXA (Medium, Mashable India, Soap Central, WRGA, AOL 11-15..17)": {
-    "d": "2026-11-18",
-    "v": "skip",
-    "why": "interstellar-object commentary, not about an entry-specific UAP event"
-  },
-  "news.google.com: Coulthart jellyfish, Loeb legacy program, Reality Check, ABC re-crawl, Herald.Wales, Starlust, SMBtech, Debrief feed 11-14..17": {
-    "d": "2026-11-18",
-    "v": "skip",
-    "why": "already judged 11-14..17 / off-topic / content farms"
-  },
-  "web search 2026-11-18: AARO, war.gov release 08, UAPDA/FY2027 NDAA conference, upcoming UAP hearing, ODNI/Gabbard, Grusch/Elizondo/Gallaudet/Graves/Mellon interviews, NewsNation": {
-    "d": "2026-11-18",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-15..18: no release 08, no NDAA conference text or vote, no hearing scheduled, no new on-record interview"
-  },
-  "web search 2026-11-17: AARO, war.gov release 08, UAPDA/FY2027 NDAA conference, upcoming UAP hearing, ODNI/Gabbard, Grusch/Elizondo/Stratton/Mellon/Burchett interviews, NewsNation": {
-    "d": "2026-11-17",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-14..17: no release 08, no NDAA conference text or vote, no hearing announced, no new on-record statement"
-  },
-  "news.google.com: NewsNation 11-16 Ross Coulthart wants closer look at Alaska jellyfish UFO": {
-    "d": "2026-11-17",
-    "v": "skip",
-    "why": "journalist commentary on viral civilian video (skipped 11-12..16); no credible witness or official statement"
-  },
-  "news.google.com: Herald.Wales 11-15 Broad Haven UFO mystery could resurface after Trump pledges files": {
-    "d": "2026-11-17",
-    "v": "skip",
-    "why": "local recap of the 1977 case on file; speculation, nothing new"
-  },
-  "news.google.com: Daily Observer 11-16 So, aliens are real then?; Coast to Coast AM 11-15..16 (Federal Secrets/NHI, Chile saucer, telescope)": {
-    "d": "2026-11-17",
-    "v": "skip",
-    "why": "opinion column, radio talk shows; nothing new on record"
-  },
-  "news.google.com: Starlust Shostak 11-14/16, Soap Central KY26 11-15, Mashable/Zamin jellyfish 11-16, Gospel Coalition, UNILAD FAA, SMBtech, Starship": {
-    "d": "2026-11-17",
-    "v": "skip",
-    "why": "commentary, viral video rewrites, off-topic, content farms; repeats of items skipped 11-14..16"
-  },
-  "news.google.com: NewsNation/Fox One 11-15 Loeb legacy program / jellyfish; Fox News Kirkpatrick jellyfish rewrites": {
-    "d": "2026-11-17",
-    "v": "skip",
-    "why": "already judged 11-15..16 (runner-ups)"
-  },
-  "https://www.newsnationnow.com/podcasts-newsnation/reality-check/trump-administration-covert-ufo-program/amp/": {
-    "d": "2026-11-17",
-    "v": "skip",
-    "why": "Coulthart Skywatcher/covert-program column, months old, anonymous sources; outside window"
-  },
-  "https://www.foxnews.com/video/6399755953112": {
-    "d": "2026-11-17",
-    "v": "skip",
-    "why": "Hannity podcast with Burchett/Elizondo aired 2026-06-30; outside window"
-  },
-  "https://www.cnn.com/2026/11/15/politics/army-soldier-whistleblower-complaint": {
-    "d": "2026-11-17",
-    "v": "skip",
-    "why": "Army whistleblower on Kuwait drone strike; not UAP"
-  },
   "https://www.newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison/": {
     "d": "2026-12-04",
     "v": "runner-up",
@@ -1463,5 +1378,100 @@
     "d": "2026-12-17",
     "v": "skip",
     "why": "nothing new in window 2026-12-14..12-17 beyond the above; NDAA rule failed again 12-15, no AARO statement, no hearing announced"
+  },
+  "news.google.com 2026-12-18: NewsNation 12-17 Harvard's Avi Loeb says best is yet to come from UAP file release": {
+    "d": "2026-12-18",
+    "v": "skip",
+    "why": "NewsNation 12-17 Loeb 'best is yet to come' on release 09: repeats his commentary filed 12-11/12-13; page not reached, no new detail"
+  },
+  "news.google.com 2026-12-18: release 09 coverage 12-15..17 (Newsweek, Fox/Hannity, NY Post, IBTimes Minot email, Times Now, Starlust vault, EarthSky, IndyStar, New Scientist, Mashable, Fox 10, The Tab, USA Herald)": {
+    "d": "2026-12-18",
+    "v": "skip",
+    "why": "write-ups of PURSUE release 09 records, on file as ev-pursue-release-09"
+  },
+  "news.google.com 2026-12-18: Bernama/Malay Mail/Newswav 12-16..17 'Pentagon UFO files offer no evidence of alien life, says US ufologist'": {
+    "d": "2026-12-18",
+    "v": "skip",
+    "why": "unnamed/uncredible ufologist commentary; original not reached"
+  },
+  "news.google.com 2026-12-18: Coulthart Reality Check 12-17 (files, congressional setbacks, 2027); thecomeback Rogan on Gabbard 12-17": {
+    "d": "2026-12-18",
+    "v": "skip",
+    "why": "journalist commentary; Rogan relaying hints about Gabbard, no on-record statement by Gabbard"
+  },
+  "news.google.com 2026-12-18: IBTimes 12-17 Larry Hancock New Jersey drones 400-500 mph; Alberino on Rogan #2597; Greg Goins UFOs & UAPs For Dummies (Rutgers); Lights Above the Lake review": {
+    "d": "2026-12-18",
+    "v": "skip",
+    "why": "researchers/authors outside the credible categories; documentary review not anchored"
+  },
+  "news.google.com 2026-12-18: Delta DL500 Oklahoma lights (Daily Mail/IBTimes/Coast to Coast 12-16..17)": {
+    "d": "2026-12-18",
+    "v": "skip",
+    "why": "judged 12-17 as runner-up: unnamed crew, unauthenticated ATC audio, not anchored"
+  },
+  "news.google.com 2026-12-18: Vice UFOs Undisclosed, Curiosmos explainers (Graves, Mellon, Burchett, Luna, Burlison, Kirkpatrick, Kosloski), Big Think Nolan profile, Loeb meteor fragments, Gary Moshier, IBTimes hollow shells, Edmonton Sun letter, SMBtech, NASA, CryptoSlate odds": {
+    "d": "2026-12-18",
+    "v": "skip",
+    "why": "entertainment, explainers/profiles of material on file, not UAP, not credible, or off-topic"
+  },
+  "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years/": {
+    "d": "2026-12-18",
+    "v": "skip",
+    "why": "Bush Library release filed in latest/2026-12-17 (PR #16)"
+  },
+  "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt": {
+    "d": "2026-12-18",
+    "v": "skip",
+    "why": "legislation: FY2027 NDAA rule failed 12-15 and suspension vote failed 12-16; text omits UAPDA (filed 12-08), no vote on UAPDA"
+  },
+  "web search 2026-12-18: AARO, Gabbard/ODNI, FY2027 NDAA, Oversight hearing, whistleblower interviews, NewsNation": {
+    "d": "2026-12-18",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-15..12-18: no AARO statement, no hearing announced, no new on-record testimony; Debrief feed returned HTML (bot check)"
+  },
+  "https://www.foxnews.com/politics/rep-luna-pushes-ballistics-test-alleged-second-rfk-assassination-weapon-they-got-away-with-it": {
+    "d": "2026-12-19",
+    "v": "news",
+    "why": "Luna (on file) tells Fox News Digital the Declassification Task Force is expected to be shut down next Congress; score 11/15"
+  },
+  "https://www.youtube.com/watch?v=ofBfiYsz9VU": {
+    "d": "2026-12-19",
+    "v": "runner-up",
+    "why": "Burlison on Area52 ep. 111 (12-18) about alleged biological material; YouTube refused the fetch (bot check), no transcript, no write-up beyond a blog; content not verifiable here"
+  },
+  "news.google.com 2026-12-19: Fox News 12-18 'Pentagon unveils new batch of UAP footage', USNews/EarthSky/IndyStar/New Scientist/Newsweek/Hannity/Times Now/Starlust/Mashable release 09 write-ups": {
+    "d": "2026-12-19",
+    "v": "skip",
+    "why": "write-ups of PURSUE release 09 (81 records, 12-11), on file as ev-pursue-release-09"
+  },
+  "news.google.com 2026-12-19: CBS/Hoodline 12-17..18 Southwest pilots 'rather large object' near Chicago Midway": {
+    "d": "2026-12-19",
+    "v": "skip",
+    "why": "unnamed crew, no official statement; not anchored to an entry on file"
+  },
+  "news.google.com 2026-12-19: Curiosmos explainers 12-16..18 (Kosloski, Kirkpatrick, Luna, Burchett, Burlison, Graves, Mellon, Rendlesham, Robertson Panel, Bush Library pages, House rules/UAPDA)": {
+    "d": "2026-12-19",
+    "v": "skip",
+    "why": "explainers/profiles of material on file"
+  },
+  "news.google.com 2026-12-19: NewsNation Backscroll 12-18 Coulthart; Reality Check 12-16/17; 'friend or foe signals' 12-16": {
+    "d": "2026-12-19",
+    "v": "skip",
+    "why": "compilation or journalist/researcher commentary; nothing new on record"
+  },
+  "news.google.com 2026-12-19: Delta DL500, Hancock NJ drones, Malay Mail ufologist, Rogan/Gabbard hints, Alberino, Vice series, Big Think Nolan profile": {
+    "d": "2026-12-19",
+    "v": "skip",
+    "why": "judged 12-17/12-18"
+  },
+  "news.google.com 2026-12-19: Daily Mail/KLAX SOHO light near the sun, Missouri lights, Roscommon documentary review, Rutgers For Dummies book, SMBtech, Coast to Coast, Edmonton Sun letter": {
+    "d": "2026-12-19",
+    "v": "skip",
+    "why": "off-topic, trivia, civilian sightings or entertainment"
+  },
+  "web search 2026-12-19: AARO, FY2027 NDAA, Oversight hearing, Gabbard/ODNI, whistleblower interviews, upcoming hearings": {
+    "d": "2026-12-19",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-16..12-19: NDAA vote failed 12-16 (judged), no AARO statement, no hearing announced"
   }
 }
