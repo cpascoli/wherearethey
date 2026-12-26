@@ -1,0 +1,3617 @@
+Source: https://www.liberationtimes.com/s/0533F-26-Final-Deliverable-6nst.pdf
+Fetched: 2026-12-23
+Note: OCR (tesseract) of the scanned 232-page U.S. Army INSCOM FOIA release, case 0533F-26 (cover letter dated December 21, 2026), as posted by Liberation Times; OCR errors are left as read
+
+DEPARTMENT OF THE ARMY
+UNITED STATES ARMY INTELLIGENCE AND SECURITY COMMAND
+FREEDOM OF INFORMATION AND PRIVACY ACT OFFICE
+
+y 2600 ERNIE PYLE STREET
+are FORT MEADE, MD 20755-5995
+Freedom of Information/ December 21, 2026
+Privacy Office
+Mr. Kyle Warfel
+
+[Home address removed]
+
+Dear Mr. Warfel:
+
+This responds to your Freedom of Information Act (FOIA) request of July 11, 2025, and
+supplements our letter dated June 10, 2026.
+
+Coordination with other elements of this command has been completed, and records have been
+returned to this office. We have completed a mandatory declassification review of the records in
+accordance with Executive Order (EO) 13526. As a result of our review, information has been
+sanitized as the information is currently and properly classified SECRET according to Sections
+1.2(a)(2) and 1.4(c) of EO 13526. A brief explanation of the applicable sections follows:
+
+Section 1.2(a)(2) of EO 13526, provides that information shall be classified SECRET if
+its unauthorized disclosure reasonably could be expected to cause serious damage to the
+national security.
+
+Section 1.4(c) of EO 13526, provides that information pertaining to intelligence activities,
+intelligence sources, or methods, and cryptologic information shall be considered for
+classification protection.
+
+Relevant information is exempt from public disclosure pursuant to Title 5 U.S. Code 552 (b)(1)
+of the FOIA, which protects information specifically authorized under criteria established by an
+Executive Order for the interest of national defense or foreign policy. Information is also exempt
+from public disclosure pursuant to Title 5 U.S. Code 552 (b)(6) and (b)(3) of the FOIA.
+Exemption (b)(6) protects personnel and medical files and similar files the disclosure of which
+would constitute a clearly unwarranted invasion of personal privacy. Exemption (b)(3) withholds
+information from disclosure by statute, and the appliable statute invoked is 50 U.S.C. § 3024(),
+which protects intelligence sources and methods. Accordingly, the records have been determined
+to be partially releasable and are enclosed.
+
+The withholding of the information described above is a partial denial of your request. This
+denial is made on behalf of Major General Rhett R. Cox, Commanding, U.S. Army Intelligence
+and Security Command, who is the Initial Denial Authority for Army intelligence investigative
+and security records under the Freedom of Information Act and may be appealed to the Secretary
+of the Army. If you decide to appeal at this time, your appeal must be postmarked no later than
+90 calendar days from the date of our letter. After the 90-day period, the case may be considered
+closed; however, such closure does not preclude you from filing litigation in the courts. You
+
+should state the basis for your disagreement with the response, and you should provide
+justification for an additional reconsideration of the denial. An appeal may not serve as a
+
+request for additional or new information. An appeal may only address information denied in this
+tesponse. Your appeal is to be made to this office to the below listed address for forwarding, as
+appropriate, to the Secretary of the Army, Office of the General Counsel.
+
+Commander
+
+U.S. Army Intelligence and Security Command
+Freedom of Information/Privacy Office (APPEAL)
+2600 Ernie Pyle Street, Suite 3802-B
+
+Fort George G. Meade, Maryland 20755-5995
+
+If you have any questions regarding this action, please feel free to contact this office at 1-866-
+548-5651, or email the INSCOM FOIA office at:
+usarmymeadeusacicinscomfoiaservicecenter@army.mil and refer to case #0533F-26. You may
+also contact the Public Liaison, Ms. Joyce Luton, for any further assistance and to discuss any
+aspect of your request at (520) 673-3981 or at her email address usarmy.belvoir.hqda-
+esa,mbx.rmda-foia-public-liaison@army.mil. Additionally, you may contact the Office of
+Government Information Services (OGIS) at the National Archives and Records Administration
+to inquire about the FOIA mediation services they offer. The contact information for OGIS is as
+follows: Office of Government Information Services, National Archives and Records
+Administration, 8601 Adelphi Road-OGIS, College Park, Maryland 20740-6001, email at
+ogis@nara.gov, telephone at 202-741-5770; toll free at 1-877-684-6448; or facsimile at 202-741-
+5769.
+
+Sincerely,
+
+SMITH.ROB Pistally signed by
+
+ERT.JOHN.1 HN.1276535168
+276535168 fiets-0s00"
+
+Robert J. Smith II
+Director - Freedom of Information/Privacy Office
+Enclosure
+
+TEXT: (U)
+
+1..{S/4F) On 31 December 2023, WSMR detected a s-UAS (Small Unmanned
+Aerial System) above Aguirre Springs b1 b3
+
+New Mexico, in the airspace designated R-5107B. The s-UAS was
+
+detected making two separate flights between the hours of 1151 to
+
+1207 EC . Both flights violated R-5107B
+
+Special Use Airspace restrictlons, but neither flight violated the
+
+WSMR NSUFR. The UAS was reported as a DJ! manufactured Mavic Mini 3;
+Serial Number: 687CKCF0019Z9G.Flight Time: 8.2 minutes over the two
+flights; Maximum Speed: 10.2 meters per second (m/s); and Altitude:
+
+47m Above Ground Level (AGL).
+
+2. (SNF) On 30 December 2023, WSMR detected a s-UAS above White
+Sands National Park (WSNP a New Mexico, at
+
+1303/13 in violation of the WSMR DoD NSUFR and Bureau of land
+management (BLM) UAS flight restrictions. Areas of land around WSMR
+were designated wilderness zones by the BLM for conservation
+purposes; prohibiting WAS flights In those designated areas. The
+reported s-UAS was a Dl manufactured First person View (FPV) s-UAS;
+Serial Number: 37QBJ6FBD101VD;. Flight Time: less than a minute;
+Flight Length:10.9m; Speed:10.9 m/s; Average Altitude: 83m AGL.
+
+3. (SHINE) On 30 Decamber 2023, WSMR detected an s-UAS above Agulrre
+Springs in the airspace designated
+R-5107B. The UAS was detected making two separate flights between the
+hours of 1227 to 1542 [JIEE} Both flights violated R-5107B Special Use
+Airspace restrictions, but neither flight violated the WSMR NSUFR.
+
+The UAS is reported as a DJl manufactured Mavic Air 2S; Serial
+
+Number: 3YTBJ2700303CN: Flight Time: 25.5 minutes over the two
+
+tights; Maximum Speed: 9.2 m/s; Average Altitude: 284m AGL.
+
+4. (SHHF) On 29 Dacember 2023, WSMR detected a s-UAS above WSNP.
+b1b3 . in violation of the WSMR DoD NSUFR and
+
+BLM UAS flight restrictions. The UAS is reported as a DJl
+
+manufactured Mavic Mini 4 Pro; Serial Number: F6Z9A238PML3Z1Y5. The
+
+UAS was in operation for less than a minute, so additional data
+
+beyond location Is unavailable.
+
+5. (GUNF) On 29 December 2023, WSMR detected a s-UAS west of the Las
+Cruces ACP along Highway 70, Sh, New Mexico
+in violation of R-5107B alrspace restrictions and within 39 feet or
+
+less of the WSMR DoD NSUFR. The s-UAS was reported as a Dul
+manufactured Mavic Mini 3; Serial Number: 687AL8P00205XZ. The s-UAS
+was In operation for less than a minute, so flight data other than
+
+basic position was reported as unrellable.
+
+6. (SYN) On 29 December 2023, WSMR detected a s-UAS above the Organ
+Needles Wildemess Arca i, New Mexico, in
+the alrspace designated R-5107B. The UAS Is reported as a Dul
+manufactured Mavic Air 2S; Serial Number: 3YT7L7CO003N02T; Flight
+
+Time: 2.1 minutes; Flight Length: 54.8 m; Average Speed: 0.456 m/s;
+
+and Altitude: 83.2 m AGL
+
+7. On 27 December 2023, WSMR detected a s-UAS above Aguirre
+Springs in violation of R-5107B Special
+Use Airspace restrictions. The UAS is reported as a DJl manufactured
+
+Phantom 4 Pro V2; Serial Number: 11VKF7200201KK; Flight Time: 2.8
+minutes; Flight Length: 555.2m; Average Speed: 3.657 m/s; Average
+Altitude: 51.9 m AGL; Max Speed: 11.4 m/s; and Max Altitude: 79 m
+AGL.
+
+8. ‘Two s-UAS violations of WSMR airspace VO WSNP [IDNR
+The S-UAS was first detected on 26 December 2023 for
+less than a minute, in the northwestern end of Loop Drive. On 27
+December 2023, the same UAS was again detected at 1303 in the
+northwestern and of Loop Drive. UAS flights at WSNP violate the WSMR
+DoD NSUFR and National Park Service UAS flight restrictions. The UAS
+is reported as a DJI manufactured Mavic Air 3, serial number
+F6N8A2377ML3HDG8. The UAS was in operation for less than a minute on
+26 December 2023, and for 1.3 minutes on 27 December 2023. Due to the
+short operation times, flight data beyond positional information was
+reported as incomplete.
+
+9. (SHIN) On 26 December 2023, WSMR detected a s-UAS above Aguirre
+Springs Campground i Sh <i, in the airspace
+designated R-51078. The s-UAS did not violate WSMR DoD NSUFR;
+however, it did operate in restricted airspace belonging to WSMR. The
+s-UAS was reported as a DJI manufactured Mavic Mini 3 Pro; Serial
+Number: F4XFA228JML79HNF; Flight Time: 2.6 minutes; Flight Length:
+31,1m; Average Speed: 1.081 m/s; Max Speed: 4.4 m/s; Maximum
+Altitude: 3.0m AGL; and Average Altitude: 1m AGL. Home and operator
+locations were both captured in the immediate vicinity.
+
+10. (S4NF7 On 23 December 2023, WSMR detected a s-UAS above Aguirre
+
+Springs Campground b1 b3 in the airspace
+
+designated R-5107B. The s-UAS did not violate WSMR DoD NSUFR;
+however, it did operate in restricted airspace belonging to WSMR. The
+s-UAS was reported as a DJl manufactured Mavic Mini 3 Pro; Serial
+Number: F4XFA231HML8MX2Z1. Flight Time: 17.8 minutes; Flight Length:
+4,994.4m; Average Speed: 5.221m/s; Max Speed: 10.4 m/s; Maximum
+Altitude: 553m AGL, and Average Altitude: 398.5m AGL. Home and
+operator locations were both captured in the immediate vicinity.
+
+11. (SHNF) On 30 November 2023. WSMR detected a s-UAS above Aguirre
+Springs Campground b1 b3 , in the airspace
+designated R-5107B. The s-UAS did not violate WSMR DoD NSUFR;
+however, it did operate in restricted airspace belonging to WSMR. The
+s-UAS was reported as a DJI manufactured Mavic Mini 4 Pro; Serial
+Number: F6Z9A238GML30G5U; Camera oriented east for the duration of
+the flight towards WSMR; Flight Time: 5.6 minutes; Flight Length:
+
+831.3m; Average Speed: 2.746 m/s; Max Speed: 9.0 m/s; Maximum
+Altitude: 53m AGL; and Average Altitude: 21m AGL.
+
+12. (SHNF On 29 November 2023, WSMR detected a s-UAS approximately
+9km wes! of WSR EY, New Mexico. The s-UAS
+did not violate the WSMR DoD NSUFR; however, it operated in
+
+restricted WSMR airspace. The s-UAS was reported as a DJI
+
+manufactured Mavic Alr 2; Serial Number: 3N3BJC400200R8; Wing Type:
+Rotary; and equipped with a camera; Flight Time: 25.8 minutes; Flight
+Length: 5,229.8m; Average Speed: 4.279 m/s; Max Speed: 19.3 m/s;
+Maximum Altitude: 408m AGL; Average Altitude: 90.2m AGL. Home and
+operator locations were both captured in the immediate vicinity.
+
+03
+
+SECRFT. N
+
+DERIVED FROM:
+DEGLASSIFY ON: 50X1-HUM
+
+WU) SEGREFANEFORN-
+#0000
+
+UNCLASSIFIED
+
+YEOOR
+
+UNCLASSIFIED
+
+Regraded UNCLASSIFIED on
+10/27/2026
+
+by USAINSCOM FOUPA
+
+Auth Enel §, para 1-d, DOD 5200-01-V1
+EXT: (UY
+fl toon On 5 August 2024, at 1003 b1 b3
+
+the Wingtalker UAS Sensor and the Low Altitude Surveillance Platform
+ASP ed a UA ing South of Aguirre Springs Campground
+
+b1 b3 in violation of R-5107B and Bureau of
+Land Management (BLM) Wilderness area airspace restrictions.
+Detection systems identified the UAS as a DJl manufactured Mavic Air
+28, serial number: 3YTBJ370030C9B. The UAS was In operation for a
+total of 34.2 minutes on a 9,076.7m path, with an average speed and
+altitude of 5.3/s and 451.6 m AGL, and max speed and altitude of
+15.1 m/s and 607.6 m AGL. The sai S executed a second flight: on 5
+August 2024, at approximately 1057 WSM
+operating South of Aguirre Springs Campground
+
+boi bf violation of R-5107B and BLM Wilderness area airspace
+restrictions. The VAS was in operation for a total of 17.7 minutes on
+
+a 6,541m path, with an average speed and altitude of 6.6 /s and
+
+378.2 m AGL, and max speed and altitude of 15.2 m/s and 585.6 m AGL.
+
+On gue 20, to: A
+in the vicinity of (IVO) the Aguirre Spring, Campground, the
+
+Windtalker UAS Sensor and the LASP detected a UAS in violation of the
+FAA issued DoD National Security UAS Flight Restrictions (DoD NSUFR)
+for WSMR and R-5107B Special Use airspace restrictions. Detection
+systems identified the UAS as a DJl manufactured Mavic Alr 28, serial
+number: 3YTBJ370030C9B; Flight Time: 16.8 minutes; Distance: 2,578
+meters; Average Speed: 3.4 m/s; Altitude: 293.7 m AGL; Max Speed:
+
+15.1 m/s: x Altitude: The UAS executed a second
+flight Flight Time: 18.5 minutes;
+Distance: 4.867 meters; Average Speed: 4.5 m/s; Altitude: 392 m AGL;
+
+Max Speed: 15 m/s; and Max Altitude: 489.6 m AGL.
+
+B-3. (CANFION 11 August 2024, at aT
+eke Aguirre Springs Campground, the talker ensor
+and the LASP detected a UAS in violation of the R-5107B Special Use
+airspace restrictions. Detection systems identified the UAS as a Dui
+manufactured Mavic Mini 2, serial number: 3NZCJC10442J92; Flight
+Time: 10.7 minutes; Distance: 1,631 meters; Average Speed: 4.2 m/s;
+Altitude: 100.7 m AGL; Max Speed: 10.1 m/s; and Max Altitude: 222.6
+
+m ACL, i, Ti this flight only tasted 1.1
+
+min, approximately seven minutes after the first flight.
+
+K-4_ (CONFI On 17 August 2024, at 0950 b1 b3
+
+leh ekM Aguirre Springs Campground, the Windtalker UAS Sensor
+and the LASP detected a UAS In violation of the R-5107B Special Use
+airspace restrictions. Detection systems identified the VAS as a Dul
+manufactured Mavic Mini 2, serial number: 3NZCM1600707QF; Flight
+Time: 8.9 minutes; Distance: 408.1 meters; Average Speed:1.1 m/s;
+Altitude: 64.7 m AGL; Max Speed: 8.1 m/s; and Max Altitude: 78.6 m
+AGL.
+
+B. 5. (CUNFTOn 18 August 2024, at 191
+MexR Aguirre Springs Campground, the Windtalker UAS Sensor
+and the LASP detected a UAS in violation of the R-5107B Special Use
+
+airspace restrictions. Detection systems identified the UAS as a DJl
+manufactured Mavic Mini 4 Pro, serial number: F6Z9A2414MLSN9D9;
+Flight Time: 31.1 minutes; Distance: 4,516 meters; Average Speed: 4.2
+ms; Altitude: 65.8 m AGL; Max Speed: 15.1 m/s; and Max Altitude:
+137.6 m AGL.
+
+B. 6. CANE On 29 August 2024, at 1215 b1 b3
+
+eek 'VO Organ Mountain, the Windtalker UAS Sensor and the
+LASP detected a UAS in violation of the R-5107B Special Use airspace
+restrictions. Detection systems identified the UAS as s a Dul
+manufactured Mavic Air 2s, serial number: 3YTBJ370030C9B. Flight
+Time: 0.0 minutes; Distance: 0.0 meters; Average Speed: 12 m/s;
+
+Altitude: 453.6 m AGL: Max Speed: 12 m/s: and Max Altitude: 453.6 m
+SRR SS OE AT TE
+
+UNCLASSIFIED
+SRT AT PRTROL CNC NORON es hy MRIS ORNS SP PCI
+
+DECLASSIFY ON: SOXT-HUM
+
+“ ERE
+
+Regraded UNCLASSIFIED on
+10/27/2026
+
+by USAINSCOM FOI/PA
+
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+
+UNCLASSIFIED
+
+b1 b3
+
+TEXT: (U)
+
+1 LSHNFS From 1 to 11 April, five s-UAS manufactured by DJi, China,
+were identified by WSMR UAS detection systems as violating National
+Security UAS Flight Restrictions (NSUFA) and WSMR R-5107B - Special
+Use Airspace Restrictions infaround WSMR during sensitive testing and
+experimentation activities posing a direct threat to U.S.
+
+technology.'
+
+2. ISHNFy On 4 April 2024, at 172: b1 b3 a
+
+s-UAS was detected operating in the vicinity of (IVO) Aguirre Springs
+Campy(our A SAS aN ich was in violation of
+R-5107B, the DoD NSUFR and the Bureau of Land Management (BLM) UAS
+flight restrictions. The s-UAS was a DJI manufactured Mavic mini 3
+
+Pro; Serial Number: F6L5C229L007LJD1; Flight Time: 17.3 minutes;
+Distance:2,808.4 meters; Average Speed: 2.808 meters per second
+
+(m/s); Altitude: 209.9m Above Ground Level (AGL); Max Speed: 10.7
+
+m/s; and Max Altitude: 500m AGL. The s-UAS triggered automated
+
+cautions for having an invalid DJI serial number and operating beyond
+
+2. (SHMY On 5 April, at 0614 IVO Aguirre Springs Recreation
+
+Area and within WSMR boundaries iC ns 2 s-UAS
+was detected in violation of R-5107B and the DoD NSUFR. The s-UAS was
+
+a DJl manufactured Mavic Air 2; Serial Number: 3N38KB100SS059; Flight
+Time: 7.9 minutes; Distance: 1,491.0 meters; Average Speed: 3.451
+
+m/s; Altitude: 88.8m AGL: Max : 12.2 m/s: and Max Altitude:
+
+On 5 April, at 0825 , IVO Aguirre Springs Campground
+a s-UAS was detected in violation of
+
+A-5107B, DoD NSUFR and BLM UAS flight restrictions. The s-UAS was
+reported as a DJI manufactured Mavic Mini 3 Pro; Serial Number:
+F6L5C229L007LJD1; Flight Time: 16.7 minutes; Distance: 2,527.2
+meters; Average Speed: 3.028 m/s; Altitude: 37.2 AGL; Max Speed: 10.7
+mis; and Max Altitude: 101.0 m AGL. The s-UAS triggered automated
+cautions for having an invalid DJ! serial number and having an
+
+operator and origin point over 100m a; —
+
+4. On 7 April, at 0650 IVO Aguirre Springs Campground El
+
+/ a s-UAS was detected in violation of
+R5107B and the DoD NSUFR. The s-UAS is reported as a DJI manufactured
+Mavic Mini 3 Pro, serial number; Serial Number: F4XFA237TML91U5V;
+Flight Time: 15.9 minutes; Distance: 2,694.5 meters; Average Speed:
+3.06 m/s; Altitude: 142.1 AGL; Max Speed: 15.9 m/s; and Max Altitude:
+
+189.0 m AGL.
+[bios
+
+5. {SUNF} On 11 April, at 1150 IVO Aguirre Springs Campground
+as-UAS in violation of R5107B and the
+DoD NSUFR. The UAS was reported as a DJi manufactured Mavic Air 2S,
+
+S222 ————————SSSSs
+14
+SECRFT//N AN
+
+serial number; Serial Number: 3YTBJA800301AH; Flight Time: 7.4
+minutes; Distance: 1,048.0 meters; Average Speed: 2.225 m/s;
+Altitude: 121.6 AGL; Max Speed: 12.0m/s; and Max Altitude: 140.0 m
+
+SE
+
+o000#
+NYOIONESOIS”
+
+WINH--X0S -NO AsdISSVTOA0
+
+(WOus G32AIW30
+Ad C3ISISSV19
+
+NOLLVOISISSV 10"
+
+SE TP
+
+| SECRETUNOSORN
+
+SECRET:
+
+von 30 July 2025, at approximately 2200 hours iocal time,
+Fort Bliss Police were notified of four Unmanned Aerial Systems
+{UAS), each resembling a DJl Phantom 4 model, flying in formation
+above the 3-43 Air Defense Artillery Battalion (ADA), 11th ADA
+Brigade motor pool, Building 2481, Carrington Road, Fort Bliss,
+Texas. When the Fort Bliss Police officer observed the UASs, they
+dispersed In separate directions. Two of the UASs flew in the
+direction of LTG Cassidy Access Control Point (ACP), one UAS flew in
+the direction of Buffalo Soldier ACP, and one UAS flew in the
+direction of 1st Armored Division (1AD) Headquarters (HQ) building.
+The police officer maintained sight of one UAS and described it as a
+white four rotor UAS with red flashing lights and a bright white
+
+light. The UAS travelled Eastbound towards the El Paso International
+Airport. Two additional officers observed one UAS above the 1AD HQ
+building where It turned around and flew towards Spur 601 and
+traveled Eastbound. Fort Bliss Police ware unable to locate the drone
+operators or a suspicious person(s).
+
+B-(GZNF] The UAS fight paths travelled over the ADA footprint
+
+b1b3 Fort Bliss CUAS operations could not detect
+and determine unique identiflers of any of the UAS.
+
+01
+
+03
+
+k DISSEMINATONexasnncnncnanoncnnnannnn=sl
+
+b3
+
+CLASSIFICATION: 4
+
+Regraded UNCLASSIFIED on
+10/27/2026
+
+by USAINSCOM FOI/PA
+
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+
+SECOLT
+
+MOCO
+
+UNCLASSIFIED
+
+2
+CONFIDFNTIA
+
+it On 11 September 2023, from 1012 to 1047 hours, a presumed
+foreign UAV, black in color, penetrated federally restricted airspace
+and flew over at least six restricted areas at MOTCO. The UAV
+penetration was confirmed by both a counter-' Q ation
+
+ani .
+
+ose signal connection and began retuming to an unknown point of
+origin. The UAV was observed departing MOTCO in a flight path towards
+the Benicia-Martinez Bridge over the Sulsun Bay, approximately 4.5
+
+ee
+
+CONFIDFh
+
+UNCLASSIFIED
+
+Regraded UNCLASSIFIED on
+10/27/2026
+
+by USAINSCOM FOIPA
+
+Auth Encl 5, para 1-d, DOD 5200-01-V4
+
+UNCLASSIFIED
+
+SS SECHETSHOLORN [I OSE CORE ELASTASE SDF
+b1 b3
+
+TEXT: (U)
+
+1. (Gly On 14 June 2024, at 0025 b1 b3 a
+
+low flying Unmanned Aerial Systems (UAS) drone was observed operatin
+inthe vient (110) of MOTCO Cate + IN i aa
+to the canal from East to West toward Nichols Road, Concord,
+California. The drone's color was unable to be identified, but it had
+
+two green, and one red blinking light. Based on the drone's flight
+
+pattem, it was a rotary style system. At approximately 0029 the
+drone headed South towards TV Hill, At 0034 EEE] the drone was
+observed IVO Gate 6 and G Street, Concord, California headed South.
+The Counter-Remote Control Model Aircraft Integrated Air Defense
+Network (CORIAN) Drone Detection System did not detect the reported
+drone but mitigated the following AF Signals:
+
+A. (GHhi} 0032 TRE: DJ Lightbridge.
+
+B. (CANFY0035 t OUl Enhanced OFDM.
+
+C. (GUNF) 0124 [e%6]: Frequency Range - 2473 - 2781. No grid
+coordinates were available, reported as video signal.
+
+D. (GHP) 0124 Frequency Range - 2413 - 2481. No grid
+coordinates were available, reported as video signal.
+
+E. (GANP) 0125[R0EF Frequency Range - 24278 - 5805. No grid
+coordinates were available, reported as drone.
+
+F. (CUNF) 0144/2 Dragon Link 40000, unauthorized signal
+identified as a radio.
+G. GAN) 0240 EEE FrSky LR12, unauthorized signal identified as a
+handset. Digi XTend 250K, identified as a radio.
+
+2. (CHNF} On 14 June 2024, at 1045 a white fixed drone was
+observed IVO Building 350 The GORIAN Drone Detection
+System did not detect any drones. At 1053 a drone was observed
+traveling from Whart 4
+
+the drone was observed
+
+IVO Wharf 3. The drone was unable to be mitigated prior to it flying
+out of range towards Ryer island A
+search of Sulsun Bay id not reveal
+
+any more drone sightings. The following AF signals were detected by
+CORIAN Drone Detection System:
+
+A. (CHF; 1027 [RBIE Dul OCUSYNC.
+B. (GAN 1028 MEME VIDEO NTSC.
+C. (CHNP) 1028/9168 3DR WIFI DEVICE.
+
+3. {CHM On 14 June 2024, at 1307] two drones were observed |VO
+Coyote Shield 2.0 LSA Tent. At 1358 a third drone was observed
+near A Street, i i} n Concord, California.
+The third drone was fixed winged style and white in color. The
+
+following RF signals were detected by CORIAN Drone Detection System:
+
+A. (GUNF) 1413 ARE RF Design RFD 900x500K.
+B. (CANE) 14301828 Dul OCUSYNC.
+
+C. (ANP) 1431] DIGI XTEND 250K.
+
+D. (GNF) 1454)qgi@: VIDEO NTSC.
+
+4. (CAMP) On 15 June 2024, at 1022] a rotary wing drone was
+observed IVO Building E-106 The
+CORIAN Drone Detection System did not detect the drone. Two of the
+three required nodes detected the drone. At 1028: the drone was
+
+observed above Wharf 2 heading East. At 1035 the drone was
+observed the drone flying toward Wharf 2|
+
+The drone was last reported traveling North of
+Wharf 3. The following RF signals were detected by CORIAN Drone
+Detection System:
+
+A. 4GHNP) 0951 EEE] CORIAN Detected TBS Crossfire FSK Handset /
+
+CORIAN Detected TBS Crossfire FSK UAS /
+
+CORIAN lost detection of TBS Crossfire FSK UAS.
+
+26
+
+D.{CHNF) 1022938 CORIAN lost detection of TBS Crossfire FSK
+Handset.
+
+====CLASSIFICATION:
+
+cuss!  : a 5
+
+SSS SY el les ed
+27
+DERIVED FROM a
+
+DECLASSIFY ON: 50X1-HUM
+
+(U)-GEGRETINGFORN
+#0000
+
+UNCLASSIFIED
+
+SECOCTINACOON
+
+UNCLASSIFIED
+
+Regraded UNCLASSIFIED on
+10/27/2026
+
+by USAINSCOM FOWPA
+
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+
+TEXT: (U)
+
+1. On 27 October 2024, at approximately 0945-1000 hours
+
+a low flying and slow-moving Unmanned Aerial
+System (UAS) drone, was observed flying in
+federally restricted airspace in the vicinity of the Fort Custer
+
+Tratning Center (FCTC), Michigan, where joint training was bein
+conducted Se
+
+Tine drone was observed from the road way adjacent to the Range 8
+area, flying north of the exercise and moving east to west. The UAS
+drone was not audible and was located roughly over the containment
+
+area
+2. (SHANE)
+
+There were no other sightings at FCTC on that date.
+
+03
+
+CLASSIFICATION
+
+CLASSIFIED 6y i
+
+SS i a el
+UNCLASSIFIED
+Pi anc Rn OPIS ROE OE, LO ARE OSM SECS LINO. iui MAO ES EM MESO IA TA
+DERIVED FROM: (RI
+
+DECLASSIFY ON: 50X1-HUM
+
+U) SECRETINGFORN-
+#0000
+
+UNC LAS S ce)
+
+by USAINSCOM FOI/PA.
+Auth Enc! 5, para 1-d, DOD 5200-01-V1
+
+len ee
+
+TEXT: (U)
+
+(Uy1. 4SHNE) On 23 and 28 October 2024, multipte unidentified Unmanned
+Aerial Systems (UAS) were observed over Fort Sill, Oklahoma (FSOK),
+active training ranges. These unidentified UAS pose a potential
+collection and training threat to U.S. Army personnel and equipment
+on FSOK.
+
+On 23 October 2024, at approximately 211
+rmy personnel,
+, observed 3 to § unidentified UAS in the
+airspace above FSOK firing ranges. One fixed-wing UAS, and
+
+approximately 2-3 quadcopter style UAS were observed by using a
+
+handheld thermal imaging device. None of the UAS had safety lights
+engaged. No further information about the unidentified UAS was
+
+determined due to insufficient detection/identification methods. The
+
+UAS were observed flying North to South and gun’ the Thompson Hill
+Range Gonpies o were last observed
+
+3. (SHNF) On 28 October 2024, at approximately 010 U.S. Army
+personnel, located in vicinity of
+
+observed three unidentified UAS in the airspace above FSOK firing
+ranges. Three quadcopter style UAS were observed by using a handheld
+thermal imaging device. None of the UAS had safety lights engaged. No
+further information about the unidentified UAS was determined due to
+insufficient detection/identification methods. The three unidentified
+
+UAS were observed in the area for approximately 15 minutes before
+personnel lost visual of the UAS and were last observed at
+
+approximately 014
+
+03
+
+UNCLASSIFIED
+a a fi
+
+CLASSIFICATION
+
+CLASSIFIED BY:
+DERIVED FROM
+DECLASSIFY ON: 50X1-HUM
+
+(U) SEGRETINOFORN
+#0000
+
+Regraded UNCLASSIFIED on
+U N Cc LASS I Fl ED by USAINSCOM FOVPA
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+1. LS/ANF] From 24 to 25 September 2024, muitiple unidentified
+Unmanned Aerial Systems (UAS) were observed over and in the vicinity
+of the Fort Wingate Launch Complex (FWLC), New Mexico.
+
+2. (SHNF) On 24 September 2024, at approximately 0200 to 0205 hours,
+
+a UAS was witnessed over FWLC. The object hovered above G Site //
+bi b3 approximately 2 miles south of
+
+Interstate 40 (I-40). The object displayed blue and red flashing
+
+lights. After about five minutes, the object disappeared. The
+
+direction of departure, the exact location, the altitude, and further
+
+descriptive information of the object is unknown.
+
+2 aH} At approximately 1430 hours, a UAS was witnessed hovering
+and maneuvering over FWLC in the vicinity of G Site. FWLC identified
+the object as a UAS due to observed lateral and vertical maneuvering.
+‘The direction of departure, the exact location, the altitude, and
+
+turther descriptive information of the object is unknown.
+
+Ey set) On 25 September 2024, from approximately 0030 to 0200
+hours, while monitoring radio bands, FWLC detected a signal believed
+to emanate from a commercial UAS, but with minor variations in the
+signal. No further information available.
+
+4. (SYNF) From approximately 0800 to 0810 hours, a smail UAS was
+witni hovering just beyond a ridgeline to the southeast of
+
+approximately five miles south of |-40. The UAS was described as
+rectangular In shape, approximately 1 foot in length and sounded
+similar to a commercial quadcopter. When the UAS departed, it moved
+in a southeasterly direction The
+
+altitude and further descriptive information of the object was
+
+unknown.
+
+03
+
+39
+CLASSIFICATION
+
+DERIVED FROM
+
+Sx)
+
+DECLASSIFY ON: 50X1-HUM
+
+WU) -GEGRETYNGFORN
+#0000
+
+40
+INTELLIGENCE. REPORT CLASSIFIED SECRET/NOFORN.
+
+TEXT: (U)
+
+1.1. {S/F On 7 October 2024, at 2117 hours EQRY an unidentified
+Unmanned Aerial System (UAS) was observed flying over an identified
+U.S. cleared contractor (CC) production facility in Southern
+Arkansas. b1 b3
+b1 b3
+
+. The UAS then flew south toward a tree
+line in the direction of another building on the property. (Field
+Comment:
+
+43
+UNCLASSIFIED
+
+03
+
+CLASSIFICATION:
+
+CLASSIFIED BY I i
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+
+() BEGREFHNOFORN
+#0000
+
+Regraded UNCLASSIFIED on
+UNC LASS! FIED by USAINSCOM FOVPA
+Auth Enel 5, para 1-, DOD 5200-01-V1
+D1 b3
+
+rey
+
+(SUN | Between 8 and 18 October 2024, multiple unidentified
+
+Unmanned Aerial Systems (UAS) wer erved over Lake City Army
+Ammunition Plant (LCAAI Independence,
+
+Missouri.
+
+On 8 October 2024, at approximately 2220 hours Myles)
+LCAAP Security observed a low-flying aerial
+
+device identified as a small red drone with white flashing lights,
+NFI. The drone hovered over Building ae a «
+an estimated altitude of 200 feet before it proces to traverse
+
+over Bullding 7. At 2036 hours, the drone departed westward along
+Highway 78, beyond the LCAAP perimeter. b1 b3
+
+SUNEYAt 2244 hours LCAAP Security stationed at the Main
+Gate of LCAAP observed a drone on the west side of the plant
+
+traveling north. Minutes later. drone was observed over Building
+2 raveling northeast. The drone then
+hovered over the 121 Area at an estimated altitude of 200 feet. At
+
+approximately 2254 hours, LCAAP Security lost site of the drone after
+witnessing the drone travel north. LCAAP Security conducted a partial
+outer perimeter search focusing on the north side of the Plant to
+locate the drone. At 2300 hours, the drone was seen traveling west
+along Highway 78, heading in the direction of an identified U.S.
+power plant. LCAAP Security followed the drone north until it
+descended in the vicinity of an identified Elementary School. eames
+
+b1 b3
+b1 b3
+
+RISINE}On 16 October 2024, at approximately 0755 hours|
+Security received a report of a low-flying drone hovering over
+
+Building 65 at 0510 hours. The drone was described as a red in color,
+NFI. b1 b3
+b1 b3 Building 65 workers witnessed the drone hover over
+
+the building before retreating south out of sight.
+
+EZSARFY On 17 October 2024, at approximately 0545 hours \lkas &
+drone was observed hovering above the guard shack at Gate 13, NFI.
+
+EaRF fon 18 October 2024, at approximately 0120 hours ileal 2
+drone was observed flying low over the Main Gate of LCAAP. The drone
+hovered over the gate a few minutes before traveling east down
+Buckner Road towards the East Gate 2
+
+where it appeared to move off the Plant toward Buckner, Missouri.
+
+FC RERPIAt approximately 0415 hours a drone was observed
+briefly hovering over the Main Gate, before traveling east on Buckner
+Road, flying over various LCAAP production buildings and the Building
+4 Site before departing east off the Plant. The drone flew at an
+
+altitude of approximately 100-150 feet, NFI.
+
+EGR approximately 1900 hours) drone was sighted in
+the vicinity of Bullding 3 The drone
+
+47
+
+| = a
+
+lingered over Building 3 for approximately 3 to 5 minutes before
+moving east over the Water Tower, then east out of sight. The drone
+aye a NEI).
+
+BLSAREVAt approximately 1941 hours iil = drone was sighted in
+the vicinity of Building 2. The drone hovered over the building for
+approximately 3 minutes before traveling south out of sight. The
+drone displayed red blinking lights and one stationary white light
+(NEI).
+
+[EC TSZNFAAt approximately 2009 hours a drone was observed
+west of the Main Gate over a wooded area beyond the LCAAP perimeter.
+Simultaneously, two additional drones were observed In the vicinity
+
+of PRC-1. A fourth drone was seen simultaneously moving east along
+PRG-1 toward Gate 13, then toward East Gate 27. At approximately 2022
+hours, a drane was observed hovering over Building 35 and Building
+
+38. At approximately 2024 hours, a drone was sighted over Commanders
+Ridge, moving south. At approximately 2040 hours, two drones were
+seen hovering a few hundred yards north of the LCAAP perimeter near
+PRG-1. By approximately 2056 hours, all drones had maved aut of sight
+is the north, south, 8 and woot the Plant. All rts prones
+
+UNCLASSIFIED
+
+egrade: = on.
+
+U NCLASS IFIED  syusamscom rove
+
+Auth Enel 5, pata 1-d, DOD 5200-01-V1
+
+b1 b3
+
+TEXT: (U)
+1. {SHNF) Between 21 and 23 October 2024, multiple Unmanned Aerial
+
+Systems ae! were observed over Lake City Army Ammunition Plant
+(LCAAP) Independence, Missouri.
+
+2. (SUMF) On 21 October 2024 at approximately 1926 hours SOR
+b1 b3 |, personnel at LCAAP observed a drone hovering
+over Building 65. The drone subsequently navigated to Building 45,
+proceeded over PRC 3, and ultimately exited the premises. The drone
+was red in color with blinking lights. Simultaneously, a second drone
+was sighted above Building 45. It then advanced to Building 65,
+traversed over PRC 2, and returned to Building 45. The second drone
+was characterized as white with blinking lights. Both the first and
+second drone departed the facility by 1932 hours. (Field Comment:
+
+b1 b3
+
+3. (SMF) At approximately 1943 hours asmall drone equipped
+with a flashing red light was observed above Gate 13. The drone
+traveled to Building 3, then proceeded to Building 65, followed by
+Bullding 45. The drone then continued to PRC 2, retuned to Building
+45, then moved to Building 65. The drone proceeded to the 19 Series
+and reached the Main Gate before exiting the facility in a northbound
+direction at 1956 hours. At 2004 hours! another drone featuring
+blinking lights was observed circling over the 130 Series. The drone
+subsequently flew over Building 65, progressed to Buliding 45, and
+departed the Plant at 2007 hours. (Field Comment:
+
+b1 b3
+
+4.{SHNEJ On 22 October 2024, at approximately 0619 hours Eiala
+drone equipped with white blinking lights was observed hovering above
+Building 5 at an altitude of approximately 200 meters. The drone
+subsequently navigated to Bullding 3, proceeded over to the East
+
+Gate, ascended above PRC 2, then departed the Plant in a southeast
+d ——
+
+5,(S#NF) At approximately 1901 hours [jg a drone was observed
+above Building 3 at an altitude of approximately 300 to 350 meters.
+The drone subsequently navigated southwest toward the radio tower
+before departing the Plant. A security patrol followed the drone off
+
+the premises until visual contact was lost near the intersection of
+West 23rd Street and Crysler Avenue. While enroute back to the Plant,
+the patrol witnessed the drone initially following the patrol, then
+breaking off prior to arriving back at the Plant. The drone displayed
+green and red flashing lights accompanied by a solid white light
+
+(NFI).
+
+6. (SMF) At approximately 2223 hoursMEel a drone equipped with
+flashing green and red lights was observed operating above PRC 3 at
+an altitude of approximately 500 feet. The drone began tracing the
+
+LCAAP perimeter, traversing around PRC 2 and proceeded west along PRC
+
+52
+1. By 2239 hoursBMMGI, the drone departed the premises traveling
+southwest alon way 78. (Field Commen
+
+7.4S4NF} At approximately 2240 hours a drone exhibiting
+
+flashing red and white lights was observed above Building 3 at an
+
+altitude of approximately 300 feet. The drone subsequently traveled
+southwest towards PRC 3 and Building 38 before traversing towards the
+radio tower. The drone continued in a southwest direction, departing
+
+the premises at approximately 2243 and continuing to travel
+
+southwest. (eld Con A aa
+
+8. {SUNF) On 23 October 2024, at approximately 0241 hours Eig
+drone with flashing white lights was observed operating above Area
+121 at an altitude of approximately 300 feet. The drone proceeded
+west along Buckner Read, hovered over Building 6, then continued
+westward beyond the Plant's perimeter. (Field Comment: Baik)
+
+9, {SHNF} At approximately 0642 hours IEEE, a drone with flashing
+
+white lights was observed operating above Building 8 at an altitude
+
+of approximately 100 feet. The drone subsequently proceeded southward
+over Commanders Ridge and departed from view at approximately 06:45
+hours. Also at 0642 hours [ESJ, a second drone was sighted above
+
+the Red Range, departing from view at approximately 06:44 hours EEE
+(Feld Con A
+
+UNCLASSI
+
+ers}
+
+FIED
+
+CLASSIFICATION:
+
+DECLASSIFY ON: 50X1-HUM
+
+U) -SEGREFINGFORN-
+#0000
+
+CLASSIFIED BY; b 3
+DERIVED FROM
+
+UNCLASSIFIED
+
+Regraded UNCLASSIFIED on
+11/2/2026
+
+by USAINSCOM FOI/PA
+
+Auth Enel 5, para 1-d, DOD 5200-01-V1
+TEXT: (U)
+1. SS4NFY Between 11 and 13 November 2024, multiple Unmanned Aerial
+
+Systems (UAS) were observed over Lake Clty Army Ammunition Plant
+(LCAAP) ree Independence, Missouri.
+
+2. On 11 November 2024, at approximately 1800 hours ERMSem
+
+ee, personnel at LCAAP raported a UAS, identified as
+adrone, with a single white light, flying over Commanders Ridge Road
+on the Plant. At approximately 1806 hours, the drone departed the
+
+Plant south of the Intersection of Missouri Highway 7 and East Truman
+Road.
+
+3.(SHNF) On 13 November 2024, at approximately 0641 hours BEBE) two
+low-flying drones were seen on the south end of the Plant. The first
+drone hovered in the direction of Bullding 45 and Building 48, then
+
+flew in a western direction. The second drone travelled from the
+northeast over Building 35 and hovered over the Water Tower area. At
+approximately 0945 hours BBN, LCAAP Security dispatched a patrol to
+
+Building 35 to investigate the reported drone sighting. (Field
+
+56
+UNCLASSIFIED
+
+DISSEMINATION:
+
+====CLASSIFICATION=
+DERIVED FROM
+DECLASSIFY ON: 50X1-HUM
+
+©).SECRETINOFORN.
+#0000
+
+Regraded UNCLASSIFIED on
+UNCLASSIFIED  ricriocon rues
+
+Auth Enct 5, para 1-d, DOD 5200-01-V1
+01 b3
+
+TEXT: (U)
+
+1. (CAN) b1 b3 (On 13 September 2025, at 2206 hourd ise
+
+U.S. military helicopter nearly collided with a UAP in vicinity of
+Sandia Mountains, New Mexico The UAP was
+
+stationary on the aircraft's flight route and maintained the same
+altitude of approximately 1,420 feet above ground level. The UAP was
+approximately 15 feet away from the edge of the aircraft's rotor
+blades as the alrcraft flew past it. Th did not move or seem
+
+affected by the air produced by the s oto b1b3
+b
+
+b1 b3
+
+2, (CLM EEEEIDSICEMEE: Tho UAP was a vertically oriented
+cylindrical object, approximately three feet tall and one foot-wide
+
+with rounded ends. The object was black in color with a
+
+non-reflective coating except for the top. Light from the military
+helicopter appeared to reflect off a small area near the top of the
+cylindrical object. It is possible this was a camera lens. The object
+possessed no discemable propulsion system or tethering connections.
+The UAP was colder than the ambient temperature and did not present
+
+60
+UNCLASSIFIED
+
+CLASSIFICATION
+
+CLASSIFIED BY:
+DERIVED FROM
+
+DECLASSIFY ON: 50X1-HUM
+
+(U)- GONFIBENTIALHNOFORN
+#0000
+
+UNCLASSIFIED "Ez"eeren
+61 by USAINSCOM FOI/PA
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+TEXT: (U)
+
+1, JCHNPYOn 8 September 2024, at 1139 ED aa
+White Sands Missile Range (WSMR) Unmanned Aerial Detection System
+(UADS) identified a Unmanned Aerial System (UAS) operating in the
+vicinity of San Augustin Overlook {iE yi): Mannan [7
+violation of R-5107B and Bureau of (BLM) Wilderness
+a Irs e fe 10
+
+The UAS was reported
+as a DJI (China) manufactured Mavic Mini 2E, serial number
+6C5AL2D001012K. Flight Time: 0.0 minutes; Distance: 0.0 meters;
+Average Speed: 0.1 m/s; Altitude: 54.6 m AGL; Max Speed: 0.0 m/s; and
+Max Altitude: 54.6 m AGL. UADS showed 1 Caution: DJI drone has
+invalid serial number, possibly indicating spoofing or hacking.
+
+2. (CANF) On 8 September 24, at 1739 § WSMR UADS identified a UAS
+more in the vicinity of WSMR Cantonment Area
+
+in violation of R-5107B and BLM Wilderness area
+airspace restrictions. Tha UAS was reported as a DJl manufactured
+Mavic Mint 4 Pro, serlal number F629C238R00345UX. Flight Time: 3.4
+minutes; Distance: 11,550,023 meters; Average Speed: 0.182 m/s;
+Altitude: 14.6 m AGL; Max Speed: 0.5 m/s; and Max Altitude: 15.6 m
+AGL. The UADS notifiedthis Drone had an invalid serial number which
+indicates spoofing or hacking. This can be seen by the data displayed
+by the Wind Talker.
+
+3. (CHM) On 27 September 2024, at 1900 [EER WSMR UADS identified a
+UAS operating in the vicinity of Aguirre Springs camping area MEMNCEM
+fp nn bi bomen in violation of R-5107B and BLM Wildemess area
+airspace restrictions. The UAS is reported as a DJl manufactured
+
+Mavic Min! 3, serial number FSYH723CUMOST5SO. Flight Time: 0.0
+
+minutes; Distance: 0.0 meters; Average Spee
+131.6 m AGL; Max and Max Altitude: 131
+
+4.-AGHFOUO) On 29 September 2024, at 1340 EEE] WSMR UADS identified
+a UAS operating in the vicinity of Elephant Mountains West of Hwy 54
+Eee In violation of R-5107B and BLM
+Wilderness area airspace restrictions. The UAS was reported as a DJi
+manufactured Mavic Mini 3 Pro, serial number F4XFC238500772AM. Flight
+Time: 3 minutes; Distance: 311.5 meters; Average Speed: 1.9 m/s;
+
+Altitude: 13.6 m AGL; Max Speed: 4.7 m/s; and Max Altitude: 17 m AGL.
+Second flight 1348; Flight Time: 0.3 minutes; Distance: 1.3 meters;
+
+Average Speed: 0.5 m/s; Altitude: 24.2 m AGL; Max Speed: 1.3 m/s; and
+Max Altitude: 25.9 m AGL.
+
+b1 b3
+
+UNCLASSIFIED
+
+CLASSIFICATION
+
+CLASSIFIED BY: @) 3
+DERIVED FROM;
+
+DECLASSIFY ON: 50X1-HUM
+
+U) GEGRETHNOFORN
+#0000
+
+UNCLASSIFIED
+
+Regraded UNCLASSIFIED on
+11/2/2026
+
+by USAINSCOM FOIPA
+
+Auth Enel 5, para 1-d, DOD 5200-01-V1
+CONFIDENTIAL//NOFORN
+
+1. (CUMFFOn 10 September 2025, at approximately 2002 IDIPEMS
+
+|, a UAS flew in the vicinity of Yoakum-Defrenn
+Army Heliport and Airfield Lake, Fort Hood, Texas. The UAS was a
+white, unknown make/model, quad-copter style propelled UAS that was
+approximately two feet In length and two feet wide. The UAS hovered
+at an altitude of approximately 300 feet over the east perimeter of
+Yoakum-Defrenn Army Heliport. The encounter lasted three to four
+seconds from detection to overflight.
+
+CLASSIFICATION
+
+CLASSIFIED BY: b 3
+DERIVED FROM:
+
+69
+
+DECLASSIFY ON: 50X1-HUM
+
+WG ONFIBENTIAHINOFERN:
+#0000
+
+UNCLASSIFIED
+
+UNCLASSIFIED
+
+Regraded UNCLASSIFIED on
+11/2/2026
+
+by USAINSCOM FOI/PA
+
+Auth Encl 5, para 1-0, DOD 6200-01-V1
+TEXT: (U)
+1. (CUNP) On 17 December 2024, at approximately 0345 hours, IEEE
+a UAS drone was observed travelling east at
+approximately 100 to 200 feet above ground level and flying at an
+( ity of Lima Army
+
+over the Test and Accept building 266
+
+the Preparation and Ship building 281
+
+Building 266 is adjacent to a parking lot where all produced tanks
+
+are staged for shipment. Building 281 is where final paint jobs are
+applied and equipment is prepared for shipment. The UAS flew over the
+buildings for approximately 5 to 10 seconds and had a red flashing
+light. No additional identifiable marks were noted.
+
+2. (GHNFY At approximately 0355 hours EE a UAS drone was observed
+flying travelling west to east at approximately 100 to 200 feet above
+
+ground level and flying at an approximate speed of 30 to 40 miles per
+hour above Main Production Os nc
+the Test and Accept building 266
+
+3. LCHNFIAt approximately 0400 hours feed a UAS drone was observed
+flying travelling west to east at approximately 100 to 200 feet above
+
+ground level and flying at an approximate speed of 30 to 40 miles per
+hour above Main Production building oa
+Metal Work and Support building 186 These
+
+buildings are in vicinity of a sensitive facility building 351
+ERRATIC MMMM “Tho UAS drone had a notable red flashing
+
+light. No additional identifiable marks were noted.
+
+01
+
+03
+
+UNCLASSIFIE
+
+YN
+
+sanesaeesesesssssaemmaene=CLASSIFICATION
+
+CLASSIFIED BY: b 3
+
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+(W)
+
+-GONFIDENFASINOFGRA-
+#0000
+
+UNCLASSIFIED
+
+Regraded UNCLASSIFIED on
+11/2/2026
+
+by USAINSCOM FOI/PA
+
+Aulh Encl 5, para 1-d, DOD 5200-01-V1
+TEXT: (U)
+
+1 {CUNFyYCirca March 2023, a small unmanned aerial system conducted
+an aerial survey of the NATO Enhanced Forward Presence’s Northern
+Port in Poland capturing footage of the port and its equipment. The
+recorded footage was released on RT, a Russian propaganda news site,
+exact release date and title of footage are unknown. (Source Comment)
+
+b1 b3.
+
+CLASSIFICATION:
+
+omnia aS |
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+
+77
+UNCLASSIFIED
+CCC
+
+) CONFIDENTIALINOFORN-
+
+#0000
+
+by USAINSCOM FOI/PA
+Auth Enel 6, para 1-4, DOD 5200-01-V1
+
+UN CLAS: SI FIED ‘rose S8FE?
+
+TEXT: (U)
+
+1.JCHMF) On 15 December 2024, at 1845 hourg b1 b3
+
+EEX. two Unmanned Aerial Systems (UAS) were observed over Lake City
+Army Ammunition Plant CAA, aa ie eam
+
+Independence, Missouri. LCAAP personnel observed the drones operating
+
+on LCAAP's southwest property at an altitude of approximately 300
+not GEESE
+
+The first drone had a solid green light, and the second drone had a
+solid red light. At 1850 hours CST, the second drone descended onto
+an unidentified area of LCAAP property. After the descent of the
+second drone, the first drone departed LCAAP property.
+
+CLASSIFICATION
+UNCLASSIFIED
+ACS ES
+
+CLASSIFIED BY: b 3
+DERIVED FROM:
+DECLASSIFY ON: 50X1-HUM
+
+WO) SECRETANOFORN-
+#0000
+
+ENE IED
+
+CONFIDENTIAL//N:
+
+TEXT: (U)
+
+ACHMFYOn 22 Oct 2025, at approximately 1230
+unidentified individual(s) flew a UAS described as; rotary
+
+quadcopter; gray; approximately three feet in length, three feet in
+
+width, and flying at approximately 280 feet altitude, operated within
+
+an approximate 50 by 50 square foot area at the waster shore of Lake
+Tholocco, Fort Rucker en. The initial
+observer identified and monitored the UAS for approximately 20 to 30
+seconds before losing visual.
+
+85
+STATE/LOCAL: (U) None.
+
+CLASSIFICATION:
+
+CLASSIFIED BY:
+DERIVED FROM: b 3
+
+DECLASSIFY ON: 50X1-HUM
+
+(U) GENFIBENFHALANOFORN-
+#0000
+
+n
+
+UNCLASS
+
+|
+6
+
+Regraded UNCLASSIFIED on
+11/2/2026
+
+by USAINSCOM FOUPA
+
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+
+On 2 January 2015, between 1200 and 1230
+hours, a UAP flew over the western portion of WVA, New York (NY). In
+a parking lot outside of WVA,
+
+OG HREL On 25 November 2015, at approximately 1120
+hours, a white UAP hovered in the vicinity of the intersection of
+Hagner and Whittermore Roads on WVA, and above WVA Building 110 and
+Building 35 on Schull Road. The UAP moved northwest and traveled over
+WVA's Gillespie Gate into the area of 10th Street, Route 155, WVA.
+
+w TELE) On 11 January 2022, at approximately 1900
+hours, a UAP flew over WVA Building 145, and the WVA cannon preform
+external staging area on the west perimeter of WVA. At the time the
+UAP was sighted, the sun had set and the sky was dark. The air
+temperature at the time was approximately five degrees Fahrenheit.
+
+u On 26 January 2022, at approximately 1818
+hours, a UAP flew over WVA building 145, and the WVA cannon preform
+
+SS iY
+
+87
+SEC ETN OF ORI Oa ART PARI |
+
+external staging area on the west perimeter of WVA. At the time of
+the UAP was sighting, the sun had set and the sky was dark. The air
+temperature was approximately 14 degrees Fahrenheit.
+
+OGHREt BE 7 January 2023, at approximately 1800 hours, a
+UAP ilew above WVA's Gillespie Gate. The UAP proceeded to enter WVA
+airspace and moved south to southwest over the western portion of
+WVA. At 1815 hours, the UAP proceeded to move over Building 135. At
+1820 hours, the UAV departed WVA airspace south of Building 135.
+During flight, the UAP moved slowly at an altitude of approximately
+400 feet and periodically hovered In place. At the time the UAP was
+
+= the sun had set and the — was dark. = Comment: See
+
+88
+UNCLASSIFIED
+
+CLASSIFIED BY:
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+
+()-SEGRETHNOFOAN
+#0000
+
+Regraded UNCLASSIFIED on
+ACLS SIF ED ree curcne
+Aulh Encl 5, para 1-d, DOD §200-01-V1
+TEXT: (U)
+
+{U)1. (GNF) On 31 January 2024, a UAS was reported flying over
+multiple sites on IAAAP. At 1511, the UAS was seen flying over E Yard
+for approximately 10 minutes before flying In a northwest direction.
+The UAS was seen again at 1546 flying over production Line 3 for
+approximately 7 minutes. Between 1811 and 1845, the UAS was seen on
+multiple occasions over C and D Yards before heading north.
+
+(2. 4SHNF} The UAS is described as one meter by one meter, squared
+“pill” shape; silver or metallic/reflective in color; with two rotors
+positioned above the airframe incased together.
+
+(ig, <GHNF) On 10 February 2024 at 0836, a UAS described as small
+white with silver markings, was flying over D Yard between igloos D52
+to D49. The UAS was seen above the tree line and the UAS' propellers
+could be heard from on the ground.
+
+b1b3
+
+CONFIDENTISU/NOFORN
+
+90
+CLASSIFICATION
+CLASSIFIED BY:
+DECLASSIFY ON: 50X1-HUM
+
+-GONFIRENTIALHNOFORN
+#0000
+
+Ww)
+
+CONFIDF
+
+91
+CONFIDENTIAL
+
+CONFIDENTIA
+
+93
+
+1. (GHNF) On 20 October 2024, at approximately 1945 hours, BEREEENS
+b1 b3 , four farge unidentified UASs with red and green
+
+blinking lights flying in a discernible loop pattern, appearing to
+
+originate from Canada, penetrated federally restricted airspace over
+
+military facility Soo Locks, Sault Sainte Marie, Michigan. The UASs
+
+in question were flying east and west over top of Essar Steel
+b1 b3 e export dock on the westernmost point of the
+facility b1 b3 While flying in this pattem
+
+these UASs viclated the Temporary Flight Restriction (TFR) alr space
+over the Soo Locks Zone 6 and 7 and surrounding air space.
+
+2. (CANF) The UASs seamed to be flying over an incoming Canadian
+vessel, Atlantic Huron. These UASs were approximately 300 feet above
+ground level and maintained approximately 10 to 15 feet of separation
+in the air. Individually, a UAS would loiter over the export dock in
+Canada for a few minutes and then rotate with another UAS. The UASs
+were observed until 2114 hours [MJ when UAS activity was no longer
+visible.
+
+3 LoHNE) The Ganadian air tower operator claimed they did not have
+any UASs in the area. A cail was then made to the nearby Atlantic
+Huron ship captain. He reported not seeing any UAS activity, and he
+confirmed there ware no UASs aboard his vessel.
+
+03
+
+CONFIDENTIAL
+
+UNCLASSIFIE
+
+nt
+
+b3
+
+CLASSIFICATION
+
+CLASSIFIED BY: b 3
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+
+(0) -GONFIBENFALHNOFEAN-
+#0000
+
+UNCLASSIFIED
+
+Regraded UNCLASSIFIED on
+11/2/2026
+
+by USAINSCOM FOUPA
+
+Auth Encl 5, para 4-d, DOD §200-01-V1
+
+SECRET//NOFORN
+
+TEXT: (U)
+
+1. (S4NF} On 27 December 2024, a Chinese SNAPTAIN remote controf
+(R/C) Quadcopter UAS, Model: S5C, FCC ID: 2AQ34-S5CQ2420; IC:
+24268-VANTOPSSC; serial number 204-820635; battery rating 3.7V;
+measuring 13.9 x 9.7 x 3.3 inches; manufactured by Shenzhen VanTop
+Technology and Innovation Co., LTD., 502, 5th Fir. Bldg 4, MiniQl
+Technology Park, No.65, Lishan Road, Taoyuan Street, Nanshan
+District, Shenzhen, China, and described as black in color with four
+blue lights on top, small camera mounted on the bottom, frame
+
+slightly scuffed, bottom of airframe body broken open with clear tape
+
+on the body, was found on a concrete path outside building E0203
+EE) exact location unknown, by a Honduran national
+
+custodi: ‘he custodian thought the UAS was a toy and placed it on
+
+top of a cleaning supply locker of the men's restroom in building
+E0203. (Source Comment b1 b3
+
+b1 b3
+b1 b3
+
+2. (CUMF}On 02 January 2025 between 0800 and 1100 hours, a
+
+different custodian discovered the UAS on top of the cleaning supply
+locker in the men's restroom of building E0203 and reported it to the
+custodial supervisor. The custodial supervisor took the UAS to SCAB
+Operations at building 505 onc gave the UAS to the
+custodial manager.
+
+W)3, (GAME) At approximately 1154, the custodial manager messaged the
+“SCAB Community Outreach" WHATSAPP group with a photo of the UAS
+stating "Hello everyone, custodiaf found this in bathroom E0203 near
+the gym. Please let us know it's yours." SCAB Military Police (MP)
+contacted the custodial manager to request the UAS be turned Into the
+MP station. A custodial staff member delivered the UAS to the MP
+station.
+
+() 4, 4G#NF) Exploitation of the UAS did not detect the presence of any
+technical surveillance devices or indications of manipulation outside
+of the manufacturers normal operating parameters or recover digital
+media.
+
+oe
+
+SECRET//NOFORN
+
+98
+UNCLASSIFIED
+RO a!
+
+CLASSIFICATION:
+
+CLASSIFIED BY: e) 3
+DERIVED FROM
+
+DECLASSIFY ON: 50X1-HUM
+
+(U) GEGREFHNOFORN-
+#0000
+
+by USAINSCOM FOI/PA
+Auth Enel 5, para 1-d, DOD 5200-01-V1
+
+U N C LASS | F | E D Regraded UNCLASSIFIED on
+TEXT: (U)
+1. {CLNF On 25 January 2023, at approximately tan an MP 5000
+
+Starlight fixed camera system, mounted on a radio tower
+
+fea bibs initially detected flashing green lights; later
+categorized as four UAS flying in restricted airspace within the
+perimeter of the FBR CDC. The flashing lights
+were located near the security fence bordering the North side of the
+FBR.
+
+2. (CAMF4 At approximately 2055 [EGE, two of the four UAS flew ina
+
+northern direction directly over the center of the FBR.
+
+Simultaneously, the remaining two UAS flew In a general northern
+
+route along the FBR's security fence. (Field Comment: b1b3
+b1 b3
+
+b1
+
+3. (CHNF) The four UAS were last observed flying east on War Road
+
+b1b3 The UAS were not recovered and the
+
+operator(s) were not identified.
+
+101
+CLASSIFICATION==:
+
+DECLASSIFY ON: 50X1-HUM
+
+CLASSIFIED BY:
+DERIVED FROM
+
+102
+SECRET/NOFORN
+
+01
+
+03
+
+___O1b3
+
+1, On 03 January 2024, from 1444 through 1524
+
+, the Windtalker UAS sensor detected a Da-Jiang
+Innovations (DJl) First Person View (FPV) UAS in operation in a
+pre-programmed grid pattern with direct observation of the WSMR Main
+Cantonment (Field Comment: SEE In violation of WSMR
+Special Use Restricted Airspace R-5107B.
+
+2. (CHNF) The DJI FPV UAS conducted two flights for a total of 26.4
+minutes with the UAS command module operating in vicinity of digital
+decimal location 32.42555520, -106,562982219
+
+b1b3 for both flights and had serial number
+37QBKAMBD100AU. The DJl FPV UAS averaged a speed of 0.001 meters per
+second during flight.
+
+3. (CUNF) Flight one lasted from 1444MDT to a | and flew ina
+grid pattern (Field Comment: with on
+board optics directed toward the WSMR Main Cantonment. Flight one
+averaged 18.1 meters (59.38 feet) above ground level (AGL) and 1691.9
+
+meters (5550.85 feet) above mean sea level (MSL).
+
+4. (GUNF) Flight two lasted from 1521 to 152499099 and flew ina
+grid pattern (Field Comment: with
+
+on-board optics directed toward the WSMR Main Cantonment. Flight two
+averaged 18 metars (59.05 feet) AGL and 1692 meters (5551.18 feet)
+
+7
+
+03
+
+104
+(y)
+
+RAL
+
+UNCLASSIFIED
+
+b3
+
+CLASSIFICATION:
+
+CLASSIFIED BY:
+
+DERIVED FROM
+
+DECLASSIFY ON: 50X1-HUM
+
+-SEGREHINOFORN-
+#0000
+
+IQEORN
+
+LAS
+106
+
+UNC
+
+SIFIED 11272026
+
+ded UNCLASSIFIED on
+
+egra
+
+by USAINSCOM FOI/PA
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+
+b1 b3
+
+TEXT: (U)
+
+1. {SHNF) On 26 December 2023 at 1624 bi b3
+and on 27 December 2023 at 1303 a UAS was detected
+
+WS\WR in violation
+of WSMR DoD NSUFR and National Park Service (NPS) Bureau of Land
+Management (BLM) UAS flight restrictions. The UAS was a Dui
+manufactured Mavic Air 3, serial number FEN8A2377ML3HDGS8. The UAS was
+in operation for less than a minute on 26 December 2023, and for 1.3
+min on 27 December 2023. Due to the short operation times, flight
+
+data beyond positionat information is incomplete.
+
+2. (SNF) On 27 December 2023 at 1518
+BEXEEMIAguirre Springs Recreation Area and within WSMR boundaries, a
+
+UAS was detected in violation of R5107B Special Use Airspace
+
+Restrictions (Field Comment:
+
+. The UAS was a DJI manufactured
+Phantom 4 Pro V2, serial number 11VKF7200201KK. The UAS was in
+operation for a total of 2.8 minutes along a 555.2 m flight path with
+an average speed and altitude of 3.657 meters per second (m/s) and
+51.9 m above ground tevel (AGL), and a max speed and altitude of 11.4
+m/s and 79 m AGL.
+
+3. ae On 29 December 2023 at 1017 b1b3
+
+WSMR detected a UAS above White Sands National Park (WSNP),
+in violation of the WSMR DoD NSUFR and BLM UAS flight restrictions.
+The UAS was reported as a DJI manufactured Mavic Mini 4 Pro, serial
+number F6Z29A238PML321 Y5. The UAS was in operation for less than a
+minute making data beyond location is unavailable.
+
+4, (SUNF) On 29 December 2023 at 1 _ [Saree
+BERIEEN WSR detected a UAS west of the Las Cruces (Fiel
+Comment:
+HWY 70, in violation: of R5107B airspace restrictions and within 39ft
+or less of the WSMR DoD NSUFR. The UAS Is reported as a Dl
+manufactured Mavic Mini 3, serial number 687AL8P00205XZ. The UAS was
+in operation for less than a minute, making flight data other than
+basic position is unavailable.
+
+5, (SHNf) On 29 December 2023 at 1508 Ni nnnn
+|, above the Organ Mountain Range and with direct observation
+
+of the WSMR Main Cantonment WSMR detected a UAS in airspace
+
+designated as R5107B (Field Comment:
+
+The UAS was
+reported as a DJI manufactured Mavic Air 2S, serial number
+3YT7L7C003N02T. The UAS was in operation for a total of 2.1 m along a
+54.8 m flight path, with an average speed and altitude of 0.456 m/s
+and 83.2 m AGL, and max speed and altitude of 5.3 m/s and 95 m AGL.
+
+6. On 30 December 2023 from 1227 - 1542 [NSS oan
+bibs | WSMR detected a UAS above the Aguirre Springs
+
+Recreation Area, in airspace designated R-5107B. The UAS was detected
+
+making two separate flights between the hours of 1227 to 1542. Both
+
+flights violated R-5107B Special Use Alrspace restrictions, but
+
+neither flight violated the WSMR NSUFR. The UAS was reported as a DJl
+
+manufactured Mavic Air 2S, serial number 3YTBJ2700303CN. The UAS was
+
+in operation for a total of 25.5 minutes over the two flights.
+
+Maximum speed and altitude were captured as 19.2 m/s and 284 m AGL
+
+respectively.
+
+z. ) On 30 December 2023 at 130:3 NN I< iin
+
+WSMR detected a UAS above White Sands National Park in
+
+Eni SECRE T/C! C1 a Sa SE)
+108
+
+violation of the WSMR DoD NSUFR and NPS BLM UAS flight restrictions.
+The UAS was reported as a DJI First Person View (FPV) UAS, serial
+number 37QBJ6FBD101VD. The UAS was in operation for less than a
+minute along a 10.9m path, at a speed of 10.9 m/s and an average
+altitude of 83 m AGL.
+
+8. On 31 December 2023 from 1151 - 1207
+WSMR detected a UAS above the Aguirre Springs
+
+Recreation Area in violation of airspace designated as R5107B Special
+
+Use Airspace. The UAS was reported as a DJI manufactured Mavic Mini
+
+3, serial number 687CKCF0019Z9G. The UAS was In operation for a total
+
+of 8.2 minutes over the two flights. Maximum speed and altitude were
+
+captured as 10.2 m/s and 47 m AGL respectively.
+
+9. On 01 January 2024 from 1429 - 1517
+
+WSMR detected a UAS above the Aguirre Springs
+Recreation Area in violation of WSMR DoD NSFUR and R5107B Special Use
+Airspace. The UAS was reported as a DJ! manufactured Mavic Mini 2 SE,
+serial number 6C5AL2D00100H9. The UAS was In operation for a total of
+13.6 minutes over the three flights. Maximum speed and altitude were
+captured as 9.8 m/s and 96 m AGL respectively.
+
+10. On 01 January 2024 at 2158
+WSMR detected a UAS above Twin Buttes (Field Comment: |ijiiad
+
+in violation of R5107D Special Use Airspace Restrictions. The
+
+Windtaiker UAS Sensor determined the control station for this UAS was
+200+ meters away from the UAS, but was unable to provide a contro!
+station location. This UAS was reported as a DJ! manufactured Mavic
+Mini, serial number 1SDLH3C006029K. The UAS moved at 4.0 m/s at an
+altitude of 45 m AGL. No flight path was captured.
+
+saa vo 06 January 2024 at 1701
+WSMR detected a UAS near WSNP In violation of the WSMR DoD
+NSUFR. The UAS was in operation for less than one-minute, detalled
+
+flight data was unavailable. The UAS was reported as a a DJl
+manufactured Mavic Mini 4 Pro, serial number F6Z29C239D0037G07.
+
+Risen. On 07 January 2024 at 0732 b1 b3
+
+|WSMR detected a UAS near the WSNP and in violation of the
+WSMR DoD NSUFR. The UAS was in operation for less than one-minute,
+detailed flight data Is unavailable. The UAS was reported as a DJl
+manufactured Mavic Mini 4 Pro, serial number F6Z9C23B7003EVWQ.
+
+Eig On 13 January 2024 at 1223 EY
+
+WSMR detected a UAS above Aguirre Springs Recreation Area in
+violation of R5107B WSMR Special Use Airspace restrictions. The UAS
+was reported as a DJ! manufactured Mavic Mini 4 Pro, serial number
+F6Z9A2394ML3UU7Q. The UAS was in operation for a total of 4.4 minutes
+with an average speed of 1.942 m/s and a max speed of 7.4 m/s.
+
+Altitude data was not captured.
+
+wee On 16 January 2024 at 1712 ye a
+WSMR detected a UAS approximately 8 miles NE of the Small
+Missile Range on WSMR (Fleld Comment:
+
+) in violation of the WSMR DoD NSUFR. The UAS
+was reported as a DJ] manufactured Mavic Mini 2, serial number
+3N2CJ990144PSF. The UAS was in operation for a total of 5.3 minutes
+atong a 2,684 m flight path parallel to HWY 70, with an average speed
+of 7.894 m/s and altitude of 26.9 m AGL.
+
+109
+
+15. n 28 January 2024 at 0716 b1.b3
+
+WSMR detected a UAS operating near the Aguirre Springs
+Recreation Area in violation of R5107B WSMR Special Use Airspace
+Restriction and the WSMR DoD NSUFR. The UAS was reported as a DiI
+manufactured Mavic Mini 3 Pro, serial number F4XFC225G006402S. The
+UAS was in operation for 3.2 minutes along a 295.3m path, with an
+average speed 2.16 m/s and average altitude of 7.6 m.
+
+wa On 28 January 2024 at 1532
+WSMR detected a UAS over the Organ Mountains in violation of
+BLM alrspace restrictions and R5107B WSMR Speclai Use Airspace
+restrictions. The Windtalker UAS Sensor flagged this UAS's serial
+number as invalid (Field Comment
+
+The UAS was reported as a DJl manufactured Mavic Mini 3 Pro, invalid
+serial number F6L5C229F007K8X0. The UAS was in operation for 5.4
+minutes along a 778.1 m path, with an average speed 2.758 m/s and
+average altitude of 252.8 m.
+
+110
+LLL
+
+EE «2 c31:1ssv70
+
+REMcaESSSSSeeMEEReS=====eNO| 1 YD|jISSV1O="2=========se
+
+UNCLASSIFIED
+SA AS RABAT AOE SPOS ERT NOON a |
+
+DERIVED FROM: A
+
+DECLASSIFY ON: 50X1-HUM
+
+(U) -SEGREFHANGFORN
+#0000
+
+U N CLASS! F | E D ere ASSIFIED on
+
+112 by USAINSCOM FOIPA
+Auth Enct 5, para 1-d, DOD 5200-01-V1
+
+SECRET iWOFORN
+
+TEXT: (U)
+4: ‘On 04 February 2024 at 1632 b1 b3
+
+b1 b3 WSMR detected a
+UAS near Aguirre Springs Recreational Area in violation of R5107B
+WSMR Special Use Airspace Restrictions. The UAS was reported as a DJl
+manufactured Mavic Mini 2, serial number: 3NZCJ68004HBQW. The UAS was
+in operation for 12.6 minutes along a 692.5m path, with an average
+speed 2.508 meters per second (m/s), average altitude of 85.9m above
+
+ground level (AGL), max speed of 9.6 m/s and max altitude of 145m
+AGL.
+
+ok On 08 February 2024 at 1655
+WSMR detected a UAS near Aguirre Springs Recreational Area
+In violation of R5107B Special Use Alrspace Restrictions. The UAS was
+reported as a DJI manufactured FPV, serial number: 37QBJ5KBD100TH.
+The UAS was in operation for 2.1 minutes along a 36.9m path, with an
+average speed of 0.237 m/s, average altitude of 97.6m AGL, max speed
+of 1.1 m/s and max altitude of 110m AGL.
+
+3. On 11 February 2024 at 1114]
+WSMR detected a UAS near Aguirre Springs Recreational Area
+
+in violation of R51078 Special Use Airspace Restrictions and the WSMR
+
+DoD NSUFR. The UAS was reported as a DJI manufactured Mavic Mini 2,
+
+seria! number: 3NZGK6E014CUZQ. The UAS was in operation for
+
+approximately 5 minutes. The UAS was then relaunched further south in
+
+me ogee Springs Recreational Area at 1128 MDT, for a 2.5-minute
+
+flight.
+
+se deeeer) On 11 February 2004 at 1524
+WSMR detected a UAS in operation |\VO HWY 70 east of San
+Augustin Pass, in violation of R-5107B Special Use Airspace (Field
+
+UAS was reported as a DJI manufactured Mavic Air 2, serial number
+83N3BH6J002005N. The UAS was in operation for approximately 7.6
+minutes and triggered automated warnings for potential survelllance.
+
+meen On 25 February 2024 at 1546
+WSMR detected a UAS in operations NW of the Aguirre Springs
+
+Recreation Area in violation of R5107B Special Use Airspace
+Restrictions, The UAS was reported as a DJl manufactured Mavic Pro,
+serial number: 0O8ADEINGO102Q3. The UAS was in operation for
+approximately 5.1 minutes along a 402.4 M path, with an average speed
+1.077 m/s and average altitude of 28.0 m AGL.
+
+6. ) On 25 February 2024 ati610
+WSMR detected a UAS in operation NW of the Aguirre Springs
+
+Recreation Area in violation of R5107B Special Use Airspace
+
+Restrictions. The UAS was reported as a Dui manufactured First Person
+
+View type, serial number: 37QBJ5KBD100TH. The UAS was in operation
+
+for approximately 6.6 minutes along a 3,833.2 m path, with an average
+
+speed 11.558 m/s and average altitude of 144.9 m AGL.
+
+b1 b3
+
+114
+
+UNCLASSIFIED
+SS
+
+CLASSIFIED BY: b 3
+DERIVED FROM;
+
+DECLASSIFY ON: 50X1-HUM
+
+by USAINSCOM FOI/PA
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+
+UNC SSIFIED ene on
+| A 2/2026
+116
+se
+
+1. 1. LGHNF) On 5 March 2025, at approximately 1300 hours [iss
+
+an unauthorized and unidentified gray
+fixed-wing, Puma-style UAS entered federally restricted alrspace
+
+during a sensitive test event over Dugway Proving Ground (DPG),
+Dugway, Utah, from an unknown point of origin.
+
+2 ‘The UAS flew south over the identified test pad
+
+at an unknown speed until loss of visual contact.
+The UAS flew approximately 1,000 meters above ground level. (Source
+Comment:
+
+119
+eeM seca
+
+CLASSIFICATION
+CLASSIFIED BY:
+DECLASSIFY ON: 50X1-HUM
+©) GONFIBENTIALHNORORN
+#0000
+
+UNCLASSIFIED
+
+__b1 b3
+
+1..{S4HFTOn 1 March 24, at 1218 De WSR
+detected a small VAS (s- oth in operation In Vicinity Of (IVO)
+
+Highway 70] SES a in violation of R-5107B
+Speclal Use Airspace Resricdene The UAS was reported as a DJl
+manufactured Mavic Mini 4 Pro; serial number: F6Z9C238F0032DGR;
+flight time: 7.8 minutes; flight length: $38.3m; average speed: 3.33
+
+meters per second (m/s); average altitude: 14.5m above ground level
+(AGL); max speed: 11.6 m/s; max altitude: 62m AGL. This s-UAS
+triggered automated warnings for operating with an invalid DJl serial
+
+2. (SUNF) On 2 March 24, at 064! WSMR de
+
+operation IVO Aguirre Springs Road
+
+violation of R-5107B Special Use Airspace Restrictions. The UAS was
+reported as a DJI manutactured Mavic Mini 2; serlal number:
+SNZSHBKOO400KK; flight time: 1.4 minutes; flight length: 28.9m;
+average speed: 4 m/s; average altitude: 16.1 m AGL; max speed: 3.6
+
+3, {SHNP) On 2 March 24, at 1045 BEM, WSMR detected a s-UAS in
+operation southeast of Aguirre Springs Campground foe
+P bibs | in violation of R-5107B Special Use Airspace and BLM
+Wilderness Area restrictions. The UAS was reported as a DJ!
+
+manufactured Mavic Mini 2; serial number: SNZCJCNO445SHB; flight
+
+4. (SHUM) On 16 March 24, at 1007, WSMR detected a s-UAS in
+operation west of Aguirre Springs Road
+
+in violation of R-5107B Special Use Airspace and BLM Wilderness Area
+restrictions. The UAS was reported as a DJi manufactured Mavic Air 2;
+serial number: 3N3BJBJ01202PU; flight time: 7.2 minutes; flight
+
+length: 538.1m; average speed: 2.331 m/s; average altitude: 40.5m
+
+AGL; max speed: 6.1 m/s; and max altitude: 93m AGL.
+
+operation along Highway 70 east of San Augustin pass ICRA
+a CR ic Victction of F-51075
+
+Special Use Airspace restrictions. After a 1.3 minute flight, the UAS
+
+was detected a second time at 1619 MDT, operating further east atong
+Highway 70, also moving along the roadway. The UAS was reported as a
+DJI manufactured Mavic 2 Pro; serial number: 1633G5M00SL074; flight
+time: 6.8 minutes; flight length: 1,481.4m over the course of both
+
+flights; average speed:4.206 m/s; average altitude: 77.1m AGL; max
+speed: 17.5 m/s; max altitude: 117m AGL. During its second flight,
+
+the UAS came within 22 feet of the WSMR Special Use Airspace
+
+restrictions in vicinity of (VO) Highway 70, potentially violating
+it by flying south of Highway 70. b1 b3
+b1 b3
+
+122
+
+6, {SHNIF) On 17 March 24, at 1331 BIE, WSMR detected
+
+operation southeast of Aguirre Springs Campground [ene in
+EID 7 viciaton of F-51078
+
+Special Use and BLM Wilderness Area restrictions. After a 3.6 minute
+flight, the UAS was detected a second time at 1709[§JE8), southeast of
+its original location. The UAS was reported as a DJI manufactured
+Mavic Air 2S; serial number: 3YTBJ3700303N9; flight time: 16.6
+rainutes; flight length: 3,143.5m over the course of both flights;
+average speed: 5.205 m/s; average altitude: 461.5m AGL; max speed:
+15.3 m/s; and max altitude: 592.0 m AGL.
+
+7. {SHNF) On 18 March 24, at 1922! ISMR detected a s-UAS in
+operation west of Aguirre Springs Road
+
+in violation of R-5107B Special Use and BLM Wilderness Area
+restrictions, The UAS was reported as a DJI manufactured Mavic Alr 2;
+serial number: 3N3BUBJ01202PU; flight time: 8.7 minutes; flight
+
+length: 437.8m; average speed: 2.632 m/s average altitude: 26.9m AGL;
+
+8. (SMFY On 22 March 24, at 1632EEIEEI, WSMR detected a cas in
+
+i uthwest of Aguirre Springs Campground
+HERE In violation of R-5107B Special Use and BLM Wideress
+Area restrictlons. The UAS was reported as a DJl manufactured Mavic
+Mini 4 Pro; serial number: F6Z9C23960036HR3; flight time: 12.7
+minutes; flight length: 7,137.5m; average speed: 9.523 m/s; average
+altitude 37.3m AGL; max speed: 12.5 m/s; and max altitude: 347.0m
+AGL. The UAS also triggered automated cautions for flying outside of
+operator visual range, having operator and home point greater than
+100m apart, and for having an invalid DJI serial number.
+
+9. (SHNF) On 23 March 24, at 1159EME and 1228 EEE WSMR detected a
+
+s-UAS in operation northwest of Aguirre Springs Campground MEE
+NI 0,2. 01 F-51078
+
+Special Use and BLM Wildemess Area restrictions. After a 10.8 minute
+flight, the UAS was detected a second time at 1228 IEE}. The UAS was
+reported as a DJl manufactured Mavic Mini 4 Pro; serial number:
+F6Z9A23C1ML3P87Q; flight time: 19.9 minutes; flight length: 3,457.5m
+over the course of both flights; average speed: 4.363 m/s; average
+altitude: 47.95m AGL; max speed: 15.5 m/s; and max altitude: 189.0m
+AGL. The UAS triggered cautions for having an invalid DJ! seriat
+
+number and for — oT bS and home -_ = far apart.
+
+10. {S#NF) On 27 March 24, at 142290, WSMR detected a s-UAS IVO
+Highway 70, south of the San Augustin Pass Overloo b1 b3
+pts in violation of R-51078 Special Use Airspace
+ins. The UAS was reported as a DJl manufactured Mavic Mini 3
+Pro; serial number: F4XFA22CEML7VW684; flight time: 6.1 minutes;
+flight tength: 664.8m; average speed: 1.097 m/s; average altitude:
+54.1m AGL; max speed: 10.0 m/s; max altitude: 99.0m AGL. The UAS also
+
+triggered cutormated cautions for operator and home point being
+
+123
+
+eeseessssssse| CLASSIFICATION
+
+CLASSIFIED BY:
+DERIVED FROM;
+DECLASSIFY ON: 50X1-HUM
+
+UseoReHNeFERN
+
+#0000
+
+125
+CONFIDENTIA,
+
+1. (GUN) On 09 April 2025, at approximately 0558 hours NSeM
+
+an Unmanned Aircraft System ea drone penetrated
+
+federally restricted airspace over Detroit Arsenal
+
+RN VVarron, Michigan. The UAS appeared to be 300 feet
+
+off the ground, rectangle in shape, and larger than a hobby size UAS.
+
+it was estimated to be seven feet long and four feet wide in size. It
+
+had two white lights on the outside and two red lights towards the
+
+middie of the UAS all lights were flashing rapidly. The UAS was first
+
+spotted on the southside of Detroit Arsenal near Bldg. 229 BEXICERE
+CR ich houses Project Executive Office (PEO) Ground
+
+Combat Systems units and Command, and moved northward towards Bidg.
+
+2000 EE hich houses Ground Vehicle System
+
+Center units and Command. The UAS then moved west toward Parking Lot
+
+J and Bear Creek near ClearHome Self Sr: TE
+‘The UAS was spotted far approximately 5 mins.
+
+UNCLASSIFIED
+
+‘CLASSIFICATION:
+
+CLASSIFIED BY: b 3
+DERIVED FROM
+
+DECLASSIFY ON: 50X1-HUM
+
+CONESIDENTIAL UN
+
+Regraded UNCLASSIFIED on |
+
+UNCLASSIFIED ‘2:02 |
+129 by ISAINSCOM FOI/PA |
+
+Auth Enel 5, para 1-d, DOD 5200-01-V1 |
+
+COOK
+
+(CONF) 1. 1]0n 4 and 7 January 2025, starting at approximately 2000
+
+hours b1 b3 multiple UAS were observed
+
+hovering over sensitive sites on Hawthorne Army Depot, NV. to
+
+include: Industrial side (Main Past), South Magazine b1 b3
+Central Magazine b1 b3
+
+North Magazine} b1 b3
+
+== Area (in the North = = my Essential side
+
+EGRET E"3] On 4 January 2025, multiple UAS reportedly flew in a
+
+grid pattern from east to west then in a north to south direction.
+
+UAS flew approximately 1,000 feet above the ground and made little to
+no noise. The UAS reportedly would swarm sensitive storage sites then
+tly off throughout the duration o; night approximately every hour
+from 2000 hours to 0500 hours, The UAS had two white lights close
+together with red and green location lights. The UAS would fly from
+
+the South Magazine towards Walker Lake (North of the installatlon) in
+a staggered formation; one high, one center, and one low. The UAS
+movements were characterized as quick, similar to a drone. Low light
+optics deployed to attempt to obtain identifiable markings, however
+none were visible. No pictures of the UAS were obtained due to
+darkness of the night.
+
+[C2RFTS-3] On 7 January 2025, similar UAS activity was observed as
+previously witnessed on 4 January 2025. At approximately 2000 hours
+after
+i)
+
+sL//NOFORN
+
+132
+
+M4
+
+ome)
+
+tw) eee
+
+133
+b3
+Counter-UAS (C-UAS) system, located at 1 b3
+detected two UASs over a total of eight detections approximately 1.5
+kilameters (km) north of FOB OG. The first UAS detected was a 3DR |
+1ANS, an all in one autonomous aerial vehicle with a compact and |
+|
+|
+|
+
+approximately 1850 [jeu ess)
+|
+|
+
+durable design, number of rotors: four; max flight time: 22 minutes;
+
+mas speed 22.7 m/s; with an RFD 900 modem attachment capable of
+operating at 900MHz and handle transmission powers of 20dBm. The 3DR
+IRIS utilizes auto-pilot capabilities to fly pre-determined flight
+
+paths utilizing GPS. Tha RFD 900 is an after-market UAS attachment
+which allows the UAS to fly further, increasing range, frequency and
+power. The 3DR IRIS was detected a total of five times on 25 January
+2023.
+
+2. ) On 25 January 2023, at approximately 2112 [ME
+
+G-UAS system detected a second, distinct UAS one km northwest
+of FOB OG. The detection systam was unable to identify the specific
+type of UAS utilized; however the Radio Frequency (RF) transmitter
+was identified as a CUAV-SIX / DIGI XTEND. The CUAV-SIX/DIGI-XTEND is
+a high power, ultra-sensitive transmission module utilized to |
+increase radio UAS telemetry capability, allowing for travel In |
+excess of 65 miles from the original user/contro! station. The RF |
+transmitter was detected a total of three separate times.
+
+at approximately 2238
+
+C-UAS System detected a Dragonlink
+AF transmitter/receiver on a third distinct fixed-wing UAS
+approximately 1.5 km to the northwest of FOB OG. Dragoniink is a
+
+powerful military grade antenna increasing user range and line of
+sight by roughly 60 km. This UAS was detected on three separate
+
+= i 2 b3
+b1
+b1 bs 7
+
+135
+
+UNCLASSIFIED
+
+‘CLASSIFICATION:
+
+CLASSIFIED BY:
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+
+(U)—SEGREHINOFORN
+#0000
+
+UNCLASSIFIED Rageged UNCE ASSIFIED on
+1 37 by USAINSCOM FOI/PA
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+
+b1 b3
+
+TEXT: (U)
+AGANPY], (dHFEO) On 28 April 2025, at approximately 1015, a UAS traveled
+directly over Campbell Army Airfield and General Brown Compound, Fort
+
+Campbell KY. The UAS flew Southwest from Oak Grove Road
+Sg Brown Compound Alrtield Flight
+Line ). The UAS flew approximately 50 to 75
+
+ve ground level traveling West at approximately 100 knots
+eral B ) a] e ation Road
+
+2. (CLUNF) The UAS was described as approximately four feet wide by
+four feet long, black-in-cotor, similar to an “agriculture quad
+i clear liquid.
+
+140
+mi oereccialle
+
+=CLASSIFICATION=
+
+CLASSIFIED BY:
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+
+U CLASSI Fl Regraded UNCLASSIFIED on
+
+141 by USAINSCOM FOI/PA
+Auth Enel 5, para 1-d, DOD 5200-01-V1
+
+NOFORN
+
+CONFIN
+
+HU ;
+J gH UO) Joint Base Langley-Eustis Military Police (MP) unit 33
+
+CONFIDENTIAL
+
+143
+
+CONFIDENTIAUIN:
+
+reported that on 1 January 2025, at approximately 1940 hours, during
+patrols, MP unit 33 observed a possible UAS flying near Surry Nuclear
+Hog Island Road, Surry, VA 23883. The UAS
+crossed the James River and flew over the Fort Eustis boundary line
+toward Felker Army Airfield (Felker AAF) LS ae
+Newport News, Fort Eustis, VA, 23604. Observers reported the marker
+lights on the UAS turned off and continued toward the Pines Golf
+Course area. The UAS turned the light markers back on as it traveled
+
+In the direction of Mulberry Island Road b1b3
+
+Newport News, Fort Eustis, VA 23604. MP unit 33 did not provide any
+further descriptive details about the UAS.
+
+2. (U/FGYO) Two additional UASs were observed in combination with
+the first. An additional UAS was reported flying over the Fort Eustis
+range area near Mulberry Island Road, toward Condon Road then turned
+west passing Felker AAP. MP unit 30 used the drone buster on the UASs
+as they flew over the following areas: Harrison Road adjacent to
+
+Salerno Picnic area on Fort Eustis; Mulberry Island Road; Condon
+Road, east over the Pines Golf Course, and the Range Area on Mulberry
+Island Road toward the Main Cantonment. MP unit 30 stated the drone
+buster worked properly because each time the drone buster was used it
+would interrupt the cordless Motorola hand mic connection. MP unit 30
+did not know if the drone buster affected any other components of the
+drone. The jaw enforcement desk was notified of the sightings by the
+MP units 30, 31, and 32 that observed the UASs. MP units attempted to
+identify location of origin but were unable to due to visibility. The
+
+MP units did not provide any descriptive detalls of the UASs. The
+
+last sighting of a UAS over Fort Eustis was approximately 2045 hours.
+
+OrOHN
+
+UNCLASSIFIED
+
+DISSEMINATION
+
+CLASSIFICATION:
+
+CLASSIFIED BY:
+
+DERIVED vee OFS a
+
+DECLASSIFY ON: 50X1-HUM
+
+U) CONFIBENFALHNOFORN:
+#0000
+
+UNCLASSIFIED
+145
+
+b1 b3
+
+TEXT: (U)
+SGINFI, (GHEOYO) On 24 February 2025, Fort Sill Directorate of Emergency
+Services (DES) recovered a UAS from a tree located in Training Area
+
+was caught in the branches of the tree with Its power still on,
+indicated by the flashing light bars on top of the UAS. DES recovered
+the UAS and tumed it over to Army Counterintelligence for further
+analysis. Due to insufficient detection/identification methods, DES
+was unable to determine the origin and flight path of the UAS. The
+UAS possessed no identifying markings such as a serial number or a
+brand identifier.
+
+79, Fort Sill, OK CREE. According to DES, the UAS
+
+148
+UNCLASSIFIED
+
+CLASSIFICATION
+
+CLASSIFIED BY:
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+
+) GOENFIBENFADINOFORN
+#0000
+
+U C LASS | FI E Begated UNAASSIFIED on
+
+149 by USAINSCOM FOI/PA
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+
+CONFIDENTIA’
+
+TEXT: (U)
+1. (U/AFQUO) On 12 March 2025 and 22 April 2025, UAS were reported
+flying over Rock Istand Arsenal (RIA), ttllnois.
+
+AICINFI2. LUHEQUO) On 12 March 2025, a UAS described as two feet by two
+feet with six rotators was sopories flying over multiple locations on
+RIA. At approximate! ho he UAS was seen over Davenport
+optrol Poi , Building 205 "Clock
+and Lock and Dam 15 [EXMEEM
+
+ree sites for approximately five to ten minutes then flew North
+
+e
+across the Mississippi River toward Davenport, lowa.
+
+AGINFI3, (UYA-GYO) On 22 April 2025 at 0836 hours, a silver UAS, was seen
+flying over the north side of Building 62 b1 b3:
+along North Ave on RIA. The UAS flew along the road from west to east
+and did not hover over any specific location.
+
+CLASSIFICATION =a
+
+152
+UNCLAS
+
+CLASSIFIED BY: b ©)
+DERIVED FROM}
+DECLASSIFY ON: 50X1-HUM
+
+) GONFIDENFALHHOFORN
+#0000
+
+153
+
+UNCLASSIFIE
+
+D
+
+Regraded UNCLASSIFIED on
+1173/2026
+
+by USAINSCOM FOI/PA
+
+Auth Ene! 5, para 1-d, DOD 5200-01-71
+
+CONFIDENTIALINOFPORNILES
+
+155
+D1 b3
+
+TEXT: (U)
+
+1, (U/FQYO) On 13 November 2024, at approximately 1800 hours, two
+sUASs were observed flying eastbound over Berkshire Valley Wildlife
+Management Area, NJ Route 15, Wharton, NJ, towards the western
+perimeter of PICA. The SUASs were described as one fixed wing and one
+quadcopter style aircraft, not further identified (NFI).
+
+2, (oiave) On 18 November 2024, from approximately 2015 hours to
+2300 hours, approximately 12 sUASs were observed flying over PICA
+airspace. The sUASs were quadcopter-style alrcraft with four rotors,
+downward facing white lights on each corner, and flashing red and
+green lights on the sides, NFI. The sUASs flew in groups of one to
+
+six and emitted no discernable sound. Approximately four to five
+SUASs entered PICA alrspace from the southeast area of Rockaway
+Township, NJ, and traveled northwest in a linear formation over an
+identified quarry in Wharton, NJ toward Picatinny Lake, PICA. The
+SUASs went out of view behind the PICA northwest ridgeline and
+reappeared over the quarry sometime later, exact times not recalled,
+following the same flight path. The estimated altitude of the
+
+observed sUASs varied from approximately 300 to 1000 feet. A separate
+group of approximately two sUASs entered PICA airspace from the
+northeast area of Lake Denmark, Rockaway Township, NJ. The sSUASs
+hovered approximately 300 feet over the Robinson Enclosure area of
+PICA and then traveled In a southwest direction toward Picatinny Lake
+following est ridgeline. [Field Comment: b1 b3
+
+3. whreua) On 19 November 2025, at approximately 0600 hours, a
+
+single SUAS was observed traveling in a southwest direction from the
+baseball ‘el A PCA, The sUAS was observed
+flying at an altitude of approximately 100 feet. The SUAS departed
+
+over the Main Cate AATEC PICA, fiying towards NU
+Route 15 and Interstate 80, Wharton, NJ. The SUAS was described as a
+quadcopter-styla sUAS with a triangular-shaped base, grey-in-color,
+
+four downward-acing propellers, with red and green lights on the
+
+comers of the propeller motors at the end of the sUAS's arms, NFi.
+
+4. (U/FEYO) On 24 November 2024, at approximately 1830 hours, a
+quadcopter-style SUAS flew In the vicinity of PICA’s eastern
+perimeter, the sUAS flew directly over an identified quarry,
+Rockaway, NJ. The sUAS had red and green navigation lights and
+blinking white lights. The sUAS traveled in an east to west direction
+at an altitude of approximately 400 to 500 feet. After several
+
+minutes of Pleatinny Arsenal Police Department (PAPD) personnel
+observing the sUAS, the sUAS descended below a tree line. At
+approximately 1930 hours, one quadcopter-style SUAS flew over the
+Main Gate, PICA. The sUAS flew from NJ Route 15 north towards Main
+Gate, PICA. The sUAS traveled diagonally over the Main Gate,
+bypassing PICA’s perimeter. No further information.
+
+5. (U/AFEYQ) On 28 November 2024, at approximately 0010 hours, one
+sUAS was observed flying over the Main Gate, PICA. The SUAS was
+
+JFIDENTIAL/®
+
+156
+CONFIDENTIALY/N
+
+flying at approximately 300 to 400 feet altitude and traveled north
+towards Lake Denmark Road, Rockaway Township NJ. No further
+information.
+
+(INI
+6. (aHFOUO) On 29 November 2024, at approximately 2300 hours, one
+SUAS, NEI, was observed hovering over the Baseball Field 1 MEDIICENES
+PICA. The sUAS flew in a southeast direction foward
+Mount Hope, NJ and exited the installation. No further information.
+
+4GINFY-
+7. (d#FOYS) On 30 November 2024, at approximately 2223 hours, a
+single SUAS was observed hovering over the parking lot, Bullding 173
+CA. When PAPD personne! responded and
+attempted to film the sUAS, the sUAS traveled out of sight in a
+northeast direction, No further information.
+
+8. (U/FEYO) On 03 December 2024, at approximately 1800 hours,
+approximately four to five sUASs were observed near the Mount Hope
+Gate, PICA. The sUASs scattered in different directions after PAPD
+personnel arrived to the reported location of the sUASs. The sUASs
+were described as quadcopter-style aircraft, NFI. At approximately
+1820 hours, a single SUAS was observed hovering in the airspace over
+the Robinson Enclosure, PICA. The sUAS was described as a single
+quadcopter style aircraft, NFI. The SUAS departed PICA airspace in a
+southern direction towards NJ Route 15. No further information.
+
+03
+
+157
+
+a
+
+CLASSIFICATION====:
+
+DERIVED FROM:
+DECLASSIFY ON: 50X1-HUM
+() GONFIDENTASINOFGRNALES.
+
+Regraded UNCLASSIFIED on
+UNCLASSIFIED _ saz
+158 by USAINSCOM FOUPA
+Auth Encl §, para 1-d, DOD $200-01-V1
+
+CONFIDENTIAL//NOFOHN
+
+159
+
+4GiNFy-
+4.1. On 26 November 2024, at approximately 1800 hours
+
+was facing north on Northeast Heritage Creek Drive, Lawton, Oklahoma
+{OQK) whey they observed an a UAS in a stationary position
+approximately 100 feet above ground level in the vicinity of
+Northeast Flower Mound Road and Northeast Roger Lane, Lawton, OK
+bi b3 |. The UAS was approximately four feet in
+width, displaying two solid white lights parallel from each other and
+two blinking red lights parallel from each other, not further
+identified. The entered their personally owned vehicle and drove
+southbound on Northeast Flower Mound Rd., Lawton, OK when they
+observed the UAS again flying south at approximately 60-65 miles per
+hour. Thedidilgd then observed the UAS make a sharp left tum in the
+vicinity of Southeast Lee Blvd Lawton, OK near the perimeter fence of
+Fort Sill, OK heading east at speeds exceeding 65 MPH. The: lost
+sight of the UAS at approximately 1810 hours: On 13 December
+2024, the made an |Salute report documenting all detalls of the
+event.
+
+‘CLASSIFICATION
+
+CLASSIFIED BY:
+DERIVED FROM
+
+DECLASSIFY ON: 50X1-HUM
+
+161
+ED
+
+) GONFIBENTIAGINGFGAN
+#0000
+
+CONMIULN ALEC! GH
+Regraded UNCLASSIFIED on
+UNCLASSIFIED sire rons
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+b1 b3
+
+TEXT: (U)
+1. (CAMP) On 1 February 2025, at approximately 0921 hours
+local tim U.S. government officials and local nationals
+
+working on Sato Cano Air Base (SCAB) abserved an identified four
+rotary winged Unmanned Aerial System (UAS) using Skyview Radar while
+
+furnigating crops outside the west perimeter of SCAB next to Palmerola
+International Aitport, Hondu
+
+2. (@HNF) Source A: Dl Agras drone model T-40/ T-50 is used to
+conduct agricultural spraying of crops and weighs approximate!
+202-227 Ibs.
+
+165
+CLASSIFICATION a =
+
+CLASSIFIED BY: b 3
+DERIVED FROM
+
+DECLASSIFY ON: 50X1-HUM
+
+©) -GEGREHINOFORN-
+#0000
+
+Regraded UNCLASSIFIED on
+UNCLASSIFIED ie ouroun
+Auth Enel 5, para 1-d, DOD 5200-01-V1
+
+b1 b3
+
+TEXT: (U)
+
+1. (CHNF4 On 26 April 2025 at approximately 1900 hours loca! time,
+
+an Unmanned Aerial System (UAS) operated west-south-west of Chapman
+Beach, Guantanamo Bay Naval Sate
+The UAS traveled west to east before disappearing behind an unnamed
+landmass. The VAS's observed location placed it approximately 800
+
+meters from Guantanamo Naval Air Station Leeward Point Field
+
+Airstrip.
+
+(U)
+2. (GHNF) The time of the UAS observation provided low visibility.
+The UAS was described as follows: square in shape; approximately 18
+inches by 18 inches; rotary or fan motor propulsion system; and
+green, blinking lights. No audible noise, tether, or operator
+associated with the UAS were observed.
+
+01
+
+03
+
+169
+UNCLASSIFIED
+
+CLASSIFICATION
+
+CLASSIFIED BY: b 3
+DERIVED FROM
+
+DECLASSIFY ON: 50X1-HUM
+
+U)-SEGRETANOFORN
+#0000
+
+UNCLASSIFIED “sae
+170
+
+by USAINSCOM FOIPA
+Auth Encl 5, para 1-d, DOD §200-01-V1
+TEXT: (U)
+
+(U) 1. 464HNF} On 21 May 2025, over a span of elght hours, six
+unidentified and unauthorized Unmanned Aerial Systems (UAS)
+penetrated federally restricted airspace, loitered, and maneuvered
+over sensitive sites at Military Ocean Terminal - Concord (MOTCO),
+California.
+
+2. (CLUNF) At approximately 2110 MOTCO
+
+Police observed a low flying fixed wing drone with two red blinking
+lights above a nearby Army Reserve Center heading North. MOTCO Police
+observed the drone at Wharf 3, and then at Wharf 4.
+
+3. {CHANF) At approximately 2150BEe a second drone was observed.
+MOTCO Police Department deployed Dronebuster Block 4s Counter-UAS
+(G-UAS) tool, and the second drone with red and white lights
+
+descended into the water northeast of Wharf 4. MOTCO Police observed
+a third drone above !A-2, Not Further Identified (NFI).
+
+4. (CHNP) At approximately 2256 [EBM a fourth drone was observed,
+MOTCO Police Department deployed Dronebuster Block 4s, and the fourth
+drone with white lights descended Into the water northeast of Whart
+
+4. MOTCO Police and Fire searched the waterways, but the drones were
+unable to be located and recovered.
+
+5. (CUNF) At approximately 2325 [EB a fifth drone with infrared
+light was observed hovering above Wharf 4, NFI.
+
+6. (GUNF) At approximately 2359 BIZ MOTCO Police searched Canal
+Road after observing a flashlight on East Bay MUD Road, south of
+Building #350. MOTCO Police searched the surrounding areas for drone
+operators but were unable to locate any.
+
+(U)
+7. (GHNF) The C-UAS Corian system identified six distinct signals,
+and five of the drones emitted video signals. The Corian report
+revealed the following information:
+A. (GHNF) On 21 May 2025, at 2236 EEE the Corian detected a Dul
+Enhanced OFDM with a frequency range of 2412-2236 Mhz.
+B. (GANF) At 2331 the Corian detected a Dul Occusync 2429 with
+a frequency range of 2429.5-5823.5 Mhz.
+C. (CHM) On 22 May 2025, at 0040 EE
+
+al the Corian detected a Yuneec
+Typhoon with a frequency range of 2440 Mhz.
+
+D. (CHAN) At 0241 the Corian detected a Dragon Link 4000 with
+
+a frequency range of 430 Mhz.
+
+E. (CHNF) At 0413 BEES. the Corian detected a Dul Lightbright with a
+frequency range of 2406.5-5735 Mhz.
+
+F, (CANF) At 0439 EEE] the Corian detected Dragon Link 100000 with
+
+a frequency range of 915 Mhz.
+
+G. (CHNP) At 0502 EEEE the Corian detected Video NTSC with a
+frequency range of 2413-2479.5 Mhz.
+
+H. (GNF) At 051990 the Corian detected DUI Enhanced OFOM with a
+frequency range of 2412-2236 MHz and was the same drone from the
+first detection on 21 May 2025.
+
+b1 b3
+
+SFECRET/NOrOHRN
+
+173
+
+UNCLASSIFIED
+SECT NOF URN aan on)
+
+CLASSIFICATION:
+
+CLASSIFIED BY:
+DERIVED FROM
+
+DECLASSIFY ON: 50X1-HUM
+
+U)-GEGREFHNOFORN
+#0000
+
+UNCLASSIFIED ‘azo
+
+1 75 by USAINSCOM FOI/PA
+Auth Enel §, pars 1-d, DOD 5200-01-V1
+CONFIDENTIAL
+
+1. On 12 December 2024, between approximately 2205 and 2315
+hours , a large UAV with a red and white
+
+flashing lights on the port side, and a white flashing light on the
+starboard side, was observed near the National Security Agency
+Facility, White Law iS a. The UAV flew from
+the direction of Fort Gordon's Wilkerson Lake and Lane Ave
+
+bi b3 traveling three times around White
+Law's perimeter, and then over White Law before flying out of sight.
+The UAV's altitude was approximately 100 feet above ground level.
+
+CLASSIFIED BY:
+DERIVED FROM;
+
+DECLASSIFY ON: 50X1-HUM
+
+CONFIDENTIA\
+
+178
+UNCLASSIFIED
+eRe RS RRRSRREIN SCOR UCNUALING EOIN TURES EA
+
+(0) GONFIBENTHEHNOFORN
+#0000
+
+U N CLASSI FI z D Ragraded UNCLABE FIED on
+179
+
+by USAINSCOM FOI/PA
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+TEXT: (U)
+(HF OUS) On 28 November 2024, at approximately 1830 hoursBEg) an
+
+181
+
+[ios seme reipnar se rtrarr raters artes CONFIDENTIALINOR URN semrmmetanemernnterr a mnmemenens|
+
+Unmanned Aerial System (UAS) was observed flying over Fort Gordon in
+an area southwest of access control point 6. The UAS was observed for
+approximately 15 minutes before being reported. The UAS had three
+white lights.
+
+CLASSIFICATION
+
+CLASSIFIED BY: b 3
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+
+U) CONFIBDEMHALANOFORA
+#0000
+
+CONFIDENTIALINCE CAN
+
+182
+CONFIDENTIAU/NOFOHN
+
+184
+{GINF)
+1. 1. (dF OVO) On 02 Jan 2025, at approximately 1902 hours Remy
+a U.S. Army service member assigned to Fort
+Gordon reported to Fort Gordon Police a small Unmanned Aircraft
+System (UAS) over the MacNair Housing Area. A patrol responded to the
+reported area but were unabie to successfully spot the UAS.
+
+2. 2. as#POWS) On 08 Jan 2025, between 2025 and 2029 hours§iked Fort
+Gordon Police reported seeing a large UAS flying at an approximate
+altitude of 300 feet from the direction of Leitner Lake and Gibson
+
+Road. The UAS repeated its flight path around the perimeter once more
+and headed towards the main containment area.
+
+{CINF}
+3. 3.{UHFORS) On 09 Jan 2025, between 2012 and 2020 hours [IIE Fort
+Gordon Police reported seeing a large UAS fly approximately 150
+meters over Barton Field heading towards the direction of the Fort
+Gordon Main Post Exchange.
+
+~{CINF)
+4. 4. (HHFOUS) On 09 Jan 2025, at approximately 2100 hours a Fort
+Gordon Police saw two UAS flying over building 28432 and 28426.
+
+5. 5. (U/AROUG) On 11 Jan 2025, at approximately 2159, three UAS
+sightings were reported to Fort Gordon Police.
+
+6. 6. (U/ASQUO) On 11 Jan 2025, a U.S. Army service member spotted a
+UAS hovering near building 28417 flying westbound in the direction of
+tha Snyder Dental Clinic. For Gordon Police arrived on scene and
+searched the perimeter which ylelded negative results.
+
+7. 7. (U/OUG) On 23 Jan 2025, an unidentified female reported a UAS
+in the vicinity of 8th Avenue and 22nd Street. Fort Gordon Police
+arrived at the scane and were unable to spot the UAS. A check on
+Aircratt Flight data revealed no aircraft were in the area at that
+
+time.
+
+8. 8. qunroue) On 28 Jan 2025, at approximately 2250 hours EES) a
+U.S. Army service member reported seeing a “regular” sized UAS flying
+at an altitude of 50 feet. The UAS was seen flying from the southwest
+side of the Navy Georgia Cyber Headquarters building toward the
+northeast side of the building. A check was conducted with the
+
+Federal Aviation Administration which revealed no aircraft were In
+
+the area at the time of the incident.
+
+01
+
+D3
+
+185
+UNCLASSIFIED
+
+CLASSIFICATION
+
+CLASSIFIED BY:
+DERIVED FROM
+
+DEGLASSIFY ON: 50X1-HUM
+
+(U) -GONFIBEMHALHNOFORN
+#0000
+
+CONEINENTIALUNOCOON
+
+UNCLASSIFIED ‘zganevoors=
+
+4 86 by USAINSCOM FOWPA
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+
+CONFIDEN
+
+CONFIDENT!
+
+TEXT: (U)
+
+1. (UFOS) From 22 February 2025 to 3 March 2025, Fort Leonard Wood
+(FLW) Military Police (MP) were notified of numerous UAS sightings
+
+over Fort Leonard Wood, Missouri. The origin of the UAS were unknown.
+
+AGINFY
+2. {U#FOUO) From 22 to 23 February 2025, FLW MPs observed 18 UAS in
+12 different sightings from 2011 hours a to
+0021 hours [Egy flying/hovering between altitudes of 30 to 800 feet.
+MPs observed a UAS flying near Forney Field
+b1 b3 The UAS were reported to be operating around
+Forney Field, General Leonard Wood Army Community Hospital (GLWACH
+West Gate Access Control Point (ACP) ie
+jand the FLW Power Plant. Some UAS were described as
+having red/white blinking navigation lights and one approximately six
+to eight feet wide.
+
+F)
+3. aseauo) From 23 to 24 February 2025, MPs observed 45 UAS in 31
+different sightings from 1837 hours to 0045 hours BE
+tlying/hovering between altitudes of 100 and 800 feet. MPs observed
+multiple UAS flying above GLWACH and the USMC Barracks. UAS were
+teported to be operating around Missouri Avenue, Indiana Avenue, the
+
+Maneuver Support Center of Excellence (MSCoE) (ites)
+ETISEMNIN North Gate ACPI D1
+Chemica! Defense Training Facility (CDTF) 1b3
+
+and GLWACH. UAS were observed landing on top of the MSCoE building
+and GLWACH. Some UASs would turn off and on their navigation fights.
+MPs described Some UAS as one to four feet wide and others six to
+eight feet. One was described as "quadcopter style” and another as a
+fixed-wing. One UAS was observed traveling In a zig-zag pattern.
+
+4.4uhFaLO) From 24 to 25 February 2025, MPs observed 33 UAS in 17
+different sightings fram 1835 hours! to 0258 hours EEE
+
+flying/hovering between altitudes of 30 to 400 feet. MPs observed
+
+multiple UAS operating around various facliities, ranges, training
+
+areas, Including COTF, Forney Field, North Gate ACP, South Gate ACP
+me scoE, and multiple FLW housing areas. 10
+UAS were observed hovering over the flight line of Forney Field in a
+
+wedge formation. One UAS was described as a "Believer Ready to Fly
+Drone v2.2", flying at approximately 300 feet with white lights, and
+
+the word "BELIEVER".
+
+AGINFY
+5.48#FQUO) On 25 February at approximately 1841 hours MPs were
+notified of approximately flve UAS sightings. Initial notification
+identified one UAS flying above The Directorate of Plans, Training,
+Mobilization and Security building Es Two UAS
+
+were observed flying directly above a FLW residence heading in a
+
+southern direction near Kirby Street ee eb bay ee ait MPs
+observed UAS operating around the CDTF, MSCoE, and multiple ACPs.
+Military aircraft also observed UAS operating around Gammon Field and
+
+FLW residential areas.
+
+GINFY
+6. (H#FOUQ) On 26 February 2025 at approximately 1847 hoursEiEgs MPs
+observed a UAS near the South Gate ACP. One to eight UAS were
+abserved operating In various locations around the CDTF, MP Station,
+and multiple ACPs. MPs observed UAS activity for approximately five
+~,
+
+7HHPOUO) On 27 February 2025 at approximately 1848 hours EES MPs
+observed a UAS hovering over the North Gate ACP. MPs observed UASs
+operating individually or in groups up to six devices near MSCoE,
+GLWACH, Forney Field, MP Station (DE co, and
+multiple ACPs. Drone activity was observed for approximately two
+
+hours.
+
+8 HHEOUO) On 28 February 2025 at approximately 1838 hours [Jig MPs
+observed a UAS near the North Gate ACP. MPs observed UASs operating
+individually or in pairs around MSCoE, Forney Field, and FLW Range
+
+33. UAS activity was observed for approximately two hours.
+
+189
+NFIDENTIAU/INOFORN
+
+{cnr}
+9.-(/F UO} On 1 March 2025 at approximately 2022 hoursEEy] MPs
+observed a UAS near Forney Field, traveling east at an approximate
+altitude of 300 feet. A UAS was observed for approximately 25
+
+minutes.
+
+10. HELO} On 3 March 2025 at approximately 0021 hours oF MPs.
+observed a VAS near Missouri Avenue and Gate Street
+
+b1 b3 hovering about level with the street lights. The MP
+described the UAS as an "EXO X7 Ranger". MPs observed a single UAS at
+approximately 0047 hours hovering near Hunting Area 32. At
+approximately 0413 hours MPs observed a "quadcopter" style UAS
+
+flying South near Missouri Avenue and appeared to lose altitude. MPs
+were unable to locate with the device.
+
+UNCLASSIFIED
+
+aca CLASSIFICATION
+
+mene "ees ae
+
+DECLASSIFY ON: 50X1-HUM
+
+DERIVED FROM
+
+(U) CONFIBENTIARHNOFORN
+#0000
+
+UNCLASSIFIED
+
+Regraded UNCLASSIFIED on
+11/3/2026
+
+by USAINSCOM FOUPA
+
+Auth Encl 5, para 1-d, DOD 5200-01-V1
+
+TEXT: (U)
+
+oi a
+< )
+an unauthorized Unmanned Aircraft System (UAS) flew through
+
+The UAS flew at approximately 15
+to 20 miles per hour above a wooded clearing approximately 300 meters
+long and 200 meters wide. The UAS maintained an approximate 100-foot
+altitude above terrain features and accounted for treetops during its
+flight path. The UAS traveled southeast of TAA Buzzard, appeared to
+bob twice in flight, and flew in a northwest direction before
+
+disappearing out of view over tree tops northwest fy b1 53 |
+
+Ce Se ais UAS did not emit any sounds nor
+cause rotor wash as it traveled. FHL Range Contro! confirmed the
+restricted air space conditions| b1 b3
+
+GJ and stated the UAS was not associated with the training
+exercise. (Field Comment:
+
+2. (UAEOUS) EEETIEMEY The UAS was white in color with a
+squared body, had four propellers In a quad-copter style, and had
+four fixed-legs extending below the body. The UAS also had red and
+
+green lights mounted in opposing propeller housings, which appeared
+similar to standard anti-collision lights found on alrcraft. There
+
+was also a white illumination light on the tap and bottom of the UAS
+body, located between the red and green anti-collision lights. High
+illumination conditions provided the ability to observe details of
+
+the UAS with unassisted vision.
+
+NOrORN
+
+CLASSIFIED BY:
+DERIVED FROM:
+DECLASSIFY ON: 50X1-HUM
+
+(U) GONFIBENFAGHNOFORA
+#0000
+
+CONFIDENTIAUINCr Onin
+
+195
+
+SECRET/NCFOHN
+
+197
+TEXT: (U)
+(CNP) 4 ty On 7 June 2024 at 1656 Ivo
+North West of Highway 70, approximately
+
+12.9 km north east of the Las Cruces ACP, the the Windtalker UAS
+Sensor and the Low Altitude Surveillance Platform (LASP) detected a
+UAS in violation of the FAA issued DoD National Security UAS Flight
+Restrictions (DoD NSUFR) for White Sands Missile Range (WSMR) and
+R-5107B Special Use airspace restrictions. The UAS is reported as a
+
+DJI manufactured Mavic Mini 2, serial number 3NZCHBTOOSCAWYV; Flight
+Time: 3.1 minutes; Distance: 1,085.8 meters; Average Speed: 5.748
+
+m/s; Altitude: 164.4 feet (ft) AGL; Max Speed: 8.3 m/s; and Max
+
+Altitude: 217.9 ft AGL.
+
+(GinF)
+2. On 9 June 2024 at 0701 Wey bibs
+IGE Aguire Springs Campground, the Windtalker UAS Sensor and the
+LASP detected a UAS In violation of the R-5107B Special Use airspace
+restrictions. The UAS is reported as a DJl manufactured Mavic Mini,
+serial number 1SDCGA10140XNO; Flight Time: 2.3 minutes; Distance:
+31.5 meters; Average Speed: 0.308 m/s; Altitude: 411.1 ft AGL; Max
+Speed: 5.5 m/s; and Max Altitude: 595.8 ft AGL.
+
+ACNE
+
+3 On 11 June 2024 at 1912 1vo| b1 b3
+ERB Acre Springs Campground, the Windtalker UAS Sensor and the
+LASP detected a UASin violation of the R-5107B Special Use airspace
+restrictions. The UAS is reported as a DJ! manufactured Mavic Mini 2,
+seriat number 3NZCHBQOOSBSLU; Flight Time: 17.7 minutes; Distance:
+1,690 meters; Average Speed: 2.784 m/s; Altitude: 245.7 ft AGL; Max
+Speed: 12.2 m/s; and Max Altitude: 579.4 ft AGL.
+
+ier On 13 June 2024 at 17082) |/0 STIS a
+
+Aguirre Springs Campground, the Windtalker UAS Sensor and the
+LASP detected a UAS in violation of the R-5107B Special Use airspace
+restrictions. The UAS is reported as a DJl manufactured Mavic Mini 4
+Pro, serial number FEZ9A239KML3667P; Flight Time: 2.2 minutes;
+Distance: 170.7 meters; Average Speed: 3.348 m/s; Altitude: 234.9 ft
+AGL; Max Speed: 10.9 m/s; and Max Altitude: 382.6 ft AGL.
+
+{GINF}
+5. On 14 June 2024 at 0858
+BAER Agarre Springs Campground, the
+LASP detected a UAS In violation of the R-5107B Special Use alrspace
+restrictions. The UAS is reported as a DJ manufactured Mavic 3
+Classic, serial number F67PE233800300D5. The UAS was in operation for
+less than one minute, so flight path, speed, and altitude data were
+incomplete/inconclusive.
+
+ACINET
+ee On 19 June 2024 at 2015 EEE 1vo b1 b3
+
+Aguirre Springs Campground, the Windtalker UAS Sensor and the
+
+LASP detected a UAS In violation of the R-5107B Special Use airspace
+restrictions. The UAS is reported as a DJI manufactured Mavic Air 2,
+serial number 3N3BJ1S0120202; Flight Time: 3.2 minutes; Distance:
+1651.5 meters; Average Spaed: 8.914 mis; Altitude: 436.7 ft AGL; Max
+Speed: 11.8 m/s; and Max Altitude: 635.8 ft AGL.
+
+ACINF)
+Z, ) On 22 June 2024 at 1304 ERIE] 1V0 RRR Raa
+iiaise. Augustin Pass Overlook, the Windtalker UAS Sensor and the
+LASP detected a UAS In violation of the R-5107B Special Use airspace
+restrictions. The UAS is reported as a DJI manufactured Mavic Mini 3
+Pro, serial number F4XF8239F009Q0Y5; Flight Time: 14.7 minutes;
+Distance: 551.7 meters; Average Speed: 0.853 m/s; Altitude: 107.6 ft
+AGL; Max Speed: 10 m/s; and Max Altitude: 212 ft AGL. This UAS also
+triggered automated cautions for operator and origin point being
+greater than 100 m apart, potentially indicating an intent to evade
+detection.
+
+F)
+eee On 22 June 2024 at 2200/E3E33 vo} b1b3
+
+San Augustin Pass Ovarlook, the Windtalker UAS Sensor and the
+LASP detected a UAS in violation of the R-5107B Speclai Use airspace
+
+[as bcs SOREL OO INO SECHETONORONN 5 atl SARE OMIM UPS
+
+198
+
+restrictions. The UAS is reported as a DJ! manufactured Mavic Mini 2
+SE, serial number 6C5AM4800103YU; Flight Time: 12.1 minutes;
+Distance: 4,457.4 meters; Average Speed: 5.865 m/s; Altitude: 349.8
+
+ft AGL; Max Speed: 16.1 m/s; and Max Altitude: 743.5 ft AGL. This UAS
+also triggered automated cautions for having an invalid DJl serial
+number, potentially indicating spoofing or hacking, as well as flying
+beyond operator visua! range, 1 km from the operator, in violation of
+
+FAA regulations.
+{GANF)
+9.4#F OHS) On 29 June 2024 at 153455) \VOREEIEEN
+b1 b3 Aguirre Springs Campground, the Windtalker UAS
+
+Sensor and the LASP detected a UAS in violation of the R-5107B
+Special Use airspace restrictions and BLM Wildemess area airspace
+restrictions. The UAS is reported as a DJl manufactured Mavic Mini 3
+Pro, serial number F4XF322C7006Z0NQ; Flight Time: 5 minutes;
+Distance: 80.7 meters; Average Speed: 0391 m/s; Altitude: 62.6 ft
+AGL; Max Speed: 5.4 m/s; and Max Altitude: 74.1 ft AGL.
+
+Ne)
+
+(carr)
+10. On 29 June 2024 at 1618 EEE)
+
+Aguirre Springs Campground, the Windtalker UAS
+Sensor and the LASP detected a UAS in violation of the R-5107B
+Special Use airspace restrictions and BLM Wildemess area alrspace
+restrictions. The UAS is reported as a DJl manufactured Mavic Mini 3
+Pro, serlal number F4XF322C7006Z0NQ9; Flight Time: 10 minutes;
+Distance: 2460 meters; Average Speed: 4.85 m/s; Altitude: 171.2 ft
+AGL; Max Speed: 10.1 m/s; and Max Altitude: 313.6 ft AGL.
+
+199
+UNCLASSIFIED
+
+ECAC TIN
+
+CLASSIFICATION:
+
+CLASSIFIED BY: b
+DERIVED FROM: 5
+
+DECLASSIFY ON: 50X1-HUM
+
+U) SEGRETINOFORN
+#0000
+
+UNCLASSIFIED ‘rizoas
+201 by USAINSCOM FOI/PA
+Auth Enel 5, para 1-d, BOD §200-01-V1
+
+TEXT: (U)
+
+“iasemn o, On 10 July 2024 at 1345
+
+in the vicinity of the Organ Mountain Needle Point, a UAS
+
+was detected in violation of the FAA issued DoD National Security UAS
+Ftight Restrictians (DoD NSUFR) for WSMR and R-5107B Special Use
+airspace restrictions. The UAS was reported as a DJJ manufactured
+Mavic Mini 3, serial number SFSCK1701126MF; Flight Time: 16 minutes;
+Distance: 1,922 meters; Average Speed: 2.829 m/s; Altitude: 809.4 m
+AGL; Max Spaed: 10.2 m/s; and Max Altitude: 882.7 m AGL.
+
+(CIN
+guulecvo) On 21 July 2024 at 1130 RI so)
+guirre Springs Campground, a UAS was detected in violation
+of the R-5107B Special Use airspace restrictions. The UAS was
+_ feported as a DUI manufactured Avata Pro, serial number
+F4QWB22CC00300JK; Flight Time: 12.3 minutes; Distance: 1,382 meters;
+Average Speed: 7.2 m/s; Altitude: 52.3 m AGL; Max Speed: 13.5 m/s;
+and Max Altitude: 96.6 m AGL. This UAS had two flights on 21 July
+2024, ETE NOE this flight only lasted 1.1
+min, approximately 7 minutes after the first flight.
+~{CINFY
+wien On 23 July 2024 at 0947 SCC
+quirre Springs Campground, a UAS was detected in violation
+of the R-5107B Special Use airspace restrictions. The UAS was
+reported as a DJI manufactured Mavic Air 2S, serial number
+3YTBJ370030C98B, This UAS has a total of three flights on 23 July
+2024; Flight Time: 14.8 minutes; Distance: 2,849.5 meters; Average
+
+Speed: 4.3 m/s; Altitude: 478.2 m AGL; Max Speed: 15.2 m/s; and Max
+Altitude: 521.6 m AGL, Flight ‘0 a
+Flight Time: 5.5 minutes; Distance: 1,899 meters; Average Speed: 7.32
+mis; Altitude: 496.3 m AGL; Max Speed: 12.2 m/s; and Max Altitude:
+549.6 m AGL. Fight ‘rec AS Fight Time:
+12 minutes; Distance: 3,543.5 meters; Average Speed: 7.33 m/s;
+
+Altitude: 408.1 m AGL; Max Speed: 14.7 m/s; and Max Altitude: 498.6 m
+AGL.
+
+Fy
+aici HO) O02 iy 202 7
+\guirre Springs Campground, a UAS was detected in violation
+of the R-5107B Special Use airspace restrictions. The UAS was
+reported as a DJ! manufactured Mavic Mini 3 Pro, serial number
+F4XFC227B007B098; Flight Time: 13.1 minutes; Distance: 4,594 meters;
+Average Speed: 5.5 m/s; Altitude: 220.1 m AGL; Max Speed: 16.5 m/s;
+and Max Altitude: 455.6 m AGL.
+
+5. 4H/FOUO) On 29 July 2024 at 1025 EN
+WIE Aguiro Springs Campground, a UAS was detected in violation
+
+of the R-5107B Speciat Use airspace restrictions. The UAS was
+
+reported as a DJi manufactured Mavic Air 2S, serial number
+
+8YTBJ370030C9B. Flight Time: 23.9 minutes; Distance: 9,908 meters;
+
+Average Speed: 8.4 m/s; Altitude: 506.4 m AGL; Max Speed: 19 m/s; and
+
+Max Altitude: 637.6 m AGL.
+
+AGINFY
+
+eee On 30 July 2024 at 095 EIN Yi nnn
+Aguirre Springs Campground, a UAS was detected in violation
+
+of the R-5107B Special Use airspace restrictions. The UAS was
+
+reported as a DJl manufactured Mavic Air 2S, serial number
+
+3YTBJ370030C9B; Flight Time: 11 minutes; Distance: 5,011 meters;
+
+Average Speed: 9.9 m/s; Altitude: 312.5 m AGL; Max Speed: 13.7 m/s;
+
+and Max Altitude: 489.6 m AGL.
+
+b1 b3
+
+204
+
+‘CLASSIFICATION:
+
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+
+WU) SEGRETANGFORN
+#0000
+
+206
+1 b3
+
+1. (CHANFYOn 11 May 2024, at 1150
+
+UAS was detected In-vicinity-of (IVO)
+
+San Augustin Pass, New Mexico in violation of WSMR DoD NSUFR and
+Bureau of Land Management (BLM) UAS flight restrictions. The UAS is
+reported as a OJ manufactured Mavic Air S, serial number
+3N3BJBJ01202PU. The UAS was in operation for a total of 8.4 minutes
+on a 327.3 m path, with an average speed and altitude of 0.528 m/s
+and 37.9 m Above Ground Level (AGL), and max speed and altitude of
+6.4 m/s and 92.0 m AGL.
+
+een 13 May 2024 at 0814 GEE), \ VOR aS
+
+gulrre Springs Recreation Area and within WSMR boundaries, a
+UAS was detected in violation of R5107B Special Use Airspace
+Restrictions. (Field Comment:
+
+. The UAS is reported as a DJ!
+manufactured Mavic Mini 2, serial number 3NZCJ7J0243SES. The UAS was
+in operation for a total of 2.4 minutes on a 47.3 m flight path, of
+0.362 m/s and 36.0 m AGL, and max speed and altitude of 1.8 m/s and
+36.0 m AGL. The UAS also triggered automated wamings for loitering
+for greater than 2 minutes, potentially indicating surveillance.
+
+Den. On 16 May 2024, at 1342(5023 |VO EES
+south of San Augustin Pass, WSMR detected a UAS in violation
+of the WSMR DoD NSUFR and BLM UAS flight restrictions. The UAS is
+reported as a DJI manufactured Mavic Mini 2, serial number
+3NZCHBQO003BTMX. The UAS was In operation for a total of 0.9 minutes
+on a 33.3 m path, with an average speed and altitude of 0.719 m/s and
+161.3 m AGL, and max speed and altitude of 5.3 m/s and 163.0 m AGL.
+This UAS also triggered an automated caution for operator and origin
+point being greater than 100m apart, potentially indicating intent to
+evade detection.
+
+4. On 17 May 2024, at 1536 [050], \VO [IERIE
+[SHEET coun of San Augustin Pass, WSMR detected a UAS in violation
+of R5107B airspace restrictions and WSMR DoD NSUFR. The UAS Is
+reported as a DJl manufactured Mavic Air 2, serial number
+3N3BJBJ01202PU. The UAS was in operation for a total of 12 minutes
+on a 1,557.6 m path, with an average speed and altitude of 2.905 m/s
+and 60.8 m AGL, and max speed and altitude of 13.6 m/s and 162.0 m
+AGL.
+
+exicen: On 24 May 2024, at 1000 EEE) |v Ey
+southeast of San Augustin Pass, WSMR detected a UAS in
+violation of R5107B airspace restrictions and WSMR DoD NSUFR. The UAS
+is reported as a DJI manufactured FPV, serial number 37QBJ7FBD101LF.
+The UAS was In operation for a total of 5.5 minutes on a 3,846.9 m
+
+path, with an average speed and altitude of 12.765 m/s and 103.8 m
+
+AGL, and max speed and altitude of 26.9 m/s and 202.6 m AGL. This
+s-UAS also triggered an automated caution for operator and origin
+
+point being greater than 100m apart, potentially indicating Intent to
+
+evade detection.
+
+208
+209
+
+UNCLASSIFIED
+
+CLASSIFICATION:
+
+CLASSIFIED BY:
+DERIVED FROM:
+
+DECLASSIFY ON: 50X1-HUM
+
+) GEGREFHNOFORN
+#0000
+
+U NCLASS IFIED ‘irae 8"
+
+210 by USAINSCOM FOUPA
+Auth Enct 5, para 1-d, DOD 5200-01-V1
+
+212
+A b1b3b6
+
+2. (U/AFQUG) WSMR detected the UAS near New Mexico Highway (HWY) 70
+in violation of R5107B WSMR Special Use Airspace Restrictions.
+
+R-51078 Is an area of restricted air space controlled by the WSMR |
+Senior Commander, not the FAA. This alrspace is marked as restricted
+
+on all publicly avaltable airspace maps.
+
+3. (C/ANF) The UAS was identified as a DJI manufactured Mavic Mini 4
+Pro, serial number: F6Z9C238F0032DGR. The UAS was in operation for
+approximately 7.8 minutes on a 938.3m path with an average speed and
+altitude of 3.33 m/s and 14.5 m above ground level (AGL), and max
+speed and altitude of 11.6 m/s and 62.0 m AGL.
+
+213
+UNCLASSIFIED
+
+CLASSIFICATION:
+
+CLASSIFIED BY: 3
+DERIVED FROM: b
+DEGLASSIFY ON: 50X1-HUM
+
+USEGREHNGFORN
+#0000
+
+Regraded UNCLASSIFIED on
+11/3/2026
+21 5 by USAINSCOM FOI/PA
+
+Aulh Enc] 5, para 1-d, DOD 5200-01-Vi
+
+SECRET/NCF Oni
+
+TEXT: 1. (othe EXECUTIVE SUMMARY. During a live-fire event
+supporting the Indirect Fires Protection Capability Enduring
+Solution, an unidentified aerial phenomenon was observed via the
+Sentinel radar’s composite tracker correlator.
+
+A Department of the Army
+Civilian (DAC) operating the Sentinel A3 radar system noted an object
+at 8000 meters Median Sea Level (MSL) moving between 20 - 30 meters
+per second in a constant, straight line, which appeared twice on the
+Sentinel radar’s composite tracker correlator, within minutes of the
+
+intercept occurring on the first two targets. The target trajectory
+
+was 160 degrees, the interceptor trajectory was 340 degrees and the
+unidentified object's trajectory was unknown, but somewhat
+perpendicular to those flight paths. One UAS and one Cruise Missile
+interceptor were fired during the exercise. b1 b3
+
+217
+CLASSIFICATION
+CLASSIFIED BY:
+
+DECLASSIFY ON: 50X1-HUM.
+
+“SEGRETHNOFORN.
+#0000
+
+218
+UNCLASSIFIED
+
+Operations Security (OPSEC) Document Review Checklist
+
+Document Name: UAV records 0533F-26
+Submitted by: _ Frank Fan Review date: 11/4/2026
+Originating Office: ACIC
+
+Suspense:
+
+operations, exercises or vulnerabilities?
+
+Qpproved Denied for Public Release (circle one
+
+Checklist
+
+Does the DOC contain any information indicating plans or Jessons learned which would reveal military
+
+security of a military plan or program?
+
+Does the DOC reference any information that would reveal sensitive movements of military assets or the
+location of units, installations, or personnel where uncertainty regarding location is an element of the
+
+employees and military personnel?
+
+Does the DOC contain personal information in the following categories about U.S. citizens, DOD
+
+3 Social Security Numbers N Home Address N
+Date of Birth N Home Telephone N
+
+4|Names, locations, or any other identifying information about family members of DoD employees or
+military personnel?
+
+Does the DOC contain any technical data such as?
+
+5| Weapon Schematics N Weapon system vulnerability
+Electronic Wire Diagrams N_ | Frequency Spectrum Data PY.
+Administrative:
+
+6] Personnel travel (Official or personal) N_|Commercial Support Contracts N
+Planning Conference N
+Operations, Plans, and Training:
+
+Operational orders and plans Exercise, deployment or training schedules N
+
+7
+Mission specific training N__[Jnspection results, findings, deficiencies N
+Exercise and simulations activity N_ | Unit vunlerabilities or weaknesses N
+Communications:
+
+RF emissions & associated data N_|Aypertext links with other agencies/units N
+
+8] Activity changes/communication patterns N_ |Family support plans N
+Unit personnel internet and/or email use N_ | Bulletin board/messages/VTCs b/w Soldiers N
+Secure Comms availability N_ |and family members
+Logistics/Maintenance:
+
+9 Supply/equipment orders/deliveries N_|Mapping, imagery and special support N
+Transportation plans/routes N_ |Receipt/installation of special equipment N
+Maintenance and logistics requirements N_|Location of sensitive systems N
+Critical Data Search
+
+10 Deployment timeline or schedule N_ | Budget prioritization, increases/decreases N
+Training, Exercise, or Contigency plans N_| Biographies (family, personal data) N
+Family Support activities N_ | Training schedule, locations, participants N
+
+UNCLASSIFIED
+
+
