@@ -1,8 +1,8 @@
 {
   "https://thedebrief.org/feed/": {
-    "d": "2026-12-12",
+    "d": "2026-12-21",
     "v": "skip",
-    "why": "feed returns an HTML page, not RSS, on 2026-12-12; web search found no Debrief UAP item in window"
+    "why": "feed returns an HTML page, not RSS, on 2026-12-21; web search found no Debrief UAP item in window"
   },
   "https://www.askapoluaps.com/p/news-comer-wants-public-ufo-hearing": {
     "d": "2026-12-03",
@@ -348,61 +348,6 @@
     "d": "2026-11-27",
     "v": "skip",
     "why": "nothing new in window 2026-11-24..27: no AARO statement, no release 09, no NDAA conference text or vote, no hearing announced"
-  },
-  "news.google.com: BroBible 11-25 Former Pentagon UFO investigator says alien implants have own metabolism": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "rewrite of Elizondo implant remarks (NewsNation CUOMO 11-20/21, judged 11-22/23) and older iNews interview; nothing new"
-  },
-  "news.google.com: Wisevoter/Soap Central 11-25 former RAAF/Air Force member hypnosis-recalled encounter": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "rewrites of Reality Check 11-24 segment, judged 11-25; speaker not on file"
-  },
-  "news.google.com: inkl/24 News/Female First 11-24..25 ex-Pentagon contractor, 62 schoolchildren, aliens warning": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "same unnamed contractor story judged 11-23/25; speaker not on file; content farms"
-  },
-  "news.google.com: TechTimes 11-24 Skinwalker owner says files confirm Pentagon research; Branson Globe 11-25 Burlison names Barber": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "Fugal civilian, already judged; Barber adviser already filed 11-18"
-  },
-  "news.google.com: NewsNation Backscroll 11-24 Coulthart black triangles": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "Backscroll compilation; not news"
-  },
-  "news.google.com: ABC27 11-25 Elizabethtown College UAP course; Society for UAP Studies course": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "not anchored; trivia"
-  },
-  "news.google.com: Daily Mail/Express 11-25 Mars structure, Dimsum Daily octopus kite, Mexico lights, IGN game, Sky HISTORY show, GUAP, SMBtech, MaxPreps": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "off-topic / trivia / content farms / entertainment"
-  },
-  "news.google.com: release 08 coverage 11-23..24 (Yahoo/AOL analyst, WINK vault, geekspin, WION, BroBible pterodactyl, Celeb Baby Laundry implants)": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "write-ups of PURSUE release 08, already on file / judged"
-  },
-  "https://www.newsnationnow.com/space/ufo/uap-disclosure-marathon-ex-pentagon-official/": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "undated in search, page blocked, speaker not confirmed; no sign it falls in window"
-  },
-  "https://www.newsnationnow.com/space/ufo/congress-ufo-hearings-november/": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "2024 article about the Nov 2024 hearing; outside window"
-  },
-  "web search 2026-11-26: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming UAP hearing, Grusch v. DoD FOIA, ODNI Gabbard, NewsNation, Debrief, Black Vault, Liberation Times": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-23..26: no AARO statement, no release 09, no NDAA conference text or vote, no hearing scheduled, no Grusch ruling found"
   },
   "https://www.newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison/": {
     "d": "2026-12-04",
@@ -1463,5 +1408,45 @@
     "d": "2026-12-26",
     "v": "skip",
     "why": "nothing new in window 2026-12-23..12-26: no release 10, no AARO statement, no NDAA vote, no hearing announced"
+  },
+  "https://www.fox13news.com/news/congressional-ufo-investigation-lawmakers-weigh-foreign-espionage-secret-u-s-tech-non-human-claims": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "FOX 13 (Craig Patrick) 12-25 explainer: undated, recycled quotes (Trump, Luna, Grusch, Corbell); no new on-record statement or action"
+  },
+  "news.google.com 2026-12-27: Korean outlets 12-25/26 (Herald, News1, Chosun, SBS, Financial News, Asia Economy, Maeil, Kukmin) Yellow Sea star-shaped UAP": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "write-ups of PURSUE record DOW-UAP-PR104 (Yellow Sea, 2025) already on file; no new release"
+  },
+  "news.google.com 2026-12-27: Fox News/TVC/IBTimes 12-25 Pentagon biggest 2026 UFO releases; Starlust 12-25 2005 smoke-like object": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "year-end recaps/write-ups of PURSUE releases on file"
+  },
+  "news.google.com 2026-12-27: Curiosmos explainers 12-24..26 (Stephenville, Tehran 1976, Socorro, JAL 1628, Kecksburg, Lubbock, Mantell)": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "explainers/profiles of material on file"
+  },
+  "news.google.com 2026-12-27: North Wales Live 12-26 UFOs over North Wales; Daily Mail afterlife study; National Enquirer; Disclosure Day film lists; Skeptic Apollo 11": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "retrospective, tabloid, entertainment or off-topic"
+  },
+  "https://www.epressi.com/tiedotteet/turvallisuus/the-finnish-border-guard-is-investigating-a-suspected-airspace-violation-of-23-december-2026.html": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "Finnish airspace violation 12-23 (downed object, likely drone/missile); not anchored to an entry, not presented as UAP"
+  },
+  "https://newspaceeconomy.ca/2026/12/25/what-did-the-2026-uap-and-ufo-stories-reveal/": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "aggregator year-end recap"
+  },
+  "web search 2026-12-27: AARO, PURSUE release 10, FY2027 NDAA conference, Gabbard/ODNI, Oversight, NewsNation, whistleblower interviews, military sightings": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-24..12-27: no release 10, no AARO/ODNI statement, no NDAA vote, no hearing announced, no new on-record interview found"
   }
 }
