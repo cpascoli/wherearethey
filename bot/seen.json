@@ -1,98 +1,93 @@
 {
-  "https://thedebrief.org/feed/": {
-    "d": "2026-12-12",
-    "v": "skip",
-    "why": "feed returns an HTML page, not RSS, on 2026-12-12; web search found no Debrief UAP item in window"
-  },
-  "https://www.askapoluaps.com/p/news-comer-wants-public-ufo-hearing": {
-    "d": "2026-12-03",
+  "web search 2026-11-25: Grusch v. DoD FOIA (E.D. Va. 1:26-cv-607) ruling": {
+    "d": "2026-11-29",
     "v": "runner-up",
-    "why": "Ask a Pol 11-28: Comer \"trying\" to hold a public UFO hearing before January; Burlison says witnesses \"declined\"; outside window (11-28), no hearing scheduled; score 9"
+    "why": "confirmed 11-29 via Curiosmos: summary judgment for DoD on 11-20; outside window"
   },
-  "https://avi-loeb.medium.com/q-a-from-canada-about-ufos-01c61a91ece9": {
-    "d": "2026-12-03",
+  "https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/": {
+    "d": "2026-11-29",
     "v": "runner-up",
-    "why": "Loeb 640 Toronto radio transcript 12-02: Canada study, council birds finding, Galileo radar telescope, no evidence for Grusch claims; mostly repeats what is filed; score 9"
+    "why": "NY Post 11-28: Burlison, Luna, Burchett, Crane, Subramanyam letters to DIA/AFOSI dated 11-20 (six IIRs: 2023 triangle reports, Knapp's Soviet docs, NASIC evaluation; deadline Dec 4); event date 11-20 outside 3-day window, no lawmaker release found; owner may file (would score 12)"
   },
-  "https://www.ourcommons.ca/DocumentViewer/en/45-1/SRSR/meeting-51/minutes": {
-    "d": "2026-12-03",
-    "v": "suggest",
-    "why": "Canadian Commons SRSR committee adopted a 4-meeting study of the Sky Canada report on 2026-11-26 (minutes); outside the 3-day window; owner may add to sky-canada-project / doc-sky-canada-report-2025"
+  "https://curiosmos.com/david-grusch-foia-lawsuit-pentagon-ruling/": {
+    "d": "2026-11-29",
+    "v": "runner-up",
+    "why": "Curiosmos 11-29: Judge Brinkema granted DoD summary judgment in Grusch v. DoD (1:26-cv-607) on 11-20, per D. Dean Johnson's published order; ruling confirmed but dated 11-20, outside window; owner may file (would score 11)"
   },
-  "https://www.askapoluaps.com/p/scoop-aaro-public-ufo-reporting-tool": {
-    "d": "2026-12-03",
+  "https://wisevoter.com/world/us/2026/11/28/lawmakers-demand-release-withheld-ufo-files": {
+    "d": "2026-11-29",
     "v": "skip",
-    "why": "Ask a Pol 11-27: Gillibrand on AARO public reporting tool and Kosloski staying; outside window"
+    "why": "aggregator rewrite of the NY Post letters story"
   },
-  "https://www.newsnationnow.com/podcasts-newsnation/reality-check/malmstrom-incident-ufo-warp-space-time/": {
-    "d": "2026-12-03",
+  "https://jingletree.com/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles-315637.html": {
+    "d": "2026-11-29",
     "v": "skip",
-    "why": "Knuth on Malmstrom (Reality Check), published 2026-09-09; BigGo Finance 12-02 rewrite; outside window"
+    "why": "content-farm copy of NY Post"
   },
-  "https://www.maxim.com/news/rep-anna-paulina-luna-exposes-the-truth/": {
-    "d": "2026-12-03",
+  "news.google.com: Fox News 11-28 '10 wild finds in unsealed UFO files' + wrganews/BizPac/Post Millennial/ProtoThema/News International recaps of release 08": {
+    "d": "2026-11-29",
     "v": "skip",
-    "why": "Maxim 12-02 Luna profile; recycled quotes, nothing new"
+    "why": "recaps of PURSUE release 08, already on file"
   },
-  "news.google.com: MyChesCo 12-02 Elizabethtown College UAP studies; AOL 12-02 retired detective Roswell; Herald.Wales Broad Haven; Curiosmos 12-01..02 Lakenheath/Sigonella, triangle, DIA deadline, Loeb secrecy": {
-    "d": "2026-12-03",
+  "news.google.com: Curiosmos 11-27 Kelly Johnson 1953 sighting in release 08; Radar.am NATO repository; Newsweek/AOL/Wisevoter/Economic Times/Bankingnews/Unboxholics vault rewrites 11-27": {
+    "d": "2026-11-29",
     "v": "skip",
-    "why": "not anchored / not credible / recaps of items judged 11-26..12-02"
+    "why": "release 08 material already on file; rewrites"
   },
-  "news.google.com: pastors 2027 (NY Post/IBT/BroBible/Soap Central/Charisma), golden orb (NewsNation Reality Check), white egg, ex-Pentagon contractor, NexDrive/SMBtech noise 11-30..12-02": {
-    "d": "2026-12-03",
+  "news.google.com: pastors UFO meeting 2027 (Daily Mail, Express, Wisevoter 11-27..28); Inkorr 'former Pentagon official' aliens inhabit Earth; Dr. Phil tinfoil hat; Kotaku/TechTimes PS1 monk NASA videos; HuffPost Luna GTA 6; Mars doorway; HackerNoon jellyfish; Herald.Wales Broad Haven; PRLog Blesch": {
+    "d": "2026-11-29",
     "v": "skip",
-    "why": "judged 11-29..12-02; not credible or off-topic"
+    "why": "off-topic, not credible, content farms or trivia"
   },
-  "web search 2026-12-03: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming hearing, ODNI/Gabbard, DIA Dec 4 deadline, watchlist interviews": {
-    "d": "2026-12-03",
+  "web search 2026-11-29: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming hearing, NewsNation, podcasts (Elizondo, Mellon, Gallaudet, Fravor, Nolan, Stratton)": {
+    "d": "2026-11-29",
     "v": "skip",
-    "why": "nothing new in window 2026-11-30..12-03: no AARO statement, no release 09, no NDAA conference text or vote, no hearing scheduled, no DIA response yet"
+    "why": "nothing new in window 2026-11-26..29: no AARO statement, no release 09, no NDAA conference text or vote, no hearing announced, no new interview found; Debrief feed returned HTML"
   },
-  "https://www.liberationtimes.com/home?format=rss": {
-    "d": "2026-12-08",
+  "https://www.liberationtimes.com/home/lawmakers-ask-why-six-official-ufo-reports-are-missing-from-pentagon-and-intelligence-community-releases": {
+    "d": "2026-11-30",
+    "v": "runner-up",
+    "why": "Liberation Times 11-29 on the Burlison/Luna/Burchett/Crane/Subramanyam letters to DIA (dated 11-20, deadline Dec 4); same story as NY Post runner-up 11-29, event outside window; adds unnamed-source claim on Bordine; owner may file (would score 12)"
+  },
+  "news.google.com: IBT/AOL 11-29 Loeb silent black triangle could be foreign military aircraft": {
+    "d": "2026-11-30",
     "v": "skip",
-    "why": "no items after 11-29 on 2026-12-08"
+    "why": "rewrites of Loeb blog commentary on the release-08 triangle memo; commentary, judged 11-28, triangle items filed 10-31/11-01"
   },
-  "news.google.com: Soap Central/Wisevoter/Yahoo 12-01 UFO whistleblower white egg; NewsNation Backscroll 12-01 Air Force retrieval program": {
-    "d": "2026-12-02",
+  "news.google.com: VICE 11-29 former Pentagon contractor aliens among us; UNILAD/Coast to Coast 11-29 pastors 2027": {
+    "d": "2026-11-30",
     "v": "skip",
-    "why": "Jake Barber white-egg claims from the Jan 2025 NewsNation special resurfaced; Backscroll compilation, nothing new"
+    "why": "unnamed contractor story judged 11-23..26; pastors not credible"
   },
-  "news.google.com: NewsNation Reality Check 11-30..12-01 golden orb, blue humanoid (Howl)": {
-    "d": "2026-12-02",
+  "news.google.com: NewsNation Reality Check 11-29 scientist investigating UFO contact": {
+    "d": "2026-11-30",
     "v": "skip",
-    "why": "speakers not on file; civilian accounts, not anchored"
+    "why": "judged 11-25; speaker unidentified, not anchored"
   },
-  "news.google.com: Curiosmos 11-29..12-01 UAPDA final NDAA, Barber adviser, black triangle, DIA Dec 4 deadline, Wright-Patterson FBI files": {
-    "d": "2026-12-02",
-    "v": "skip",
-    "why": "recaps of items judged or filed 11-18..30; legislation: no vote yet"
-  },
-  "news.google.com: CBS/LAmag/GreekReporter/UNILAD/Female First/Dagens/mitú 11-29..12-01 release 08 vault and files": {
-    "d": "2026-12-02",
+  "news.google.com: UNILAD/Post Millennial/BizPac/Fox/wrganews/Dagens/GreekReporter/ProtoThema/News International 11-28..29 release 08 recaps": {
+    "d": "2026-11-30",
     "v": "skip",
     "why": "write-ups of PURSUE release 08, already on file"
   },
-  "news.google.com: pastors 2027 contact (NY Post/AOL/BroBible/Charisma/TechTimes/Wide Open Country), Apollo 16 demonic (Wisevoter), contractor repopulate (Futurism/VICE/Starlust/Yahoo)": {
-    "d": "2026-12-02",
+  "news.google.com: Curiosmos 11-28 Grusch FOIA ruling": {
+    "d": "2026-11-30",
     "v": "skip",
-    "why": "not credible / resurfaced old remarks / unnamed contractor judged 11-23..12-01"
+    "why": "judged 11-29 as runner-up (ruling 11-20, outside window)"
   },
-  "news.google.com: Loeb Medium 11-30..12-01 superintelligence, Loeb Barrier; IBT/AOL black triangle; Elizondo implant YouTube": {
-    "d": "2026-12-02",
+  "news.google.com: Elizondo alien implant YouTube 11-29": {
+    "d": "2026-11-30",
     "v": "skip",
-    "why": "Loeb commentary essays and re-upload, judged 11-28..12-01"
+    "why": "re-upload of NewsNation CUOMO remarks judged 11-22/23"
   },
-  "news.google.com: Daily Mail NASA satellite UFO, moon tunnels, Mars chips, Disclosure Day film, Covers/Casino odds, SMBtech, Manila Times UAP BPC, Coingecko, Independent JFK report": {
-    "d": "2026-12-02",
+  "news.google.com: HuffPost Luna GTA 6, Dr. Phil, Eurasia Review, HackerNoon, Vision Times, Goldie Hawn, Disclosure Day gallery 11-27..29": {
+    "d": "2026-11-30",
     "v": "skip",
-    "why": "off-topic / trivia / content farms"
+    "why": "off-topic / trivia / commentary"
   },
-  "web search 2026-12-02: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming hearing, ODNI/Gabbard, NewsNation, key-witness interviews": {
-    "d": "2026-12-02",
+  "web search 2026-11-30: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming hearing, NewsNation, key witnesses": {
+    "d": "2026-11-30",
     "v": "skip",
-    "why": "nothing new in window 2026-11-29..12-02: no AARO statement, no release 09, no NDAA conference text, no hearing scheduled"
+    "why": "nothing new in window 2026-11-27..30: no AARO statement, no release 09, no NDAA conference text or vote, no hearing announced"
   },
   "news.google.com: Futurism/Yahoo/geekspin/Starlust/VICE 11-29..30 former Pentagon contractor aliens repopulate Earth": {
     "d": "2026-12-01",
@@ -164,245 +159,90 @@
     "v": "skip",
     "why": "nothing new in window 2026-11-28..12-01: no AARO statement, no release 09, no NDAA conference text or vote, no hearing announced"
   },
-  "https://www.liberationtimes.com/home/lawmakers-ask-why-six-official-ufo-reports-are-missing-from-pentagon-and-intelligence-community-releases": {
-    "d": "2026-11-30",
-    "v": "runner-up",
-    "why": "Liberation Times 11-29 on the Burlison/Luna/Burchett/Crane/Subramanyam letters to DIA (dated 11-20, deadline Dec 4); same story as NY Post runner-up 11-29, event outside window; adds unnamed-source claim on Bordine; owner may file (would score 12)"
-  },
-  "news.google.com: IBT/AOL 11-29 Loeb silent black triangle could be foreign military aircraft": {
-    "d": "2026-11-30",
+  "news.google.com: Soap Central/Wisevoter/Yahoo 12-01 UFO whistleblower white egg; NewsNation Backscroll 12-01 Air Force retrieval program": {
+    "d": "2026-12-02",
     "v": "skip",
-    "why": "rewrites of Loeb blog commentary on the release-08 triangle memo; commentary, judged 11-28, triangle items filed 10-31/11-01"
+    "why": "Jake Barber white-egg claims from the Jan 2025 NewsNation special resurfaced; Backscroll compilation, nothing new"
   },
-  "news.google.com: VICE 11-29 former Pentagon contractor aliens among us; UNILAD/Coast to Coast 11-29 pastors 2027": {
-    "d": "2026-11-30",
+  "news.google.com: NewsNation Reality Check 11-30..12-01 golden orb, blue humanoid (Howl)": {
+    "d": "2026-12-02",
     "v": "skip",
-    "why": "unnamed contractor story judged 11-23..26; pastors not credible"
+    "why": "speakers not on file; civilian accounts, not anchored"
   },
-  "news.google.com: NewsNation Reality Check 11-29 scientist investigating UFO contact": {
-    "d": "2026-11-30",
+  "news.google.com: Curiosmos 11-29..12-01 UAPDA final NDAA, Barber adviser, black triangle, DIA Dec 4 deadline, Wright-Patterson FBI files": {
+    "d": "2026-12-02",
     "v": "skip",
-    "why": "judged 11-25; speaker unidentified, not anchored"
+    "why": "recaps of items judged or filed 11-18..30; legislation: no vote yet"
   },
-  "news.google.com: UNILAD/Post Millennial/BizPac/Fox/wrganews/Dagens/GreekReporter/ProtoThema/News International 11-28..29 release 08 recaps": {
-    "d": "2026-11-30",
+  "news.google.com: CBS/LAmag/GreekReporter/UNILAD/Female First/Dagens/mitú 11-29..12-01 release 08 vault and files": {
+    "d": "2026-12-02",
     "v": "skip",
     "why": "write-ups of PURSUE release 08, already on file"
   },
-  "news.google.com: Curiosmos 11-28 Grusch FOIA ruling": {
-    "d": "2026-11-30",
+  "news.google.com: pastors 2027 contact (NY Post/AOL/BroBible/Charisma/TechTimes/Wide Open Country), Apollo 16 demonic (Wisevoter), contractor repopulate (Futurism/VICE/Starlust/Yahoo)": {
+    "d": "2026-12-02",
     "v": "skip",
-    "why": "judged 11-29 as runner-up (ruling 11-20, outside window)"
+    "why": "not credible / resurfaced old remarks / unnamed contractor judged 11-23..12-01"
   },
-  "news.google.com: Elizondo alien implant YouTube 11-29": {
-    "d": "2026-11-30",
+  "news.google.com: Loeb Medium 11-30..12-01 superintelligence, Loeb Barrier; IBT/AOL black triangle; Elizondo implant YouTube": {
+    "d": "2026-12-02",
     "v": "skip",
-    "why": "re-upload of NewsNation CUOMO remarks judged 11-22/23"
+    "why": "Loeb commentary essays and re-upload, judged 11-28..12-01"
   },
-  "news.google.com: HuffPost Luna GTA 6, Dr. Phil, Eurasia Review, HackerNoon, Vision Times, Goldie Hawn, Disclosure Day gallery 11-27..29": {
-    "d": "2026-11-30",
-    "v": "skip",
-    "why": "off-topic / trivia / commentary"
-  },
-  "web search 2026-11-30: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming hearing, NewsNation, key witnesses": {
-    "d": "2026-11-30",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-27..30: no AARO statement, no release 09, no NDAA conference text or vote, no hearing announced"
-  },
-  "web search 2026-11-25: Grusch v. DoD FOIA (E.D. Va. 1:26-cv-607) ruling": {
-    "d": "2026-11-29",
-    "v": "runner-up",
-    "why": "confirmed 11-29 via Curiosmos: summary judgment for DoD on 11-20; outside window"
-  },
-  "https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/": {
-    "d": "2026-11-29",
-    "v": "runner-up",
-    "why": "NY Post 11-28: Burlison, Luna, Burchett, Crane, Subramanyam letters to DIA/AFOSI dated 11-20 (six IIRs: 2023 triangle reports, Knapp's Soviet docs, NASIC evaluation; deadline Dec 4); event date 11-20 outside 3-day window, no lawmaker release found; owner may file (would score 12)"
-  },
-  "https://curiosmos.com/david-grusch-foia-lawsuit-pentagon-ruling/": {
-    "d": "2026-11-29",
-    "v": "runner-up",
-    "why": "Curiosmos 11-29: Judge Brinkema granted DoD summary judgment in Grusch v. DoD (1:26-cv-607) on 11-20, per D. Dean Johnson's published order; ruling confirmed but dated 11-20, outside window; owner may file (would score 11)"
-  },
-  "https://wisevoter.com/world/us/2026/11/28/lawmakers-demand-release-withheld-ufo-files": {
-    "d": "2026-11-29",
-    "v": "skip",
-    "why": "aggregator rewrite of the NY Post letters story"
-  },
-  "https://jingletree.com/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles-315637.html": {
-    "d": "2026-11-29",
-    "v": "skip",
-    "why": "content-farm copy of NY Post"
-  },
-  "news.google.com: Fox News 11-28 '10 wild finds in unsealed UFO files' + wrganews/BizPac/Post Millennial/ProtoThema/News International recaps of release 08": {
-    "d": "2026-11-29",
-    "v": "skip",
-    "why": "recaps of PURSUE release 08, already on file"
-  },
-  "news.google.com: Curiosmos 11-27 Kelly Johnson 1953 sighting in release 08; Radar.am NATO repository; Newsweek/AOL/Wisevoter/Economic Times/Bankingnews/Unboxholics vault rewrites 11-27": {
-    "d": "2026-11-29",
-    "v": "skip",
-    "why": "release 08 material already on file; rewrites"
-  },
-  "news.google.com: pastors UFO meeting 2027 (Daily Mail, Express, Wisevoter 11-27..28); Inkorr 'former Pentagon official' aliens inhabit Earth; Dr. Phil tinfoil hat; Kotaku/TechTimes PS1 monk NASA videos; HuffPost Luna GTA 6; Mars doorway; HackerNoon jellyfish; Herald.Wales Broad Haven; PRLog Blesch": {
-    "d": "2026-11-29",
-    "v": "skip",
-    "why": "off-topic, not credible, content farms or trivia"
-  },
-  "web search 2026-11-29: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming hearing, NewsNation, podcasts (Elizondo, Mellon, Gallaudet, Fravor, Nolan, Stratton)": {
-    "d": "2026-11-29",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-26..29: no AARO statement, no release 09, no NDAA conference text or vote, no hearing announced, no new interview found; Debrief feed returned HTML"
-  },
-  "news.google.com: Avi Loeb Medium 11-25..26 drone swarms vs birds in UAP data, missile vs warp bubble, 1998 KY26": {
-    "d": "2026-11-28",
-    "v": "skip",
-    "why": "Loeb commentary essays; follow-up to release-08 birds item filed 11-20, nothing new on record"
-  },
-  "news.google.com: Newsweek/NY Post/Breitbart/Economic Times/inkl/Wisevoter/Unboxholics/Bankingnews 11-26..27 Nevada UFO bunker": {
-    "d": "2026-11-28",
-    "v": "skip",
-    "why": "rewrites of Fox News bunker story (release 08 BAASS report), judged 11-27"
-  },
-  "news.google.com: John Gallagher (Buffalo News, Lee papers) 11-27 Pentagon latest UFO release will settle no arguments": {
-    "d": "2026-11-28",
-    "v": "skip",
-    "why": "opinion column on release 08"
-  },
-  "news.google.com: ABC News 11-27 Pentagon releases declassified UFO files from various federal agencies": {
-    "d": "2026-11-28",
-    "v": "skip",
-    "why": "re-indexed May 8 2026 article on release 01; outside window"
-  },
-  "news.google.com: Gizmodo 11-27 electrical engineer builds UFO detection tools": {
-    "d": "2026-11-28",
-    "v": "skip",
-    "why": "profile; subject not on file, not anchored"
-  },
-  "news.google.com: Daily Mail/AOL 11-27 pastors at UFO meeting warn of 2027 contact; Todayville 11-25 Luna task force; Luna GTA6": {
-    "d": "2026-11-28",
-    "v": "skip",
-    "why": "not credible / old (2025 task force) / trivia"
-  },
-  "news.google.com: Curiosmos/ThePrint/Yahoo 11-26 release 08 write-ups and disclosure timeline": {
-    "d": "2026-11-28",
-    "v": "skip",
-    "why": "write-ups of PURSUE release 08, already on file"
-  },
-  "news.google.com: Mars structures, PS1 NASA UFO videos, IGN Blue Files game, Witcher/WoW mods, FIBA, SMBtech tags 11-25..27": {
-    "d": "2026-11-28",
+  "news.google.com: Daily Mail NASA satellite UFO, moon tunnels, Mars chips, Disclosure Day film, Covers/Casino odds, SMBtech, Manila Times UAP BPC, Coingecko, Independent JFK report": {
+    "d": "2026-12-02",
     "v": "skip",
     "why": "off-topic / trivia / content farms"
   },
-  "web search 2026-11-28: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, NewsNation, upcoming hearing": {
-    "d": "2026-11-28",
+  "web search 2026-12-02: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming hearing, ODNI/Gabbard, NewsNation, key-witness interviews": {
+    "d": "2026-12-02",
     "v": "skip",
-    "why": "nothing new in window 2026-11-25..28: no AARO statement, no release 09, no NDAA conference text or vote"
+    "why": "nothing new in window 2026-11-29..12-02: no AARO statement, no release 09, no NDAA conference text, no hearing scheduled"
   },
-  "https://documents2.theblackvault.com/documents/fbifiles/1708151-000.pdf": {
-    "d": "2026-11-27",
-    "v": "news",
-    "why": "FBI FOIPA 1708151-000 AFOSI records on Wright-Patterson Dec 2024 drones, published by Black Vault 11-26; filed (score 13)"
-  },
-  "https://www.theblackvault.com/documentarchive/inside-the-wrightpatterson-drone-mystery-radio-disruptions-synchronized-maneuvers-and-conflicting-accounts/": {
-    "d": "2026-11-27",
-    "v": "news",
-    "why": "Black Vault write-up of the FBI/AFOSI records; saved as second source of the filed item"
-  },
-  "https://www.liberationtimes.com/home/origins-story-where-do-ufos-come-from": {
-    "d": "2026-11-27",
+  "https://www.askapoluaps.com/p/news-comer-wants-public-ufo-hearing": {
+    "d": "2026-12-03",
     "v": "runner-up",
-    "why": "Liberation Times 11-26: unnamed sources say officials weigh NHI statement and exotic-material rollout; anonymous, no specific entry (score 8)"
+    "why": "Ask a Pol 11-28: Comer \"trying\" to hold a public UFO hearing before January; Burlison says witnesses \"declined\"; outside window (11-28), no hearing scheduled; score 9"
   },
-  "https://www.foxnews.com/us/secret-pentagon-ufo-hunt-drew-blueprints-hidden-nevada-bunker-store-exotic-materials": {
-    "d": "2026-11-27",
+  "https://avi-loeb.medium.com/q-a-from-canada-about-ufos-01c61a91ece9": {
+    "d": "2026-12-03",
     "v": "runner-up",
-    "why": "Fox News (Wehner) 11-26: BAASS July 2009 10-month report vault plans, from PURSUE release 08 (already on file); write-up (score 9)"
+    "why": "Loeb 640 Toronto radio transcript 12-02: Canada study, council birds finding, Galileo radar telescope, no evidence for Grusch claims; mostly repeats what is filed; score 9"
   },
-  "news.google.com: NY Post/Breitbart/Economic Times/Yahoo/voz.us/Howl/X 11-26 Nevada UFO bunker blueprints": {
-    "d": "2026-11-27",
-    "v": "skip",
-    "why": "rewrites of the Fox News bunker story (release 08 BAASS report)"
+  "https://www.ourcommons.ca/DocumentViewer/en/45-1/SRSR/meeting-51/minutes": {
+    "d": "2026-12-03",
+    "v": "suggest",
+    "why": "Canadian Commons SRSR committee adopted a 4-meeting study of the Sky Canada report on 2026-11-26 (minutes); outside the 3-day window; owner may add to sky-canada-project / doc-sky-canada-report-2025"
   },
-  "news.google.com: ThePrint/Curiosmos/Yahoo 11-24..26 release 08 (43 records, Mach 2.5, three sensor videos)": {
-    "d": "2026-11-27",
+  "https://www.askapoluaps.com/p/scoop-aaro-public-ufo-reporting-tool": {
+    "d": "2026-12-03",
     "v": "skip",
-    "why": "write-ups of PURSUE release 08, already on file"
+    "why": "Ask a Pol 11-27: Gillibrand on AARO public reporting tool and Kosloski staying; outside window"
   },
-  "news.google.com: Mary Sue implants 11-26, BroBible Elizondo implants 11-25, inkl/24 News/Female First contractor 11-24..25, Soap Central hypnosis 11-25": {
-    "d": "2026-11-27",
+  "https://www.newsnationnow.com/podcasts-newsnation/reality-check/malmstrom-incident-ufo-warp-space-time/": {
+    "d": "2026-12-03",
     "v": "skip",
-    "why": "already judged 11-23..26 / rewrites / speakers not on file"
+    "why": "Knuth on Malmstrom (Reality Check), published 2026-09-09; BigGo Finance 12-02 rewrite; outside window"
   },
-  "news.google.com: Mars structures (Metro/Daily Mail/Express/Daily Star), PS1 NASA UFO videos (Cybernews/dev.ua/Wisevoter), Roswell monk (TechTimes, ua-stena), octopus kite, Times Union saga, TV listings, IGN game": {
-    "d": "2026-11-27",
+  "https://www.maxim.com/news/rep-anna-paulina-luna-exposes-the-truth/": {
+    "d": "2026-12-03",
     "v": "skip",
-    "why": "off-topic / trivia / entertainment / content farms"
+    "why": "Maxim 12-02 Luna profile; recycled quotes, nothing new"
   },
-  "news.google.com: CIA and ODNI breach of unclassified system 11-25": {
-    "d": "2026-11-27",
+  "news.google.com: MyChesCo 12-02 Elizabethtown College UAP studies; AOL 12-02 retired detective Roswell; Herald.Wales Broad Haven; Curiosmos 12-01..02 Lakenheath/Sigonella, triangle, DIA deadline, Loeb secrecy": {
+    "d": "2026-12-03",
     "v": "skip",
-    "why": "not UAP"
+    "why": "not anchored / not credible / recaps of items judged 11-26..12-02"
   },
-  "web search 2026-11-27: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming UAP hearing, NewsNation interviews": {
-    "d": "2026-11-27",
+  "news.google.com: pastors 2027 (NY Post/IBT/BroBible/Soap Central/Charisma), golden orb (NewsNation Reality Check), white egg, ex-Pentagon contractor, NexDrive/SMBtech noise 11-30..12-02": {
+    "d": "2026-12-03",
     "v": "skip",
-    "why": "nothing new in window 2026-11-24..27: no AARO statement, no release 09, no NDAA conference text or vote, no hearing announced"
+    "why": "judged 11-29..12-02; not credible or off-topic"
   },
-  "news.google.com: BroBible 11-25 Former Pentagon UFO investigator says alien implants have own metabolism": {
-    "d": "2026-11-26",
+  "web search 2026-12-03: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming hearing, ODNI/Gabbard, DIA Dec 4 deadline, watchlist interviews": {
+    "d": "2026-12-03",
     "v": "skip",
-    "why": "rewrite of Elizondo implant remarks (NewsNation CUOMO 11-20/21, judged 11-22/23) and older iNews interview; nothing new"
-  },
-  "news.google.com: Wisevoter/Soap Central 11-25 former RAAF/Air Force member hypnosis-recalled encounter": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "rewrites of Reality Check 11-24 segment, judged 11-25; speaker not on file"
-  },
-  "news.google.com: inkl/24 News/Female First 11-24..25 ex-Pentagon contractor, 62 schoolchildren, aliens warning": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "same unnamed contractor story judged 11-23/25; speaker not on file; content farms"
-  },
-  "news.google.com: TechTimes 11-24 Skinwalker owner says files confirm Pentagon research; Branson Globe 11-25 Burlison names Barber": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "Fugal civilian, already judged; Barber adviser already filed 11-18"
-  },
-  "news.google.com: NewsNation Backscroll 11-24 Coulthart black triangles": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "Backscroll compilation; not news"
-  },
-  "news.google.com: ABC27 11-25 Elizabethtown College UAP course; Society for UAP Studies course": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "not anchored; trivia"
-  },
-  "news.google.com: Daily Mail/Express 11-25 Mars structure, Dimsum Daily octopus kite, Mexico lights, IGN game, Sky HISTORY show, GUAP, SMBtech, MaxPreps": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "off-topic / trivia / content farms / entertainment"
-  },
-  "news.google.com: release 08 coverage 11-23..24 (Yahoo/AOL analyst, WINK vault, geekspin, WION, BroBible pterodactyl, Celeb Baby Laundry implants)": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "write-ups of PURSUE release 08, already on file / judged"
-  },
-  "https://www.newsnationnow.com/space/ufo/uap-disclosure-marathon-ex-pentagon-official/": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "undated in search, page blocked, speaker not confirmed; no sign it falls in window"
-  },
-  "https://www.newsnationnow.com/space/ufo/congress-ufo-hearings-november/": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "2024 article about the Nov 2024 hearing; outside window"
-  },
-  "web search 2026-11-26: AARO, war.gov release 09, UAPDA/FY2027 NDAA conference, upcoming UAP hearing, Grusch v. DoD FOIA, ODNI Gabbard, NewsNation, Debrief, Black Vault, Liberation Times": {
-    "d": "2026-11-26",
-    "v": "skip",
-    "why": "nothing new in window 2026-11-23..26: no AARO statement, no release 09, no NDAA conference text or vote, no hearing scheduled, no Grusch ruling found"
+    "why": "nothing new in window 2026-11-30..12-03: no AARO statement, no release 09, no NDAA conference text or vote, no hearing scheduled, no DIA response yet"
   },
   "https://www.newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison/": {
     "d": "2026-12-04",
@@ -579,10 +419,10 @@
     "v": "skip",
     "why": "nothing new in window 2026-12-04..12-07: no release 09, no AARO statement, no NDAA conference text, no DIA response found, no hearing announced"
   },
-  "https://www.theblackvault.com/documentarchive/feed/": {
-    "d": "2026-12-12",
+  "https://www.liberationtimes.com/home?format=rss": {
+    "d": "2026-12-08",
     "v": "skip",
-    "why": "no new items after 12-08 on 2026-12-12"
+    "why": "no items after 11-29 on 2026-12-08"
   },
   "https://www.newsnationnow.com/latest-video/jfk-the-cia-and-ufos-ross-coulthart-reacts-to-newly-reviewed-records": {
     "d": "2026-12-08",
@@ -744,71 +584,6 @@
     "v": "skip",
     "why": "nothing new in window 2026-12-07..12-10: no release 09, no AARO statement, no hearing scheduled, no public DIA response"
   },
-  "https://avi-loeb.medium.com/alien-bodies-from-a-flying-saucer-reported-by-a-2006-e-mail-from-the-george-w-2988a10f38b4": {
-    "d": "2026-12-13",
-    "v": "news",
-    "why": "Loeb (council chair) 12-11 reading of PURSUE release 09: no footage, D272 2014 F/A-18F radar/IR case strongest, Minot email highly uncertain"
-  },
-  "https://www.newsnationnow.com/jesse-weber-live/future-ufo-file-drops-avi-loeb/": {
-    "d": "2026-12-13",
-    "v": "runner-up",
-    "why": "Loeb on Jesse Weber Live 12-11 re release 09; page 403, linked from the Medium item; video not found on YouTube"
-  },
-  "https://www.newsnationnow.com/politics/alien-body-seized-near-canada-robert-biby/": {
-    "d": "2026-12-13",
-    "v": "skip",
-    "why": "coverage of NARA-UAP-D001, already on file with release 09; page refused the fetch (403)"
-  },
-  "https://www.theblackvault.com/documentarchive/ 2026-12-12: Newly Released Audio Revisits the Air Force's Historic 1952 UFO Press Conference": {
-    "d": "2026-12-13",
-    "v": "skip",
-    "why": "recap of the Samford audio in release 09, already on file"
-  },
-  "news.google.com 2026-12-13: release 09 coverage (War Dept press release, CBS, KX/KFYR Minot, AZ Family, VICE, Newsmax, IBT, Daily Mail, Sun and rewrites)": {
-    "d": "2026-12-13",
-    "v": "skip",
-    "why": "release 09 filed as ev-pursue-release-09 on 12-11; nothing on record beyond the files"
-  },
-  "news.google.com 2026-12-13: IBT 12-10 Stratton, Lockheed 12 craft, $22 million plan": {
-    "d": "2026-12-13",
-    "v": "skip",
-    "why": "rewrite of the Osbourne interview on file (v-2026-11-24-osbourne-jay-stratton)"
-  },
-  "news.google.com 2026-12-13: NewsNation Reality Check 12-11/12 (nuclear weapons, 'secret UAP experiments'), Vargas 'glowing orbs' researcher, IBT Christian leaders, off-topic items": {
-    "d": "2026-12-13",
-    "v": "skip",
-    "why": "commentary or recap, no new on-record testimony identified; off-topic"
-  },
-  "https://www.newsnationnow.com/space/avi-loeb-planet-another-star-system/": {
-    "d": "2026-12-14",
-    "v": "skip",
-    "why": "NewsNation 12-13 Loeb on interstellar-meteor fragments in a lab; not UAP, page 403"
-  },
-  "news.google.com 2026-12-14: Fox News/Newsmax/Periskopi 12-13 Burlison exotic-materials records probe": {
-    "d": "2026-12-14",
-    "v": "skip",
-    "why": "rewrites of Burlison/Barber preservation requests filed 12-02; Canada Commons study vote was 11-26, outside window"
-  },
-  "news.google.com 2026-12-14: release 09 coverage (Washington Times six-pointed star, NewsBreak federal agents triangle, Dimsum, Hespress, Wisevoter, LADbible, AZ Family, IBT, Rolling Out, Nacionale, Indonesian/Azeri rewrites)": {
-    "d": "2026-12-14",
-    "v": "skip",
-    "why": "write-ups of PURSUE release 09 records, on file as ev-pursue-release-09"
-  },
-  "news.google.com 2026-12-14: Coulthart 'second-hand hearsay' (Katie Pavlich), NewsNation Reality Check, Vargas orbs, Soap Central, Jon Stewart DIA email YouTube": {
-    "d": "2026-12-14",
-    "v": "skip",
-    "why": "journalist commentary or unidentified channels; nothing new on record"
-  },
-  "news.google.com 2026-12-14: Radio X DeLonge, Dunkin aliens, Burchett DST, JFK Facts RFK hearing, SMBtech, Benzinga LMT, Lockheed QuadStar, Honkai, Disclosure Day, viral sighting clips, pastors": {
-    "d": "2026-12-14",
-    "v": "skip",
-    "why": "off-topic / trivia / civilian sightings / commentary"
-  },
-  "web search 2026-12-14: AARO, FY2027 NDAA conference vote, Oversight hearing, Burlison probe, Canada study": {
-    "d": "2026-12-14",
-    "v": "skip",
-    "why": "nothing new in window 2026-12-11..12-14 besides release 09 (on file): no AARO statement, no NDAA conference vote found, no hearing announced"
-  },
   "https://www.ibtimes.co.uk/stratton-cia-blocked-ufo-craft-transfer-1837827": {
     "d": "2026-12-11",
     "v": "skip",
@@ -848,6 +623,16 @@
     "d": "2026-12-11",
     "v": "skip",
     "why": "nothing new in window 2026-12-08..12-11: no release 09, no AARO statement, no NDAA conference vote found, no hearing scheduled"
+  },
+  "https://thedebrief.org/feed/": {
+    "d": "2026-12-12",
+    "v": "skip",
+    "why": "feed returns an HTML page, not RSS, on 2026-12-12; web search found no Debrief UAP item in window"
+  },
+  "https://www.theblackvault.com/documentarchive/feed/": {
+    "d": "2026-12-12",
+    "v": "skip",
+    "why": "no new items after 12-08 on 2026-12-12"
   },
   "https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/": {
     "d": "2026-12-12",
@@ -889,6 +674,41 @@
     "v": "skip",
     "why": "nothing new in window 2026-12-09..12-12 besides release 09 (on file): no AARO statement, no NDAA vote found, no hearing scheduled, no on-record reactions found"
   },
+  "https://avi-loeb.medium.com/alien-bodies-from-a-flying-saucer-reported-by-a-2006-e-mail-from-the-george-w-2988a10f38b4": {
+    "d": "2026-12-13",
+    "v": "news",
+    "why": "Loeb (council chair) 12-11 reading of PURSUE release 09: no footage, D272 2014 F/A-18F radar/IR case strongest, Minot email highly uncertain"
+  },
+  "https://www.newsnationnow.com/jesse-weber-live/future-ufo-file-drops-avi-loeb/": {
+    "d": "2026-12-13",
+    "v": "runner-up",
+    "why": "Loeb on Jesse Weber Live 12-11 re release 09; page 403, linked from the Medium item; video not found on YouTube"
+  },
+  "https://www.newsnationnow.com/politics/alien-body-seized-near-canada-robert-biby/": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "coverage of NARA-UAP-D001, already on file with release 09; page refused the fetch (403)"
+  },
+  "https://www.theblackvault.com/documentarchive/ 2026-12-12: Newly Released Audio Revisits the Air Force's Historic 1952 UFO Press Conference": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "recap of the Samford audio in release 09, already on file"
+  },
+  "news.google.com 2026-12-13: release 09 coverage (War Dept press release, CBS, KX/KFYR Minot, AZ Family, VICE, Newsmax, IBT, Daily Mail, Sun and rewrites)": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "release 09 filed as ev-pursue-release-09 on 12-11; nothing on record beyond the files"
+  },
+  "news.google.com 2026-12-13: IBT 12-10 Stratton, Lockheed 12 craft, $22 million plan": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "rewrite of the Osbourne interview on file (v-2026-11-24-osbourne-jay-stratton)"
+  },
+  "news.google.com 2026-12-13: NewsNation Reality Check 12-11/12 (nuclear weapons, 'secret UAP experiments'), Vargas 'glowing orbs' researcher, IBT Christian leaders, off-topic items": {
+    "d": "2026-12-13",
+    "v": "skip",
+    "why": "commentary or recap, no new on-record testimony identified; off-topic"
+  },
   "https://www.newsnationnow.com/latest-video/ross-coulthart-reacts-to-explosive-new-claims-about-secret-uap-experiments-reality-check-hnnbqomdxeo/": {
     "d": "2026-12-13",
     "v": "skip",
@@ -918,6 +738,36 @@
     "d": "2026-12-13",
     "v": "skip",
     "why": "nothing new in window 2026-12-10..12-13 besides release 09 (on file) and Loeb commentary"
+  },
+  "https://www.newsnationnow.com/space/avi-loeb-planet-another-star-system/": {
+    "d": "2026-12-14",
+    "v": "skip",
+    "why": "NewsNation 12-13 Loeb on interstellar-meteor fragments in a lab; not UAP, page 403"
+  },
+  "news.google.com 2026-12-14: Fox News/Newsmax/Periskopi 12-13 Burlison exotic-materials records probe": {
+    "d": "2026-12-14",
+    "v": "skip",
+    "why": "rewrites of Burlison/Barber preservation requests filed 12-02; Canada Commons study vote was 11-26, outside window"
+  },
+  "news.google.com 2026-12-14: release 09 coverage (Washington Times six-pointed star, NewsBreak federal agents triangle, Dimsum, Hespress, Wisevoter, LADbible, AZ Family, IBT, Rolling Out, Nacionale, Indonesian/Azeri rewrites)": {
+    "d": "2026-12-14",
+    "v": "skip",
+    "why": "write-ups of PURSUE release 09 records, on file as ev-pursue-release-09"
+  },
+  "news.google.com 2026-12-14: Coulthart 'second-hand hearsay' (Katie Pavlich), NewsNation Reality Check, Vargas orbs, Soap Central, Jon Stewart DIA email YouTube": {
+    "d": "2026-12-14",
+    "v": "skip",
+    "why": "journalist commentary or unidentified channels; nothing new on record"
+  },
+  "news.google.com 2026-12-14: Radio X DeLonge, Dunkin aliens, Burchett DST, JFK Facts RFK hearing, SMBtech, Benzinga LMT, Lockheed QuadStar, Honkai, Disclosure Day, viral sighting clips, pastors": {
+    "d": "2026-12-14",
+    "v": "skip",
+    "why": "off-topic / trivia / civilian sightings / commentary"
+  },
+  "web search 2026-12-14: AARO, FY2027 NDAA conference vote, Oversight hearing, Burlison probe, Canada study": {
+    "d": "2026-12-14",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-11..12-14 besides release 09 (on file): no AARO statement, no NDAA conference vote found, no hearing announced"
   },
   "news.google.com 2026-12-15: Ross Coulthart \"White House investigating secret UAP claims\" (NewsNation 12-14)": {
     "d": "2026-12-15",
@@ -1463,5 +1313,115 @@
     "d": "2026-12-26",
     "v": "skip",
     "why": "nothing new in window 2026-12-23..12-26: no release 10, no AARO statement, no NDAA vote, no hearing announced"
+  },
+  "https://www.fox13news.com/news/congressional-ufo-investigation-lawmakers-weigh-foreign-espionage-secret-u-s-tech-non-human-claims": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "FOX 13 (Craig Patrick) 12-25 explainer: undated, recycled quotes (Trump, Luna, Grusch, Corbell); no new on-record statement or action"
+  },
+  "news.google.com 2026-12-27: Korean outlets 12-25/26 (Herald, News1, Chosun, SBS, Financial News, Asia Economy, Maeil, Kukmin) Yellow Sea star-shaped UAP": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "write-ups of PURSUE record DOW-UAP-PR104 (Yellow Sea, 2025) already on file; no new release"
+  },
+  "news.google.com 2026-12-27: Fox News/TVC/IBTimes 12-25 Pentagon biggest 2026 UFO releases; Starlust 12-25 2005 smoke-like object": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "year-end recaps/write-ups of PURSUE releases on file"
+  },
+  "news.google.com 2026-12-27: Curiosmos explainers 12-24..26 (Stephenville, Tehran 1976, Socorro, JAL 1628, Kecksburg, Lubbock, Mantell)": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "explainers/profiles of material on file"
+  },
+  "news.google.com 2026-12-27: North Wales Live 12-26 UFOs over North Wales; Daily Mail afterlife study; National Enquirer; Disclosure Day film lists; Skeptic Apollo 11": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "retrospective, tabloid, entertainment or off-topic"
+  },
+  "https://www.epressi.com/tiedotteet/turvallisuus/the-finnish-border-guard-is-investigating-a-suspected-airspace-violation-of-23-december-2026.html": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "Finnish airspace violation 12-23 (downed object, likely drone/missile); not anchored to an entry, not presented as UAP"
+  },
+  "https://newspaceeconomy.ca/2026/12/25/what-did-the-2026-uap-and-ufo-stories-reveal/": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "aggregator year-end recap"
+  },
+  "web search 2026-12-27: AARO, PURSUE release 10, FY2027 NDAA conference, Gabbard/ODNI, Oversight, NewsNation, whistleblower interviews, military sightings": {
+    "d": "2026-12-27",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-24..12-27: no release 10, no AARO/ODNI statement, no NDAA vote, no hearing announced, no new on-record interview found"
+  },
+  "news.google.com 2026-12-28: NewsNation 12-27 Harvard team possible interstellar material (Loeb strontium spherules); Newsweek 12-27": {
+    "d": "2026-12-28",
+    "v": "skip",
+    "why": "Loeb IM1 strontium paper already judged 12-14/12-16; not UAP, nothing new"
+  },
+  "news.google.com 2026-12-28: inkl/AOL/London Business News 12-27 French military told Britain some UFOs not human technology; UK told UFOs are real": {
+    "d": "2026-12-28",
+    "v": "skip",
+    "why": "resurfaced archival MoD file story (The Times 12-25, runner-up 12-26); no new release found, original paywalled"
+  },
+  "news.google.com 2026-12-28: Psychology Today 12-27 UFO Disclosure... Then What?": {
+    "d": "2026-12-28",
+    "v": "skip",
+    "why": "commentary, no on-record statement"
+  },
+  "news.google.com 2026-12-28: Curiosmos explainers 12-25..27 (Falcon Lake, Finland Kh-101, alien life claims, Stephenville, Kecksburg, Tehran, Socorro, JAL 1628, Lubbock, Aguadilla, Pantex)": {
+    "d": "2026-12-28",
+    "v": "skip",
+    "why": "explainers of material on file; Finland object not anchored"
+  },
+  "news.google.com 2026-12-28: Korean outlets 12-25/27 Yellow Sea star-shaped UAP (Maeil, SBS, Kukmin, Herald, News1, Chosun, Asia Economy, Financial News)": {
+    "d": "2026-12-28",
+    "v": "skip",
+    "why": "write-ups of PURSUE record DOW-UAP-PR104 already on file"
+  },
+  "news.google.com 2026-12-28: Fox News/TVC/IBTimes/Starlust 12-25 year-end PURSUE recaps; AOL FOX 13 congressional investigation explainer": {
+    "d": "2026-12-28",
+    "v": "skip",
+    "why": "year-end recaps / explainer judged 12-26/12-27"
+  },
+  "news.google.com 2026-12-28: Coast to Coast undersea recoveries; Loeb Medium 12-26/27 (Earth belong to us, stellar engines Gaia DR4); Daily Mail afterlife, Star of Bethlehem; disclosure-day movie lists; NewsBreak/SMBtech noise": {
+    "d": "2026-12-28",
+    "v": "skip",
+    "why": "radio talk, commentary, entertainment or off-topic"
+  },
+  "web search 2026-12-28: AARO, PURSUE release 10, FY2027 NDAA, Gabbard/ODNI, Oversight hearing Jan 2027, NewsNation, whistleblower interviews, pilot/military sightings": {
+    "d": "2026-12-28",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-25..12-28: no release 10, no AARO/ODNI statement, no NDAA vote (Senate cloture failed before window; restart in January), no hearing scheduled"
+  },
+  "news.google.com 2026-12-29: Howl.Link 12-28 Trump precision strike against Cuban drone threat": {
+    "d": "2026-12-29",
+    "v": "skip",
+    "why": "military/geopolitical drone story, not UAP and not anchored to an entry on file"
+  },
+  "news.google.com 2026-12-29: Skeptic 12-26 The Apollo 11 conversation Houston never heard": {
+    "d": "2026-12-29",
+    "v": "skip",
+    "why": "retrospective commentary on old material, no new on-record statement"
+  },
+  "news.google.com 2026-12-29: Manila Times 12-28 UAP Rahba Project Silong (Philippine university)": {
+    "d": "2026-12-29",
+    "v": "skip",
+    "why": "off-topic (UAP = university acronym)"
+  },
+  "news.google.com 2026-12-29: Curiosmos 12-28 French Air Force UFO report was a 1976 magazine article; IBTimes 12-28 French 8% report": {
+    "d": "2026-12-29",
+    "v": "skip",
+    "why": "explainers/write-ups of the resurfaced MoD/French file story judged 12-26..12-28"
+  },
+  "news.google.com 2026-12-29: Korean Yellow Sea star-shaped UAP, Fox/IBTimes year-end recaps, Loeb Medium/NewsNation strontium, Coast to Coast, North Wales Live, Psychology Today": {
+    "d": "2026-12-29",
+    "v": "skip",
+    "why": "judged 12-26..12-28: write-ups of PURSUE record on file, recaps, commentary, off-topic"
+  },
+  "web search 2026-12-29: AARO, PURSUE release 10, FY2027 NDAA conference, Gabbard/ODNI, Oversight/Luna/Burchett/Burlison, NewsNation whistleblowers, pilot/FAA sightings": {
+    "d": "2026-12-29",
+    "v": "skip",
+    "why": "nothing new in window 2026-12-26..12-29: no release 10, no AARO/ODNI statement, no NDAA vote (omission already filed 12-08), no hearing announced"
   }
 }
